@@ -1,0 +1,24 @@
+{
+ "_comment": "Narration is hosted on Google Drive. 'files' maps date -> voice -> Drive file id. The player streams url with {id} filled in, and links to view if a browser refuses the stream.",
+ "folder": "https://drive.google.com/drive/folders/1G1PKW4hXRrws-gn7vs1hd2YDREdFD3GQ",
+ "url": "https://drive.usercontent.google.com/download?export=download&id={id}",
+ "view": "https://drive.google.com/file/d/{id}/view",
+ "files": {
+  "2026-12-05": {
+   "gongitsune": "1MxvCN99CNVqDg9LTZ70JRhiCO4iGoqEe",
+   "tebukuro": "1A_xbm3uWvRkexHvLA6LGdbBWbLLzxtRP"
+  },
+  "2026-12-06": {
+   "gongitsune": "19fMdaBTQTDtD_Sm1hfN5U7lHkLOvXYcy",
+   "tebukuro": "1jloEpOOLu3HNmSt5b2koyV0JeJYG8Q1L"
+  },
+  "2026-12-07": {
+   "gongitsune": "1QMOHxFubflz1qdBajYWIAbF9zAQ1y1Kk",
+   "tebukuro": "1aiQpC5kkxbA7EQ6iIM4aSDHze1cEqYme"
+  },
+  "2026-12-08": {
+   "gongitsune": "1s7s3hoKj9jlC2sibbaobgr-EHSbOTuNT",
+   "tebukuro": "1tfQEiSYoVv0Bdyxl8e1Qri1CC4dOjC5w"
+  }
+ }
+}

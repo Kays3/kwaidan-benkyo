@@ -1,0 +1,36 @@
+#!/usr/bin/env python3
+"""Check every day file against docs/day-format.md and that its audio is listed in audio.json (or on disk). Exit code 1 on any problem.
+Usage: python3 tools/validate.py [site_dir]
+"""
+import json, os, re, sys
+site = sys.argv[1] if len(sys.argv) > 1 else '.'
+bad = []
+aj = os.path.join(site, 'audio.json')
+DRIVE = json.load(open(aj, encoding='utf-8')).get('files', {}) if os.path.exists(aj) else {}
+def err(m): bad.append(m)
+idx = json.load(open(os.path.join(site, 'days', 'index.json'), encoding='utf-8'))
+for e in idx:
+    p = os.path.join(site, 'days', e['date'] + '.json')
+    if not os.path.exists(p):
+        err(f'{e["date"]}: listed in index.json but days/{e["date"]}.json is missing'); continue
+    d = json.load(open(p, encoding='utf-8'))
+    for k in ('date', 'day', 'work', 'part', 'title', 'source', 'chars', 'paras', 'notes', 'vocab', 'grammar', 'voices'):
+        if k not in d: err(f'{e["date"]}: missing "{k}"')
+    for i, para in enumerate(d.get('paras', [])):
+        if 'en' not in para: err(f'{e["date"]}: paragraph {i} has no "en"')
+        for j, s in enumerate(para['s']):
+            if re.search(r'<(?!/?(ruby|rt)>)', s['h']): err(f'{e["date"]}: {i}_{j} "h" has tags other than ruby/rt')
+            if re.search(r'[「」（）｜<]', s['say']): err(f'{e["date"]}: {i}_{j} "say" still has 「」（）｜ or markup')
+    for q in d.get('quiz', []):
+        if len(q['o']) != 4: err(f'{e["date"]}: quiz "{q["q"][:12]}" does not have 4 options')
+    n = sum(len(x['s']) for x in d.get('paras', [])) + len(d.get('vocab', [])) + len(d.get('grammar', []))
+    if 'audio' in d:
+        for v in d['voices']:
+            t = d['audio']['t'].get(v, [])
+            if len(t) != n: err(f'{e["date"]}: {v} has {len(t)} timings, expected {n}')
+            if not DRIVE.get(e['date'], {}).get(v) and not os.path.exists(os.path.join(site, 'audio', e['date'], v + '.mp3')):
+                err(f'{e["date"]}: no Drive id in audio.json and no audio/{e["date"]}/{v}.mp3')
+    else:
+        print(f'{e["date"]}: text only (no audio)')
+print('\n'.join(bad) if bad else f'ok: {len(idx)} days')
+sys.exit(1 if bad else 0)

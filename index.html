@@ -224,9 +224,14 @@ const rb = t => esc(t).replace(/&lt;(\/?)(ruby|rt)&gt;/g,'<$1$2>');
 const VN = {gongitsune:'語り（やわらか）',tebukuro:'語り（落ち着き）',alpha:'標準',nezumi:'明るめ'};
 let D=null, date='', cur=null, queue=[], playing=false, voice='gongitsune', order=[];
 
+/* narration lives on Google Drive: audio.json maps date -> voice -> file id; without an entry the local audio/<date>/<voice>.mp3 is used */
+let AUD=null;
+function audioURL(d,v){const id=AUD&&AUD.files&&AUD.files[d]&&AUD.files[d][v]; return id?AUD.url.replace('{id}',id):'audio/'+d+'/'+v+'.mp3';}
+function audioView(d,v){const id=AUD&&AUD.files&&AUD.files[d]&&AUD.files[d][v]; return id&&AUD.view?AUD.view.replace('{id}',id):'';}
 async function getJSON(u){const r=await fetch(u,{cache:'no-cache'}); if(!r.ok) throw new Error(u+' '+r.status); return r.json();}
 async function init(){
   let idx=[];
+  try{AUD=await getJSON('audio.json');}catch(e){AUD=null;}
   try{idx=await getJSON('days/index.json');}catch(e){$('passage').innerHTML='<p class="warn">The lesson list could not be loaded.</p>';return;}
   const want=(location.hash||'').slice(1);
   const pick=idx.find(d=>'d'+d.date.replace(/-/g,'')===want)||idx[idx.length-1];
@@ -287,11 +292,11 @@ function segOf(name){
   else k=order.findIndex(o=>o[0]+'_'+o[1]===name);
   return T[k]||null;
 }
-function audioErr(onend){$('novoice').hidden=false;$('novoice').textContent='An audio file could not be loaded. Try reloading the page.';onend&&onend();}
+function audioErr(onend){const w=$('novoice'),v=audioView(date,voice);w.hidden=false;w.innerHTML='The audio could not be loaded. Try reloading the page.'+(v?' Or <a href="'+esc(v)+'" target="_blank" rel="noopener">listen to this day on Google Drive</a>.':'');onend&&onend();}
 function playSeg(name,onend){
   cancelAnimationFrame(tick);
   if(cur){cur.onended=null;cur.pause();}
-  const src='audio/'+date+'/'+voice+'.mp3', sg=segOf(name);
+  const src=audioURL(date,voice), sg=segOf(name);
   if(!sg){audioErr(onend);return;}
   if(!cur||cur._src!==src){cur=new Audio(src);cur._src=src;cur.preload='auto';}
   const a=cur, end=sg[1];

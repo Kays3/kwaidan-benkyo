@@ -1,31 +1,77 @@
-# 朗読と読解: daily Japanese reading lessons
+# kwaidan-benkyo · 朗読と読解
 
-Daily reading lessons built from Japanese literature first published before 1929, taken from
-[Aozora Bunko](https://www.aozora.gr.jp/). Each day is one short passage with furigana, a per-paragraph
-English translation, notes on old spellings, 8–12 vocabulary items, two grammar points and a six-question
-quiz, aimed at JLPT N1 reading. Most days also have recorded audio, one Kokoro-82M voice per file, with
-per-sentence timings.
+Daily Japanese reading lessons built from literature first published before 1929, taken from
+[Aozora Bunko](https://www.aozora.gr.jp/), with recorded narration you can follow sentence by sentence.
+Aimed at JLPT N1 reading.
 
-## Contents
+**Read it:** https://kays3.github.io/kwaidan-benkyo/
 
-| Path | What it is |
-| --- | --- |
-| `site/index.html` | The reader. Static HTML; open it through a local web server (`python3 -m http.server -d site`). |
-| `site/days/` | One JSON file per lesson and `index.json`. Schema: `claude/japanese-reading-audio.md`. |
-| `site/audio/` | MP3 per voice per day (2026-12-05 to 2026-12-08). |
-| `claude/` | Working notes for the agent that builds each day: plan, log, vocabulary bank, grammar covered, file schema. |
-| `tools/` | Build scripts. `build_mimi1.py` builds a day from an Aozora XHTML file. |
-| `sources/aozora/` | The Aozora files each day was built from. |
+Each lesson is one long passage (about 2,500–3,000 characters), so a whole work is finished in a week or less. Every lesson has:
+
+- the original text with its furigana, plus a few extra readings as study aids
+- two recorded voices (Kokoro-82M `jf_gongitsune` and `jf_tebukuro`): tap any sentence to hear it from there, or play the whole passage with pause, resume and speed control
+- an English translation of every paragraph, hidden until you switch it on
+- notes on old spellings, 当て字 and period words
+- 8–12 new vocabulary items with a modern everyday equivalent and audio
+- 2 grammar points with a modern example sentence and audio, and a line on how they appear in N1
+- a 6-question quiz: 3 on the passage, 3 reviewing earlier lessons
 
 ## Lessons so far
 
-| Date | Work | Part |
-| --- | --- | --- |
-| 2026-12-05 | 夏目漱石『夢十夜』 | 第一夜 |
-| 2026-12-06 | 夏目漱石『夢十夜』 | 第二夜・第三夜 |
-| 2026-12-07 | 夏目漱石『夢十夜』 | 第四夜・第五夜 |
-| 2026-12-08 | 夏目漱石『夢十夜』 | 第六夜・第七夜 |
-| 2026-12-09 | 小泉八雲『怪談』戸川明三訳 | 耳無芳一の話（一）, text only |
+| Date | Work | Part | Audio |
+| --- | --- | --- | --- |
+| 2026-12-05 | 夏目漱石『夢十夜』 | 第一夜 | ✓ |
+| 2026-12-06 | 夏目漱石『夢十夜』 | 第二夜・第三夜 | ✓ |
+| 2026-12-07 | 夏目漱石『夢十夜』 | 第四夜・第五夜 | ✓ |
+| 2026-12-08 | 夏目漱石『夢十夜』 | 第六夜・第七夜 | ✓ |
+| 2026-12-09 | 小泉八雲『怪談』戸川明三訳 | 耳無芳一の話（一） | text only |
+
+## How it works
+
+The page is static: `index.html` reads `days/index.json`, then the chosen `days/<date>.json`. Narration is **one mp3 per voice per day**, hosted on Google Drive; the day file stores a `[start, end]` time for every sentence, vocabulary item and grammar example, and the player seeks inside the file. Nothing is synthesised in the browser.
+
+| Path | What it is |
+| --- | --- |
+| `index.html` | The reader. Single file, no build step, no libraries. |
+| `days/` | One JSON file per lesson and `index.json`. Format: [`docs/day-format.md`](docs/day-format.md). |
+| `audio.json` | Google Drive file id of every mp3 ([Drive folder](https://drive.google.com/drive/folders/1G1PKW4hXRrws-gn7vs1hd2YDREdFD3GQ)). See [`docs/audio.md`](docs/audio.md). |
+| `lessons/` | The hand-written part of a lesson: translation, notes, vocabulary, grammar, quiz, reading fixes. |
+| `sources/` | The Aozora files and extracted passages each day was built from. |
+| `tools/` | Fetch a passage, build a day, check readings, record audio, validate the site. |
+| `docs/` | Day file format, reading rules, audio set-up and hosting. |
+| `PROMPT.md` | The prompt used to have an AI assistant prepare each day's lesson. |
+| `claude/` | Working notes for that assistant: plan, log, vocabulary bank, grammar covered. |
+
+## Make a new lesson
+
+```bash
+# 1. passage: Aozora page (Shift_JIS) -> UTF-8 text with ruby as 漢字（よみ）
+python3 tools/fetch_aozora.py https://www.aozora.gr.jp/cards/000148/files/799_14972.html \
+        --start 第八夜 --end 第九夜 -o sources/2026-12-10.txt
+
+# 2. lesson: copy lessons/2026-12-08.json, edit, build
+python3 tools/build_day.py lessons/2026-12-10.json --say-only   # check what the voice will read
+python3 tools/build_day.py lessons/2026-12-10.json
+
+# 3. audio (once: ./tools/setup_tts.sh)
+. .venv/bin/activate
+python tools/check_readings.py days/2026-12-10.json
+python tools/gen_audio.py 2026-12-10 gongitsune & python tools/gen_audio.py 2026-12-10 tebukuro & wait
+python tools/attach_audio.py . 2026-12-10
+#    upload audio/2026-12-10/*.mp3 to the Drive folder, add the file ids to audio.json
+
+# 4. publish
+#    add {"date":"2026-12-10","day":5,"label":"夢十夜 第八夜"} to days/index.json
+python3 tools/validate.py && git add -A && git commit -m "Day: 夢十夜 第八夜" && git push
+```
+
+`python3 tools/build_day.py lessons/2026-12-08.json` rebuilds the published 2026-12-08 lesson exactly, so it doubles as a test.
+
+To try the page locally: `python3 -m http.server`, then open http://localhost:8000 (opening `index.html` from disk won't load the JSON).
+
+## Use it yourself
+
+Fork the repository and turn on GitHub Pages (Settings → Pages → Deploy from a branch → `main` / root). Host your own recordings anywhere that serves mp3 files and point `audio.json` at them, or leave `audio.json` out and commit `audio/<date>/<voice>.mp3` next to the page. Corrections to readings, translations or quiz answers are welcome as issues or pull requests.
 
 ## Sources and rights
 
@@ -35,12 +81,14 @@ their colophon (入力・校正 credits); the source files in `sources/aozora/` 
 
 The English translations, notes, vocabulary, grammar notes and quiz questions were written for these
 lessons. The audio was synthesised with [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M)
-(Apache-2.0).
+(Apache-2.0), through [kokoro-onnx](https://github.com/thewh1teagle/kokoro-onnx) from 2026-12-08, with
+[misaki](https://github.com/hexgrad/misaki) for Japanese readings, corrected by hand.
 
-License for the lesson material and code: not chosen yet.
+- Code (`index.html`, `tools/`): MIT, see [LICENSE](LICENSE).
+- Lesson material and audio: CC BY 4.0, see [CONTENT-LICENSE.md](CONTENT-LICENSE.md).
 
-## Known gaps
+Until 2026-12-09 the mp3s were committed under `site/audio/`; they are still in the git history but are now served from Google Drive.
 
-- The audio scripts (`gen_day2.py`, `attach_audio.py`) and the original working notes were lost;
-  `claude/` holds versions rebuilt from the published day files.
-- The vocabulary bank starts on 2026-12-05; earlier lessons are not included.
+---
+
+青空文庫の明治・大正の名作を、毎日一場面ずつ朗読つきで読む学習ページです。文を押すとその文から読み上げます。ふりがな・英訳の切り替え、語彙と文法の例文音声、確認問題つき。

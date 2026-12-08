@@ -1,0 +1,468 @@
+{
+ "meta": {
+  "date": "2026-12-08",
+  "day": 4,
+  "work": "夏目漱石『夢十夜』(1908)",
+  "part": "第六夜・第七夜",
+  "title": "運慶が護国寺の山門で仁王を刻んでいると云う評判だから…",
+  "source": "https://www.aozora.gr.jp/cards/000148/files/799_14972.html",
+  "next": "第八夜「床屋の敷居を跨いだら、白い着物を着てかたまっていた三四人が…」"
+ },
+ "text": "sources/2026-12-08.txt",
+ "fix_base": [
+  [
+   "委細頓着（とんじゃく）",
+   "｜委細（いさい）｜頓着（とんじゃく）"
+  ],
+  [
+   "晩甲板（かんぱん）",
+   "晩｜甲板（かんぱん）"
+  ]
+ ],
+ "study": [
+  [
+   "位地",
+   "｜位地（いち）"
+  ],
+  [
+   "車夫",
+   "｜車夫（しゃふ）"
+  ],
+  [
+   "相違",
+   "｜相違（そうい）"
+  ],
+  [
+   "見物人",
+   "｜見物人（けんぶつにん）"
+  ],
+  [
+   "見物を",
+   "｜見物（けんぶつ）を"
+  ],
+  [
+   "奇体",
+   "｜奇体（きたい）"
+  ],
+  [
+   "妙境",
+   "｜妙境（みょうきょう）"
+  ],
+  [
+   "疑念",
+   "｜疑念（ぎねん）"
+  ],
+  [
+   "無遠慮",
+   "｜無遠慮（ぶえんりょ）"
+  ],
+  [
+   "彫刻",
+   "｜彫刻（ちょうこく）"
+  ],
+  [
+   "今時分",
+   "｜今時分（いまじぶん）"
+  ],
+  [
+   "いない時分",
+   "いない｜時分（じぶん）"
+  ],
+  [
+   "道具箱",
+   "｜道具箱（どうぐばこ）"
+  ],
+  [
+   "毎夜",
+   "｜毎夜（まいよ）"
+  ],
+  [
+   "帆柱",
+   "｜帆柱（ほばしら）"
+  ],
+  [
+   "大勢",
+   "｜大勢（おおぜい）"
+  ],
+  [
+   "水夫",
+   "｜水夫（すいふ）"
+  ],
+  [
+   "異人",
+   "｜異人（いじん）"
+  ],
+  [
+   "天文学",
+   "｜天文学（てんもんがく）"
+  ],
+  [
+   "信仰",
+   "｜信仰（しんこう）"
+  ],
+  [
+   "唱歌",
+   "｜唱歌（しょうか）"
+  ],
+  [
+   "縁が",
+   "｜縁（えん）が"
+  ],
+  [
+   "容易",
+   "｜容易（ようい）"
+  ],
+  [
+   "無限",
+   "｜無限（むげん）"
+  ],
+  [
+   "後悔",
+   "｜後悔（こうかい）"
+  ],
+  [
+   "恐怖",
+   "｜恐怖（きょうふ）"
+  ],
+  [
+   "眼中",
+   "｜眼中（がんちゅう）"
+  ]
+ ],
+ "keep": [
+  "仁王",
+  "今時分",
+  "委細",
+  "派手",
+  "衣裳",
+  "運慶"
+ ],
+ "say_fix": [
+  [
+   "五六間",
+   "ごろっけん"
+  ],
+  [
+   "その上松",
+   "そのうえまつ"
+  ],
+  [
+   "釣り合が",
+   "つりあいが"
+  ],
+  [
+   "追つかない",
+   "おっつかない"
+  ],
+  [
+   "追かける",
+   "おっかける"
+  ],
+  [
+   "或時",
+   "あるとき"
+  ],
+  [
+   "応でも",
+   "おうでも"
+  ],
+  [
+   "判らない",
+   "わからない"
+  ],
+  [
+   "解った",
+   "わかった"
+  ],
+  [
+   "分らない",
+   "わからない"
+  ],
+  [
+   "好い",
+   "いい"
+  ],
+  [
+   "今太い",
+   "いま太い"
+  ],
+  [
+   "東か",
+   "ひがしか"
+  ],
+  [
+   "我々",
+   "われわれ"
+  ],
+  [
+   "一人",
+   "ひとり"
+  ],
+  [
+   "二人",
+   "ふたり"
+  ],
+  [
+   "何でも",
+   "なんでも"
+  ],
+  [
+   "何だか",
+   "なんだか"
+  ],
+  [
+   "何となく",
+   "なんとなく"
+  ],
+  [
+   "無い",
+   "ない"
+  ],
+  [
+   "金槌",
+   "かなづち"
+  ],
+  [
+   "鑿",
+   "のみ"
+  ],
+  [
+   "槌",
+   "つち"
+  ],
+  [
+   "彫",
+   "ほ"
+  ],
+  [
+   "眉",
+   "まゆ"
+  ],
+  [
+   "薪",
+   "まき"
+  ],
+  [
+   "所",
+   "ところ"
+  ]
+ ],
+ "say_after": [
+  [
+   "今じぶん",
+   "今時分"
+  ]
+ ],
+ "en": [
+  "The Sixth Night",
+  "I heard it said that Unkei was carving Deva Kings at the main gate of Gokokuji, so I strolled over to see, and found a crowd already there ahead of me, busily trading the gossip of bystanders.",
+  "Five or six ken in front of the gate stood a great red pine, its trunk slanting across the tiles of the gate and stretching up into the distant blue sky. The green of the pine and the vermilion lacquer of the gate set each other off splendidly. And the pine was well placed: it cut diagonally across the left edge of the gate so as not to block the view, and spread wider as it rose until it jutted out over the roof — somehow old-fashioned. It made you think of the Kamakura period.",
+  "Yet the people watching were all, like me, men of Meiji. Rickshaw men were the most numerous of all. No doubt they were standing there because they were bored waiting for fares at the corner.",
+  "\"Big thing, isn't it,\" one was saying.",
+  "\"Must be a lot more work than making a person,\" another said.",
+  "Then again, there was a man who said, \"Well, Deva Kings! They still carve Deva Kings these days? Well, is that so. And here I thought Deva Kings were all old ones.\"",
+  "And there was a man who chimed in: \"They sure look strong. You know what they say? Since the old days, when it comes to who's strongest, nobody's as strong as a Deva King. They say he's stronger even than Yamato Takeru, you know.\" This man had his kimono hitched up at the back and wore no hat. He looked a thoroughly uneducated fellow.",
+  "Unkei paid no heed at all to what the onlookers said, and kept his chisel and mallet moving. He never once turned round. Perched up high, he went on carving out the area around the Deva King's face.",
+  "On his head Unkei wore something like a small eboshi cap, and the big sleeves of what might have been a suō robe were tied back behind him. He looked thoroughly antique. He did not match the chattering onlookers at all. I wondered how it was that Unkei was still alive at this late date. Thinking what a strange thing it was, I went on standing there watching.",
+  "But Unkei himself seemed to feel nothing strange or odd about it at all, and carved away with all his might. A young man who had been gazing up at this bearing turned to me and",
+  "began to praise him: \"That's Unkei for you. We don't exist in his eyes. His attitude is: the only heroes under heaven are the Deva King and I. Splendid.\"",
+  "I found these words interesting. So I glanced at the young man, and he said at once,",
+  "\"Look at how he uses that chisel and mallet. He has reached the sublime state of perfect freedom.\"",
+  "Unkei had just carved a thick eyebrow an inch high across, and the moment he turned the chisel's edge upright he brought the mallet down at a slant from above. He shaved off the hard wood in a single stroke, thick chips flew at the sound of the mallet — and in that instant the side of an angry nose with flaring nostrils rose up out of the wood. The way he set his blade was utterly bold. And he did not seem to harbor the slightest doubt.",
+  "\"How can he use the chisel so casually and still get exactly the brows and nose he wants?\" I said, half to myself, so impressed was I. Then the young man from before said,",
+  "\"Oh, he isn't making the brows and nose with the chisel. Brows and a nose just like those are buried in the wood, and he only digs them out with the strength of chisel and mallet. It's just like digging a stone out of the earth, so he can never go wrong.\"",
+  "Only then did it begin to dawn on me that this is what sculpture is. And if that was so, I thought, anyone could do it. So all at once I wanted to carve a Deva King myself, stopped watching, and hurried home.",
+  "I took a chisel and hammer out of the toolbox and went out back, where a pile of handy logs lay stacked — an oak that had fallen in the recent storm, which I had had the sawyer cut up for firewood.",
+  "I chose the biggest and set about carving it vigorously, but unfortunately no Deva King turned up. The next one too, by bad luck, I could not strike one in. There was no Deva King in the third either. I carved through the stacked firewood one log after another, but not one of them hid a Deva King. At last I realized that in the wood of Meiji there are no Deva Kings buried at all. And with that I more or less understood why Unkei is still alive today.",
+  "The Seventh Night",
+  "I was aboard some large ship.",
+  "Day after day and night after night, without the slightest pause, this ship spat black smoke and cut through the waves. It made a tremendous noise. But where it was going I did not know. Only, from the bottom of the waves a sun like a red-hot poker would rise. It would come up right over the tall mast and seem to hang there a while, then before you knew it, it had overtaken the big ship and gone on ahead. And in the end, like a red-hot poker, it would sink with a hiss back into the bottom of the waves. Each time, the blue waves far off would boil up the dark red of sappanwood. Then the ship, making its tremendous noise, would chase after it. But it never caught up.",
+  "Once I caught one of the ship's men and asked him.",
+  "\"Is this ship going west?\"",
+  "The man looked at me with a puzzled face for a while, then at last",
+  "asked back, \"Why?\"",
+  "\"Because it seems to be chasing the setting sun.\"",
+  "The ship's man laughed loudly and went off toward the other side.",
+  "\"The sun that goes west — does it end in the east? Is that true? The sun that rises in the east — is its home the west? Is that true too? Our bodies on the waves, our pillow the oar. Let her drift, let her drift,\" they were chanting. When I went to the bow, a crowd of sailors had gathered and were hauling on a thick sail rope.",
+  "I felt terribly forlorn. I did not know when I could get ashore. Nor did I know where we were going. All that was certain was that we spat black smoke and cut through the waves. Those waves were enormously wide. They looked endlessly blue. At times they turned purple, too. Only around the moving ship did they always foam pure white. I felt terribly forlorn. Rather than stay on such a ship, I thought, I might as well throw myself in and die.",
+  "There were many passengers. Most seemed to be foreigners, but they had all sorts of faces. Once when the sky clouded over and the ship rolled, a woman leaning on the rail was weeping and weeping. The handkerchief she wiped her eyes with looked white. On her body she wore a Western dress like printed calico. When I saw this woman, I realized I was not the only one who was sad.",
+  "One evening I went up on deck and was gazing at the stars alone when a foreigner came and asked whether I knew astronomy. I was bored enough that I was even thinking of dying. I had no need to know astronomy. I kept silent. Then the foreigner told me about the seven stars at the crown of Taurus. And he said that the stars and the sea were all made by God. Finally he asked whether I believed in God. I looked at the sky and kept silent.",
+  "Once when I went into the saloon, a young woman in showy clothes sat with her back to me playing the piano. Beside her a tall, fine-looking man stood singing a song. His mouth looked enormous. But the two of them seemed to care nothing at all for anything but each other. They seemed to have forgotten even that they were on a ship.",
+  "I grew more and more bored. At last I resolved to die. And so one evening, when there was no one about, I leapt boldly into the sea. But — the instant my feet left the deck and my ties with the ship were cut, I suddenly clung to my life. From the bottom of my heart I wished I hadn't. But it was too late. Like it or not, I had to go into the sea. Only, the ship must have been built very high, for though my body had left it, my feet would not easily reach the water. Yet with nothing to catch hold of, I drew nearer and nearer to the water. However much I drew my legs up, it came nearer. The water was black.",
+  "Meanwhile the ship, spitting black smoke as always, passed on by. Even a ship whose destination I didn't know, I realized for the first time, would have been better to stay on — and yet, unable to make any use of that realization, I fell quietly toward the black waves, carrying endless regret and terror."
+ ],
+ "notes": [
+  "云う＝言う、眼＝目、這入る＝入る、好い＝良い：漱石の常用字。わかるは「分らない・判らない・解った」と三通りに書き分けている。",
+  "拵（こしら）える＝作る。位地＝位置。釣り合＝釣り合い。或時＝ある時。浪＝波。挂（かか）る＝掛かる。",
+  "斜（なな）め・斜（はす）・斜（は）す：同じ「斜」に三通りのルビ。はす＝ななめ。",
+  "眉（まゆ）と眉（まみえ）：まみえは「眉目」の古い言い方で、眉や目もと。",
+  "彫る（ほる＝carve）と掘る（ほる＝dig）：若い男の「掘り出すまでだ」以降、漱石は二つの字を意図的に交ぜている。",
+  "私（わっし）ゃ＝私は、なんだってえますぜ＝何だと言いますよ、人あ無い＝人は無い：車夫たちの江戸っ子言葉。",
+  "煙（けぶり）＝けむり（古形）。捕（つら）まえる＝つかまえる（東京の古い口語）。追（おっ）かける＝追いかける、追つかない＝追いつかない。",
+  "本真（ほんま）＝本当（関西方言）。戢枕（かじまくら）＝楫枕、船旅で眠ること。「戢」は青空文庫では外字（JIS X 0213 1-84-66）。",
+  "手巾（ハンケチ）＝ハンカチ、洋琴（ピアノ）、サローン＝サロン：明治の外来語の表記。",
+  "金牛宮（きんぎゅうきゅう）＝おうし座、その頂の七星（しちせい）＝プレアデス星団（すばる）。素袍（すおう）は武士の礼服、蘇枋（すおう）は赤い染料：同音異義。",
+  "見たまえ：〜たまえ は対等以下の相手へのやわらかい男性の命令形。"
+ ],
+ "vocab": [
+  [
+   "評判",
+   "ひょうばん",
+   "reputation; talk of the town",
+   "うわさ"
+  ],
+  [
+   "下馬評",
+   "げばひょう",
+   "outsiders' gossip, idle speculation",
+   "うわさ／予想"
+  ],
+  [
+   "拵える",
+   "こしらえる",
+   "to make, prepare",
+   "作る"
+  ],
+  [
+   "相違ない",
+   "そういない",
+   "there is no doubt; must be",
+   "違いない"
+  ],
+  [
+   "頓着",
+   "とんじゃく／とんちゃく",
+   "concern, heed (usu. 頓着しない)",
+   "気にすること"
+  ],
+  [
+   "無造作",
+   "むぞうさ",
+   "effortless, casual, offhand",
+   "気軽に／簡単に"
+  ],
+  [
+   "疑念",
+   "ぎねん",
+   "doubt, misgiving",
+   "疑い"
+  ],
+  [
+   "怪訝",
+   "けげん",
+   "puzzled, dubious (怪訝な顔)",
+   "不思議そう"
+  ],
+  [
+   "心細い",
+   "こころぼそい",
+   "forlorn, uneasy, helpless",
+   "不安な"
+  ],
+  [
+   "際限",
+   "さいげん",
+   "limit, end (際限なく)",
+   "限り"
+  ],
+  [
+   "刹那",
+   "せつな",
+   "instant, moment",
+   "瞬間"
+  ],
+  [
+   "後悔",
+   "こうかい",
+   "regret",
+   "悔やむこと"
+  ]
+ ],
+ "grammar": [
+  {
+   "t": "〜までだ（〜までのことだ）",
+   "f": "動詞辞書形／た形＋までだ",
+   "n": "第六夜「鑿と槌の力で掘り出すまでだ」— 'it is merely / nothing more than'. 辞書形は「（他に方法がなければ）〜するだけだ」、た形は「〜しただけだ」。",
+   "ex": [
+    "バスがなければ、歩いて行くまでだ。",
+    "If there's no bus, I'll simply walk."
+   ]
+  },
+  {
+   "t": "〜さえ",
+   "f": "名詞（＋助詞）＋さえ／〜とさえ思う",
+   "n": "第七夜「死のうとさえ思っている」「船に乗っている事さえ忘れているよう」— 'even'; picks out an extreme case so that everything else follows.",
+   "ex": [
+    "忙しくて、水を飲む時間さえなかった。",
+    "I was so busy I didn't even have time to drink water."
+   ]
+  }
+ ],
+ "n1": "N1 では「〜までだ」「〜に相違ない」「〜とさえ」のような書き言葉の断定・強調がよく出る。既習の「〜や否や」も第六夜に再登場（鑿の歯を竪に返すや否や）。",
+ "quiz": [
+  {
+   "q": "若い男によれば、運慶はどうやって仁王の眉や鼻を作っているのか。",
+   "o": [
+    "木の中に埋まっている眉や鼻を掘り出しているだけだ",
+    "先に下絵を描いてから彫っている",
+    "鎌倉時代の古い仁王を写している",
+    "見物人の評判を聞いて形を決めている"
+   ],
+   "x": "「あの通りの眉や鼻が木の中に埋っているのを、鑿と槌の力で掘り出すまでだ」。"
+  },
+  {
+   "q": "家で薪を彫っても仁王が出てこなかったことから、自分は何を悟ったか。",
+   "o": [
+    "明治の木には仁王が埋まっていない",
+    "自分は鑿の使い方が下手だ",
+    "樫の木は硬すぎて彫れない",
+    "仁王は大きな木にしか入っていない"
+   ],
+   "x": "「明治の木にはとうてい仁王は埋っていないものだと悟った」。だから運慶が今日まで生きている理由もわかった。"
+  },
+  {
+   "q": "第七夜で、海へ飛び込んだ刹那に自分はどう感じたか。",
+   "o": [
+    "急に命が惜しくなり、よせばよかったと思った",
+    "やっと楽になれると安心した",
+    "船の男に助けを求めて叫んだ",
+    "遠くに陸が見えて嬉しくなった"
+   ],
+   "x": "「船と縁が切れたその刹那に、急に命が惜しくなった。心の底からよせばよかったと思った」。"
+  },
+  {
+   "q": "「森閑とした境内」の「森閑」に最も近い語はどれか。",
+   "o": [
+    "ひっそり",
+    "にぎやか",
+    "ひんやり",
+    "ぼんやり"
+   ],
+   "x": "森閑（しんかん）＝ひっそりと静まり返っているさま。第三夜で既習。"
+  },
+  {
+   "q": "「ベルが鳴るや否や、生徒たちは教室を飛び出した」の意味として正しいものは？",
+   "o": [
+    "ベルが鳴るとすぐに飛び出した",
+    "ベルが鳴るかどうか分からないうちに飛び出した",
+    "ベルが鳴らなかったので飛び出した",
+    "ベルが鳴ってからしばらくして飛び出した"
+   ],
+   "x": "〜や否や＝〜するとすぐに（第三夜で既習）。今日の第六夜にも「返すや否や」と出てくる。"
+  },
+  {
+   "q": "「突然の質問に狼狽えた」の「狼狽えた」の読みと意味は？",
+   "o": [
+    "うろたえた — あわてた",
+    "ためらった — 迷った",
+    "おびえた — 怖がった",
+    "とまどった — 困った"
+   ],
+   "x": "狼狽える（うろたえる）＝あわてる。第五夜で既習。"
+  }
+ ],
+ "voices": [
+  "gongitsune",
+  "tebukuro"
+ ]
+}

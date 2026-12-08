@@ -1,0 +1,5 @@
+kokoro-onnx==0.6.1
+misaki[ja]==0.9.4
+soundfile==0.14.0
+unidic-lite==1.0.8
+numpy
