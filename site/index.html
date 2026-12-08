@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>怪談 — 朗読と読解</title>
+<meta name="claude:search" content="A Japanese reading page for classic Meiji literature, one lesson per day. Each sentence can be tapped to hear it read aloud, with play, pause, resume and speed controls, furigana and English translation toggles. Below the text are vocabulary, grammar points and a short multiple-choice quiz, styled like a Japanese exam paper.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: quiet, literary; the same exam-paper look as N1 道場.
+   IDEA: a reading sheet from a Meiji book: each sentence a line you can tap to hear read aloud.
+   PICTURE: the night of 第一夜: deep sky, a falling star fragment, a pearl shell on the dark ground.
+   COLOUR and TYPE: 道場 paper and sheet, 藍 blue for the voice, 朱 red for marks; Shippori Mincho + Zen Kaku Gothic New.
+   LAYOUT: one 720px column: night band, player, 本文, 語彙, 文法, 意味, 確認, 復習. */
+:root{
+  --paper:#efe9dc;--sheet:#fbf8f2;--ink:#1f1c19;--muted:#6b6358;--line:#ddd4c4;
+  --ai:#1f4e8c;--ai-soft:#e3ecf7;--shu:#b3412e;--shu-soft:#f6e4dc;--ok:#197a5a;--ok-soft:#e2f3ec;--mark:#ffe58a;--kin:#8a5a00;
+  --night:#14213a;--night2:#0b1426;
+  --display:"Shippori Mincho","Hiragino Mincho ProN","Yu Mincho",serif;
+  --body:"Zen Kaku Gothic New","Hiragino Sans","Yu Gothic","Noto Sans JP",sans-serif;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){--paper:#0e1724;--sheet:#162132;--ink:#e5eaf2;--muted:#96a3b6;--line:#2b3b53;--ai:#86b4ec;--ai-soft:#1c2f49;--shu:#f07a66;--shu-soft:#3a201d;--ok:#5ec9a2;--ok-soft:#15322a;--mark:#5c4a0c;--kin:#e8c35a;--night:#0a1220;--night2:#050a14;color-scheme:dark}
+}
+:root[data-theme="dark"]{--paper:#0e1724;--sheet:#162132;--ink:#e5eaf2;--muted:#96a3b6;--line:#2b3b53;--ai:#86b4ec;--ai-soft:#1c2f49;--shu:#f07a66;--shu-soft:#3a201d;--ok:#5ec9a2;--ok-soft:#15322a;--mark:#5c4a0c;--kin:#e8c35a;--night:#0a1220;--night2:#050a14;color-scheme:dark}
+:root[data-theme="light"]{color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html,body{margin:0}
+body{background:var(--paper);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.8;overflow-x:clip;-webkit-text-size-adjust:100%}
+button,select,input{font:inherit;color:inherit}
+button{cursor:pointer}
+button:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--ai);outline-offset:2px}
+.wrap{max-width:720px;margin:0 auto;padding:0 16px 72px;display:flex;flex-direction:column;gap:20px}
+h1,h2,h3{font-family:var(--display);font-weight:700;margin:0;line-height:1.3;text-wrap:balance}
+h2{font-size:21px}
+.muted{color:var(--muted)} .small{font-size:14px;line-height:1.6}
+
+/* night band */
+.night{position:relative;margin:0 -16px;background:linear-gradient(180deg,var(--night2),var(--night));color:#eef2fa;overflow:hidden}
+.night svg{display:block;width:100%;height:clamp(240px,42vw,300px)}
+.title{position:absolute;left:20px;bottom:18px;right:20px;max-width:520px;text-shadow:0 1px 8px rgba(5,10,20,.8)}
+.title .ey{font-size:13px;color:#b9c6dd;letter-spacing:.04em}
+.title h1{font-size:clamp(32px,7vw,46px);line-height:1.1;letter-spacing:.06em;color:#fff}
+.title p{margin:4px 0 0;font-size:14px;color:#c9d3e6}
+
+/* sheets */
+.sheet{background:var(--sheet);border:1px solid var(--line);border-radius:6px;padding:20px;display:flex;flex-direction:column;gap:14px}
+.mondai{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;border-bottom:2px solid var(--ink);padding-bottom:8px}
+.mondai .tag{font-family:var(--display);font-weight:700;font-size:19px}
+.mondai .of{margin-left:auto;font-size:13px;color:var(--muted)}
+
+/* player */
+.player{position:sticky;top:0;z-index:5;background:var(--paper);border-bottom:1px solid var(--line);margin:0 -16px;padding:10px 16px;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.btn{border:1.5px solid var(--ink);background:var(--ink);color:var(--sheet);border-radius:6px;padding:9px 18px;font-weight:700;font-size:16px;min-height:44px}
+.btn.ghost{background:transparent;color:var(--ink);font-weight:500}
+.btn.ghost:hover{background:var(--ai-soft)}
+.btn:disabled{opacity:.4;cursor:default}
+.ctl{display:flex;align-items:center;gap:6px;font-size:13px;color:var(--muted)}
+select{font-size:14px;background:var(--sheet);border:1px solid var(--line);border-radius:6px;padding:6px 8px;max-width:190px;min-height:40px}
+input[type=range]{width:96px;accent-color:var(--ai)}
+.warn{font-size:14px;line-height:1.6;border-left:3px solid var(--shu);padding:2px 0 2px 12px}
+
+/* passage */
+.passage{font-family:var(--display);font-size:20px;line-height:2.3;margin:0}
+.s{border-radius:3px;cursor:pointer;transition:background .2s,box-shadow .2s;padding:1px 0}
+.s:hover{background:var(--ai-soft);box-shadow:0 0 0 2px var(--ai-soft)}
+.s.now{background:var(--mark);box-shadow:0 0 0 3px var(--mark)}
+.s sup{font-family:var(--body);font-size:10px;color:var(--muted);margin-right:2px}
+ruby rt{font-family:var(--body);font-size:.5em;color:var(--muted)}
+.noruby rt{visibility:hidden}
+.notes{display:flex;flex-direction:column;gap:4px;font-size:14px;line-height:1.6;border-top:1px dashed var(--line);padding-top:10px}
+.notes b{font-family:var(--display);font-size:16px}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.tog{display:flex;align-items:center;gap:6px;font-size:14px;color:var(--muted);cursor:pointer}
+.tog input{width:18px;height:18px;accent-color:var(--ai)}
+
+/* vocab */
+.voc{display:grid;grid-template-columns:44px minmax(0,1fr);gap:4px 12px;align-items:start;padding:10px 0;border-top:1px solid var(--line)}
+.voc:first-of-type{border-top:0}
+.say{width:40px;height:40px;border-radius:50%;border:1.5px solid var(--ai);background:transparent;color:var(--ai);font-size:13px;display:grid;place-items:center}
+.say:hover{background:var(--ai-soft)}
+.voc .w{font-family:var(--display);font-size:22px;line-height:1.3}
+.voc .r{font-size:14px;color:var(--ai);margin-left:8px;font-family:var(--body)}
+.voc .m{font-size:15px;line-height:1.55}
+.voc .mod{font-size:13px;color:var(--muted)}
+
+/* grammar */
+.lz{border:1px solid var(--line);border-left:3px solid var(--ai);border-radius:4px;padding:12px 14px;display:flex;flex-direction:column;gap:6px;font-size:15px;line-height:1.65}
+.lz .lt{font-family:var(--display);font-weight:700;font-size:21px}
+.lz .lf{font-size:14px;color:var(--ai)}
+.ex{display:flex;gap:10px;align-items:flex-start}
+.ex .jp{font-size:17px}
+.ex .en{display:block;font-size:13px;color:var(--muted)}
+.n1{border-left:3px solid var(--shu);padding:2px 0 2px 12px;font-size:15px;line-height:1.7}
+
+details{border:1px solid var(--line);border-radius:6px;padding:10px 14px;background:var(--sheet)}
+summary{cursor:pointer;font-weight:700;min-height:28px}
+.tr{font-size:16px;line-height:1.75;margin:10px 0 0}
+.tr span{display:block;margin-bottom:6px}
+
+/* quiz */
+.q{font-size:18px;line-height:1.7}
+.opts{display:flex;flex-direction:column;gap:10px}
+.opt{display:flex;gap:14px;align-items:center;text-align:left;background:var(--sheet);border:1px solid var(--line);border-radius:6px;padding:11px 14px;font-size:16px;line-height:1.6;width:100%;min-height:48px}
+.opt:hover:not(:disabled){border-color:var(--ai);background:var(--ai-soft)}
+.oval{flex:none;width:34px;height:22px;border:1.5px solid var(--ink);border-radius:50%;display:grid;place-items:center;font-size:12px;font-weight:700}
+.opt:disabled{cursor:default}
+.opt.right{border-color:var(--ok);background:var(--ok-soft)}
+.opt.right .oval{background:var(--ok);border-color:var(--ok);color:var(--sheet)}
+.opt.wrong{border-color:var(--shu);background:var(--shu-soft)}
+.opt.wrong .oval{background:var(--shu);border-color:var(--shu);color:var(--sheet)}
+.opt.dim{opacity:.55}
+.fb{border-radius:6px;padding:10px 14px;font-size:15px;line-height:1.65}
+.fb.ok{background:var(--ok-soft);color:var(--ok)} .fb.ng{background:var(--shu-soft);color:var(--shu)}
+.fb p{margin:0;color:var(--ink)}
+.qi{display:flex;flex-direction:column;gap:10px;padding-top:12px;border-top:1px dashed var(--line)}
+.qi:first-of-type{border-top:0;padding-top:0}
+.score{font-family:var(--display);font-size:18px}
+.luck{font-family:var(--display);font-size:22px;text-align:center;color:var(--shu);margin:6px 0 0}
+.src{font-size:13px;color:var(--muted);line-height:1.7}
+.src a{color:var(--ai)}
+.days{display:flex;gap:8px;overflow-x:auto;padding:2px 0 6px;scroll-snap-type:x mandatory}
+.dayb{flex:none;scroll-snap-align:start;border:1.5px solid var(--line);background:var(--sheet);border-radius:999px;padding:6px 14px;font-size:14px;line-height:1.3;min-height:40px;text-align:left}
+.dayb small{display:block;font-size:11px;color:var(--muted)}
+.dayb[aria-current="true"]{border-color:var(--ai);background:var(--ai-soft)}
+.para{margin:0 0 .9em;text-indent:1em}
+.para.q0{text-indent:0}
+.passage{margin:0}
+.pen{font-size:15px;line-height:1.7;color:var(--muted);border-left:2px solid var(--line);padding-left:10px;margin:-.4em 0 1em;font-family:var(--body);text-indent:0}
+.showen .pen{display:block}
+.pen{display:none}
+.prog{font-size:13px;color:var(--muted);margin-left:auto}
+@media (max-width:640px){.shellg{display:none}}
+@media (max-width:520px){.passage{font-size:18px;line-height:2.25}.sheet{padding:16px}select{max-width:150px}}
+@media (prefers-reduced-motion:reduce){.s{transition:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="night" aria-label="夢十夜">
+<svg viewBox="0 0 720 300" preserveAspectRatio="xMaxYMin slice" role="img" aria-label="Night sky with a falling star fragment above a pearl shell on dark ground">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#fff6d8" stop-opacity=".9"/><stop offset="1" stop-color="#fff6d8" stop-opacity="0"/></radialGradient>
+    <linearGradient id="trail" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff3c4" stop-opacity=".9"/></linearGradient>
+    <linearGradient id="shell" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4efe6"/><stop offset="1" stop-color="#b9b2c9"/></linearGradient>
+    <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b2a45"/><stop offset="1" stop-color="#0b1426"/></linearGradient>
+    <circle id="st" r="1.3" fill="#dfe6f5"/>
+  </defs>
+  <g opacity=".85">
+    <use href="#st" x="40" y="30"/><use href="#st" x="96" y="72"/><use href="#st" x="150" y="22"/><use href="#st" x="212" y="58"/><use href="#st" x="268" y="18"/>
+    <use href="#st" x="330" y="64"/><use href="#st" x="392" y="30"/><use href="#st" x="450" y="80"/><use href="#st" x="520" y="24"/><use href="#st" x="590" y="56"/>
+    <use href="#st" x="650" y="20"/><use href="#st" x="690" y="70"/><use href="#st" x="120" y="120"/><use href="#st" x="300" y="110"/><use href="#st" x="610" y="118"/>
+  </g>
+  <path d="M470 40 L590 150" stroke="url(#trail)" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="594" cy="154" r="26" fill="url(#glow)"/>
+  <path d="M594 146 l3 6 7 1 -5 5 1 7 -6 -3 -6 3 1 -7 -5 -5 7 -1z" fill="#fff6d8"/>
+  <path d="M0 238 C160 222 300 230 420 236 C540 242 640 228 720 232 L720 300 L0 300Z" fill="url(#ground)"/>
+  <g class="shellg" transform="translate(560 236)">
+    <ellipse cx="0" cy="10" rx="48" ry="7" fill="#050a14" opacity=".6"/>
+    <path d="M-44 6 C-40 -30 40 -30 44 6 Z" fill="url(#shell)"/>
+    <path d="M-30 4 C-22 -14 -10 -20 0 -22 M30 4 C22 -14 10 -20 0 -22 M-14 6 C-10 -10 -4 -16 0 -22 M14 6 C10 -10 4 -16 0 -22" stroke="#9b93ad" stroke-width="1.2" fill="none"/>
+    <path d="M-44 6 C-40 -30 40 -30 44 6" stroke="#fff" stroke-opacity=".6" stroke-width="1.2" fill="none"/>
+  </g>
+</svg>
+<div class="title">
+  <div class="ey" id="ey"></div>
+  <h1 id="ttl">夢十夜</h1>
+  <p id="sub">Tap any sentence to hear it read aloud</p>
+</div>
+</header>
+
+<nav class="days" id="days" aria-label="Days"></nav>
+
+<div class="player" role="group" aria-label="朗読">
+  <button class="btn" id="play">▶ 全文を聞く</button>
+  <button class="btn ghost" id="pause" disabled aria-pressed="false">❚❚ 一時停止</button>
+  <button class="btn ghost" id="stop" disabled>■ 止める</button>
+  <label class="ctl">声 <select id="voice" aria-label="Voice"></select></label>
+  <label class="ctl">速さ <input type="range" id="rate" min="0.7" max="1.3" step="0.05" value="1" aria-label="Speed"><span id="rateV">1.00</span></label>
+  <span class="prog" id="prog"></span>
+</div>
+<p class="warn" id="novoice" hidden></p>
+
+<section class="sheet" aria-labelledby="h-honbun">
+  <div class="mondai"><span class="tag" id="h-honbun">本文</span><span class="of" id="meta"></span></div>
+  <div class="passage" id="passage"><p class="muted">読み込み中…</p></div>
+  <div class="row">
+    <label class="tog"><input type="checkbox" id="ruby" checked> ふりがな</label>
+    <label class="tog"><input type="checkbox" id="slow"> 一文ずつ止まる</label>
+    <label class="tog"><input type="checkbox" id="en"> 段落ごとの英訳</label>
+  </div>
+  <div class="notes" id="notes"></div>
+</section>
+
+<section class="sheet" aria-labelledby="h-goi">
+  <div class="mondai"><span class="tag" id="h-goi">語彙</span><span class="of" id="vn"></span></div>
+  <div id="vocab"></div>
+</section>
+
+<section class="sheet" aria-labelledby="h-bunpou">
+  <div class="mondai"><span class="tag" id="h-bunpou">文法</span></div>
+  <div id="gram" style="display:flex;flex-direction:column;gap:12px"></div>
+  <p class="n1" id="n1" hidden></p>
+</section>
+
+<section class="sheet" aria-labelledby="h-kakunin">
+  <div class="mondai"><span class="tag" id="h-kakunin">確認・復習</span><span class="of score" id="score"></span></div>
+  <div id="quiz"></div>
+</section>
+
+<p class="luck" id="luck" hidden></p>
+<p class="src" id="src"></p>
+</div>
+
+<script>
+{
+const $ = id => document.getElementById(id);
+const esc = t => String(t).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+/* ruby markup in day files is limited to <ruby>, <rt>; everything else is escaped */
+const rb = t => esc(t).replace(/&lt;(\/?)(ruby|rt)&gt;/g,'<$1$2>');
+const VN = {gongitsune:'語り（やわらか）',tebukuro:'語り（落ち着き）',alpha:'標準',nezumi:'明るめ'};
+let D=null, date='', cur=null, queue=[], playing=false, voice='gongitsune', order=[];
+
+async function getJSON(u){const r=await fetch(u,{cache:'no-cache'}); if(!r.ok) throw new Error(u+' '+r.status); return r.json();}
+async function init(){
+  let idx=[];
+  try{idx=await getJSON('days/index.json');}catch(e){$('passage').innerHTML='<p class="warn">The lesson list could not be loaded.</p>';return;}
+  const want=(location.hash||'').slice(1);
+  const pick=idx.find(d=>'d'+d.date.replace(/-/g,'')===want)||idx[idx.length-1];
+  $('days').innerHTML=idx.map(d=>'<button class="dayb" data-d="'+esc(d.date)+'"><small>'+esc(d.date.slice(5).replace('-','/'))+' · Day '+esc(d.day)+'</small>'+esc(d.label)+'</button>').join('');
+  $('days').addEventListener('click',e=>{const b=e.target.closest('.dayb'); if(b) load(b.dataset.d);});
+  load(pick.date);
+}
+async function load(d){
+  stopAll();
+  try{D=await getJSON('days/'+d+'.json');}catch(e){$('passage').innerHTML='<p class="warn">This day could not be loaded.</p>';return;}
+  date=d; try{history.replaceState(null,'','#d'+d.replace(/-/g,''));}catch(e){}
+  document.querySelectorAll('.dayb').forEach(b=>b.setAttribute('aria-current',String(b.dataset.d===d)));
+  const cb=document.querySelector('.dayb[aria-current="true"]'); if(cb) cb.scrollIntoView({inline:'center',block:'nearest'});
+  render();
+}
+function render(){
+  $('ey').textContent=D.work+' · '+D.part+' · '+D.date;
+  $('ttl').textContent=D.title;
+  $('meta').textContent='約'+D.chars+'字 · 青空文庫より';
+  order=[];
+  $('passage').innerHTML=D.paras.map((p,i)=>'<p class="para'+(/^[「（]/.test(p.s[0].h)?' q0':'')+'">'+p.s.map((s,j)=>{order.push([i,j]);return '<span class="s" data-k="'+i+'_'+j+'" tabindex="0" role="button">'+rb(s.h)+'</span>';}).join('')+'</p><p class="pen">'+esc(p.en)+'</p>').join('');
+  $('notes').innerHTML='<b>表記メモ</b>'+D.notes.map(n=>'<span>'+esc(n)+'</span>').join('');
+  $('vn').textContent=D.vocab.length+'語';
+  $('vocab').innerHTML=D.vocab.map((v,i)=>'<div class="voc"><button class="say" data-a="w'+i+'" aria-label="'+esc(v[0])+'を聞く">▶</button><div><span class="w">'+esc(v[0])+'</span><span class="r">'+esc(v[1])+'</span><div class="m">'+esc(v[2])+'</div><div class="mod">today: '+esc(v[3])+'</div></div></div>').join('');
+  $('gram').innerHTML=D.grammar.map((g,i)=>'<div class="lz"><span class="lt">'+esc(g.t)+'</span><span class="lf">'+esc(g.f)+'</span><span>'+esc(g.n)+'</span><div class="ex"><button class="say" data-a="g'+i+'" aria-label="例文を聞く">▶</button><span class="jp">'+esc(g.ex[0])+'<span class="en">'+esc(g.ex[1])+'</span></span></div></div>').join('');
+  $('n1').hidden=!D.n1; $('n1').textContent=D.n1||'';
+  $('luck').hidden=!D.luck; $('luck').textContent=D.luck||'';
+  $('src').innerHTML='Text: <a href="'+esc(D.source)+'">青空文庫 '+esc(D.work)+'</a> (public domain). Rubies on the original are kept; a few extra readings are study aids. Audio: Kokoro-82M female voices, readings set by hand. Next: '+esc(D.next);
+  let sv=null; try{sv=localStorage.getItem('yume-v2');}catch(e){}
+  voice=D.voices.includes(sv)?sv:D.voices[0];
+  $('voice').innerHTML=D.voices.map(v=>'<option value="'+esc(v)+'">'+esc(VN[v]||v)+'</option>').join('');
+  $('voice').value=voice;
+  $('prog').textContent='';
+  quiz();
+}
+$('voice').addEventListener('change',e=>{voice=e.target.value;try{localStorage.setItem('yume-v2',voice);}catch(err){}});
+$('rate').addEventListener('input',e=>{$('rateV').textContent=(+e.target.value).toFixed(2); if(cur) cur.playbackRate=+e.target.value;});
+$('ruby').addEventListener('change',e=>$('passage').classList.toggle('noruby',!e.target.checked));
+$('en').addEventListener('change',e=>$('passage').classList.toggle('showen',e.target.checked));
+
+function mark(k){document.querySelectorAll('.s').forEach(el=>el.classList.toggle('now',el.dataset.k===k)); const n=document.querySelector('.s.now'); if(n&&playing&&queue.length>=0) n.scrollIntoView({block:'center',behavior:'smooth'});}
+/* audio v2: one mp3 per voice per day (audio/<date>/<voice>.mp3); D.audio.t[voice] = [[start,end],…] for every sentence in reading order, then vocab, then grammar */
+let tick=0, curWatch=null, paused=false, resumeHook=null;
+function setPause(p){paused=p;$('pause').textContent=p?'▶ 再開':'❚❚ 一時停止';$('pause').setAttribute('aria-pressed',String(p));}
+function pauseAll(){if(paused||!cur) return; setPause(true); cancelAnimationFrame(tick); cur.pause();}
+function resumeAll(){
+  if(!paused) return; setPause(false);
+  if(resumeHook){const h=resumeHook;resumeHook=null;h();return;}
+  const pr=cur.play(); if(pr&&pr.catch) pr.catch(()=>{});
+  if(curWatch) tick=requestAnimationFrame(curWatch);
+}
+$('pause').addEventListener('click',()=>paused?resumeAll():pauseAll());
+function segOf(name){
+  const T=D.audio.t[voice]; if(!T) return null;
+  let k;
+  if(name[0]==='w') k=order.length+(+name.slice(1));
+  else if(name[0]==='g') k=order.length+D.vocab.length+(+name.slice(1));
+  else k=order.findIndex(o=>o[0]+'_'+o[1]===name);
+  return T[k]||null;
+}
+function audioErr(onend){$('novoice').hidden=false;$('novoice').textContent='An audio file could not be loaded. Try reloading the page.';onend&&onend();}
+function playSeg(name,onend){
+  cancelAnimationFrame(tick);
+  if(cur){cur.onended=null;cur.pause();}
+  const src='audio/'+date+'/'+voice+'.mp3', sg=segOf(name);
+  if(!sg){audioErr(onend);return;}
+  if(!cur||cur._src!==src){cur=new Audio(src);cur._src=src;cur.preload='auto';}
+  const a=cur, end=sg[1];
+  a.preservesPitch=true; a.playbackRate=+$('rate').value;
+  a.onerror=()=>audioErr(onend);
+  const fin=()=>{cancelAnimationFrame(tick);a.onended=null;a.pause();onend&&onend();};
+  a.onended=fin;
+  const watch=()=>{if(a.currentTime>=end-0.02){fin();return;} tick=requestAnimationFrame(watch);};
+  curWatch=watch;
+  const go=()=>{a.currentTime=sg[0]; const pr=a.play(); if(pr&&pr.catch) pr.catch(()=>{}); tick=requestAnimationFrame(watch);};
+  if(a.readyState>=1) go(); else a.addEventListener('loadedmetadata',go,{once:true});
+}
+function playFile(name,onend0){
+  setPause(false); resumeHook=null; $('pause').disabled=false;
+  const onend=()=>{ if(!playing){$('pause').disabled=true;setPause(false);} onend0&&onend0(); };
+  if(D.audio&&D.audio.v===2){playSeg(name,onend);return;}
+  curWatch=null;
+  cancelAnimationFrame(tick);
+  if(cur){cur.onended=null;cur.pause();}
+  cur=new Audio('audio/'+date+'/'+voice+'_'+name+'.mp3');
+  cur.preservesPitch=true; cur.playbackRate=+$('rate').value;
+  cur.onended=onend; cur.onerror=()=>{$('novoice').hidden=false;$('novoice').textContent='An audio file could not be loaded. Try reloading the page.';onend&&onend();};
+  const pr=cur.play(); if(pr&&pr.catch) pr.catch(()=>{});
+}
+function stopAll(){queue=[];playing=false;cancelAnimationFrame(tick);if(cur){cur.onended=null;cur.pause();}mark('');setPause(false);resumeHook=null;$('pause').disabled=true;$('stop').disabled=true;$('play').textContent='▶ 全文を聞く';$('prog').textContent='';}
+function next(){
+  if(!queue.length){stopAll();return;}
+  const k=queue.shift(); playing=true; mark(k);
+  const n=order.length-queue.length; $('prog').textContent=n+' / '+order.length;
+  playFile(k,()=>{
+    if(!playing) return;
+    const go=()=>{ if(!playing) return; if(paused){resumeHook=next;return;} next(); };
+    if($('slow').checked&&queue.length) setTimeout(go,1400); else go();
+  });
+}
+function playFrom(start,all){queue=all?order.slice(start).map(o=>o[0]+'_'+o[1]):[order[start][0]+'_'+order[start][1]];playing=true;$('stop').disabled=false;$('play').textContent='▶ 最初から';next();}
+$('play').addEventListener('click',()=>playFrom(0,true));
+$('stop').addEventListener('click',stopAll);
+function tapS(el){const i=order.findIndex(o=>o[0]+'_'+o[1]===el.dataset.k); playFrom(i,playing);}
+$('passage').addEventListener('click',e=>{const s=e.target.closest('.s'); if(s) tapS(s);});
+$('passage').addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.classList.contains('s')){e.preventDefault();tapS(e.target);}});
+document.addEventListener('click',e=>{const b=e.target.closest('.say'); if(!b) return; queue=[];playing=false;mark('');$('stop').disabled=true;playFile(b.dataset.a,null);});
+document.addEventListener('keydown',e=>{if(e.key==='k'&&!e.target.closest('input,select,textarea')&&!$('pause').disabled){e.preventDefault();paused?resumeAll():pauseAll();}});
+
+/* quiz: first option is correct; shuffled for display */
+let done=0,right=0;
+function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
+function quiz(){
+  done=0;right=0;$('score').textContent='';
+  $('quiz').innerHTML=D.quiz.map((q,qi)=>{const o=shuffle(q.o.map((_,k)=>k));return '<div class="qi" data-q="'+qi+'"><div class="q">'+esc(q.q)+'</div><div class="opts">'+o.map((k,n)=>'<button class="opt" data-k="'+k+'"><span class="oval">'+(n+1)+'</span><span>'+esc(q.o[k])+'</span></button>').join('')+'</div><div class="fb" hidden></div></div>';}).join('');
+}
+$('quiz').addEventListener('click',e=>{
+  const b=e.target.closest('.opt'); if(!b||b.disabled) return;
+  const box=b.closest('.qi'), q=D.quiz[+box.dataset.q], ok=b.dataset.k==='0';
+  box.querySelectorAll('.opt').forEach(o=>{o.disabled=true; if(o.dataset.k==='0') o.classList.add('right'); else if(o!==b) o.classList.add('dim');});
+  if(!ok) b.classList.add('wrong');
+  const fb=box.querySelector('.fb'); fb.hidden=false; fb.className='fb '+(ok?'ok':'ng');
+  fb.innerHTML='<b>'+(ok?'○ 正解':'× 不正解')+'</b><p>'+esc(q.x)+'</p>';
+  done++; if(ok) right++; $('score').textContent=right+' / '+done;
+});
+init();
+}
+</script>
+</body>
+</html>

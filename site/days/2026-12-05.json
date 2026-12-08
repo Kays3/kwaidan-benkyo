@@ -1,0 +1,1257 @@
+{
+ "date": "2026-12-05",
+ "day": 1,
+ "work": "夏目漱石『夢十夜』(1908)",
+ "part": "第一夜（全文）",
+ "title": "こんな夢を見た。",
+ "source": "https://www.aozora.gr.jp/cards/000148/files/799_14972.html",
+ "chars": 1753,
+ "next": "第二夜「こんな夢を見た。和尚の室を退がって…」",
+ "paras": [
+  {
+   "s": [
+    {
+     "h": "こんな夢を見た。",
+     "say": "こんな夢を見た。"
+    }
+   ],
+   "en": "I dreamed this."
+  },
+  {
+   "s": [
+    {
+     "h": "<ruby>腕組<rt>うでぐみ</rt></ruby>をして<ruby>枕元<rt>まくらもと</rt></ruby>に<ruby>坐<rt>すわ</rt></ruby>っていると、<ruby>仰向<rt>あおむき</rt></ruby>に寝た女が、静かな声でもう死にますと云う。",
+     "say": "腕組をして枕元にすわっていると、あおむきに寝たおんなが、静かな声でもうしにますという。"
+    },
+    {
+     "h": "女は長い髪を枕に敷いて、<ruby>輪郭<rt>りんかく</rt></ruby>の<ruby>柔<rt>やわ</rt></ruby>らかな<ruby>瓜実<rt>うりざね</rt></ruby><ruby>顔<rt>がお</rt></ruby>をその中に横たえている。",
+     "say": "おんなは長い髪を枕に敷いて、りんかくのやわらかなうりざねがおをその中に横たえている。"
+    },
+    {
+     "h": "<ruby>真白<rt>まっしろ</rt></ruby>な<ruby>頬<rt>ほお</rt></ruby>の底に温かい血の色がほどよく差して、<ruby>唇<rt>くちびる</rt></ruby>の色は<ruby>無論<rt>むろん</rt></ruby>赤い。",
+     "say": "まっしろな頬の底に温かい血の色がほどよく差して、くちびるの色は無論赤い。"
+    },
+    {
+     "h": "とうてい死にそうには見えない。",
+     "say": "とうてい死にそうには見えない。"
+    },
+    {
+     "h": "しかし女は静かな声で、もう死にますと<ruby>判然<rt>はっきり</rt></ruby>云った。",
+     "say": "しかしおんなは静かな声で、もうしにますとはっきりいった。"
+    },
+    {
+     "h": "自分も<ruby>確<rt>たしか</rt></ruby>にこれは死ぬなと思った。",
+     "say": "じぶんもたしかにこれは死ぬなと思った。"
+    },
+    {
+     "h": "そこで、そうかね、もう死ぬのかね、と上から<ruby>覗<rt>のぞ</rt></ruby>き込むようにして聞いて見た。",
+     "say": "そこで、そうかね、もう死ぬのかね、と上からのぞき込むようにして聞いて見た。"
+    },
+    {
+     "h": "死にますとも、と云いながら、女はぱっちりと眼を<ruby>開<rt>あ</rt></ruby>けた。",
+     "say": "しにますとも、といいながら、おんなはぱっちりとめをあけた。"
+    },
+    {
+     "h": "大きな<ruby>潤<rt>うるおい</rt></ruby>のある眼で、長い<ruby>睫<rt>まつげ</rt></ruby>に包まれた中は、ただ一面に<ruby>真黒<rt>まっくろ</rt></ruby>であった。",
+     "say": "大きなうるおいのあるめで、長いまつげに包まれた中は、ただ一面にまっくろであった。"
+    },
+    {
+     "h": "その真黒な<ruby>眸<rt>ひとみ</rt></ruby>の奥に、自分の姿が<ruby>鮮<rt>あざやか</rt></ruby>に浮かんでいる。",
+     "say": "そのまっくろなひとみの奥に、じぶんの姿があざやかに浮かんでいる。"
+    }
+   ],
+   "en": "I was sitting by a pillow with my arms folded, and a woman lying on her back said in a quiet voice that she was about to die. Her long hair was spread over the pillow, and her soft oval face lay in the middle of it. Warm blood showed faintly beneath her pale white cheeks, and her lips were, of course, red. She did not look at all like someone about to die. Still, in her quiet voice, she said clearly that she was going to die now. I too thought: yes, she really is going to die. So I leaned over and looked down into her face and asked, \"Is that so? Are you going to die now?\" \"Yes, I am,\" she said, and opened her eyes wide. They were large, moist eyes, and inside the long lashes they were black all over. Deep in those black pupils my own figure floated, vivid and clear."
+  },
+  {
+   "s": [
+    {
+     "h": "自分は<ruby>透<rt>す</rt></ruby>き<ruby>徹<rt>とお</rt></ruby>るほど深く見えるこの<ruby>黒眼<rt>くろめ</rt></ruby>の<ruby>色沢<rt>つや</rt></ruby>を眺めて、これでも死ぬのかと思った。",
+     "say": "じぶんはすきとおるほど深く見えるこのくろめのつやを眺めて、これでも死ぬのかと思った。"
+    },
+    {
+     "h": "それで、ねんごろに枕の<ruby>傍<rt>そば</rt></ruby>へ口を付けて、死ぬんじゃなかろうね、大丈夫だろうね、とまた聞き返した。",
+     "say": "それで、ねんごろに枕のそばへ口を付けて、死ぬんじゃなかろうね、大丈夫だろうね、とまた聞き返した。"
+    },
+    {
+     "h": "すると女は黒い眼を眠そうに<ruby>睜<rt>みはっ</rt></ruby>たまま、やっぱり静かな声で、でも、死ぬんですもの、仕方がないわと云った。",
+     "say": "するとおんなは黒いめを眠そうにみはったまま、やっぱり静かな声で、でも、死ぬんですもの、仕方がないわといった。"
+    }
+   ],
+   "en": "Looking at the lustre of those black eyes, so deep you could see right through them, I thought: can she really die like this? So I put my mouth close to the pillow and asked again, gently, \"You won't die, will you? You'll be all right?\" Then, still with her black eyes opened wide and sleepy, she said in the same quiet voice, \"But I am going to die. It can't be helped.\""
+  },
+  {
+   "s": [
+    {
+     "h": "じゃ、<ruby>私<rt>わたし</rt></ruby>の顔が見えるかいと<ruby>一心<rt>いっしん</rt></ruby>に聞くと、見えるかいって、そら、そこに、写ってるじゃありませんかと、にこりと笑って見せた。",
+     "say": "じゃ、わたしの顔が見えるかいといっしんに聞くと、見えるかいって、そら、そこに、写ってるじゃありませんかと、にこりと笑って見せた。"
+    },
+    {
+     "h": "自分は黙って、顔を枕から離した。",
+     "say": "じぶんは黙って、顔を枕から離した。"
+    },
+    {
+     "h": "腕組をしながら、どうしても死ぬのかなと思った。",
+     "say": "腕組をしながら、どうしても死ぬのかなと思った。"
+    }
+   ],
+   "en": "\"Then can you see my face?\" I asked earnestly. \"See it? Look, there it is, reflected right there,\" she said, and smiled. I said nothing and drew my face back from the pillow. With my arms folded, I wondered whether she really had to die."
+  },
+  {
+   "s": [
+    {
+     "h": "しばらくして、女がまたこう云った。",
+     "say": "しばらくして、おんながまたこういった。"
+    }
+   ],
+   "en": "After a while, the woman spoke again."
+  },
+  {
+   "s": [
+    {
+     "h": "「死んだら、<ruby>埋<rt>う</rt></ruby>めて下さい。",
+     "say": "死んだら、うめて下さい。"
+    },
+    {
+     "h": "大きな<ruby>真珠貝<rt>しんじゅがい</rt></ruby>で穴を掘って。",
+     "say": "大きなしんじゅがいで穴をほって。"
+    },
+    {
+     "h": "そうして天から落ちて来る星の<ruby>破片<rt>かけ</rt></ruby>を<ruby>墓標<rt>はかじるし</rt></ruby>に置いて下さい。",
+     "say": "そうして天から落ちて来る星のかけをはかじるしに置いて下さい。"
+    },
+    {
+     "h": "そうして墓の傍に待っていて下さい。",
+     "say": "そうして墓のそばに待っていて下さい。"
+    },
+    {
+     "h": "また<ruby>逢<rt>あ</rt></ruby>いに来ますから」",
+     "say": "またあいに来ますから"
+    }
+   ],
+   "en": "\"When I die, bury me. Dig the hole with a large pearl shell. Then set a fragment of a star that falls from the sky on the grave as its marker. And wait for me by the grave. I will come to see you again.\""
+  },
+  {
+   "s": [
+    {
+     "h": "自分は、いつ逢いに来るかねと聞いた。",
+     "say": "じぶんは、いつあいに来るかねと聞いた。"
+    }
+   ],
+   "en": "I asked when she would come."
+  },
+  {
+   "s": [
+    {
+     "h": "「日が出るでしょう。",
+     "say": "日が出るでしょう。"
+    },
+    {
+     "h": "それから日が沈むでしょう。",
+     "say": "それから日が沈むでしょう。"
+    },
+    {
+     "h": "それからまた出るでしょう、そうしてまた沈むでしょう。",
+     "say": "それからまた出るでしょう、そうしてまた沈むでしょう。"
+    },
+    {
+     "h": "――赤い日が東から西へ、東から西へと落ちて行くうちに、――あなた、待っていられますか」",
+     "say": "赤い日が東から西へ、東から西へと落ちて行くうちに、あなた、待っていられますか"
+    }
+   ],
+   "en": "\"The sun will rise, won't it. Then it will set. Then it will rise again, and set again. While the red sun falls from east to west, east to west... can you wait for me?\""
+  },
+  {
+   "s": [
+    {
+     "h": "自分は黙って<ruby>首肯<rt>うなず</rt></ruby>いた。",
+     "say": "じぶんは黙ってうなずいた。"
+    },
+    {
+     "h": "女は静かな調子を一段張り上げて、",
+     "say": "おんなは静かな調子をいちだん張り上げて、"
+    }
+   ],
+   "en": "I nodded without a word. The woman raised her quiet tone a step,"
+  },
+  {
+   "s": [
+    {
+     "h": "「百年待っていて下さい」",
+     "say": "ひゃくねん待っていて下さい"
+    },
+    {
+     "h": "と思い切った声で云った。",
+     "say": "と思い切った声でいった。"
+    }
+   ],
+   "en": "\"Wait for me for a hundred years,\" she said in a resolute voice."
+  },
+  {
+   "s": [
+    {
+     "h": "「百年、私の墓の<ruby>傍<rt>そば</rt></ruby>に坐って待っていて下さい。",
+     "say": "ひゃくねん、わたしの墓のそばにすわって待っていて下さい。"
+    },
+    {
+     "h": "きっと逢いに来ますから」",
+     "say": "きっとあいに来ますから"
+    }
+   ],
+   "en": "\"A hundred years. Sit by my grave and wait. I will surely come to see you.\""
+  },
+  {
+   "s": [
+    {
+     "h": "自分はただ待っていると答えた。",
+     "say": "じぶんはただ待っていると答えた。"
+    },
+    {
+     "h": "すると、黒い<ruby>眸<rt>ひとみ</rt></ruby>のなかに<ruby>鮮<rt>あざやか</rt></ruby>に見えた自分の姿が、ぼうっと<ruby>崩<rt>くず</rt></ruby>れて来た。",
+     "say": "すると、黒いひとみのなかにあざやかに見えたじぶんの姿が、ぼうっとくずれて来た。"
+    },
+    {
+     "h": "静かな水が動いて写る影を乱したように、流れ出したと思ったら、女の眼がぱちりと閉じた。",
+     "say": "静かな水が動いて写る影を乱したように、流れ出したと思ったら、おんなのめがぱちりと閉じた。"
+    },
+    {
+     "h": "長い<ruby>睫<rt>まつげ</rt></ruby>の間から涙が頬へ垂れた。",
+     "say": "長いまつげの間からなみだが頬へ垂れた。"
+    },
+    {
+     "h": "――もう死んでいた。",
+     "say": "もう死んでいた。"
+    }
+   ],
+   "en": "I only answered that I would wait. Then my figure, which had been so clear in her black pupils, began to blur and crumble. Just as I thought it had started to flow away, like a reflection broken when still water moves, her eyes closed with a snap. A tear ran from between her long lashes onto her cheek. She was already dead."
+  },
+  {
+   "s": [
+    {
+     "h": "自分はそれから庭へ下りて、真珠貝で穴を掘った。",
+     "say": "じぶんはそれから庭へおりて、しんじゅがいで穴をほった。"
+    },
+    {
+     "h": "真珠貝は大きな<ruby>滑<rt>なめら</rt></ruby>かな<ruby>縁<rt>ふち</rt></ruby>の<ruby>鋭<rt>する</rt></ruby>どい貝であった。",
+     "say": "しんじゅがいは大きななめらかなふちのするどい貝であった。"
+    },
+    {
+     "h": "土をすくうたびに、貝の裏に月の光が差してきらきらした。",
+     "say": "土をすくうたびに、貝の裏に月の光が差してきらきらした。"
+    },
+    {
+     "h": "<ruby>湿<rt>しめ</rt></ruby>った土の<ruby>匂<rt>におい</rt></ruby>もした。",
+     "say": "しめった土のにおいもした。"
+    },
+    {
+     "h": "穴はしばらくして掘れた。",
+     "say": "穴はしばらくしてほれた。"
+    },
+    {
+     "h": "女をその中に入れた。",
+     "say": "おんなをその中に入れた。"
+    },
+    {
+     "h": "そうして柔らかい土を、上からそっと掛けた。",
+     "say": "そうして柔らかい土を、上からそっと掛けた。"
+    },
+    {
+     "h": "掛けるたびに真珠貝の裏に月の光が差した。",
+     "say": "掛けるたびにしんじゅがいの裏に月の光が差した。"
+    }
+   ],
+   "en": "Then I went down into the garden and dug a hole with the pearl shell. It was a large shell, smooth, with a sharp edge. Each time I scooped up earth, moonlight fell on the inside of the shell and made it glitter. There was the smell of damp soil, too. After a while the hole was dug. I laid the woman in it. Then I gently covered her from above with soft earth. Each time I covered her, moonlight shone on the inside of the pearl shell."
+  },
+  {
+   "s": [
+    {
+     "h": "それから星の<ruby>破片<rt>かけ</rt></ruby>の落ちたのを拾って来て、かろく土の上へ乗せた。",
+     "say": "それから星のかけの落ちたのを拾って来て、かろく、つちの上へ乗せた。"
+    },
+    {
+     "h": "星の破片は丸かった。",
+     "say": "星のかけは丸かった。"
+    },
+    {
+     "h": "長い間大空を落ちている<ruby>間<rt>ま</rt></ruby>に、<ruby>角<rt>かど</rt></ruby>が取れて<ruby>滑<rt>なめら</rt></ruby>かになったんだろうと思った。",
+     "say": "長い間大空を落ちているまに、かどが取れてなめらかになったんだろうと思った。"
+    },
+    {
+     "h": "<ruby>抱<rt>だ</rt></ruby>き<ruby>上<rt>あ</rt></ruby>げて土の上へ置くうちに、自分の胸と手が少し暖くなった。",
+     "say": "だきあげて土の上へ置くうちに、じぶんの胸と手が少しあたたかくなった。"
+    }
+   ],
+   "en": "Then I picked up a fallen star fragment and set it lightly on the earth. The fragment was round. I thought it must have lost its corners and grown smooth during its long fall through the sky. As I lifted it in my arms and set it on the earth, my chest and hands grew a little warm."
+  },
+  {
+   "s": [
+    {
+     "h": "自分は<ruby>苔<rt>こけ</rt></ruby>の上に坐った。",
+     "say": "じぶんはこけの上にすわった。"
+    },
+    {
+     "h": "これから百年の間こうして待っているんだなと考えながら、腕組をして、丸い<ruby>墓石<rt>はかいし</rt></ruby>を眺めていた。",
+     "say": "これからひゃくねんの間こうして待っているんだなと考えながら、腕組をして、丸いはかいしを眺めていた。"
+    },
+    {
+     "h": "そのうちに、女の云った通り日が東から出た。",
+     "say": "そのうちに、おんなのいった通り日が東から出た。"
+    },
+    {
+     "h": "大きな赤い日であった。",
+     "say": "大きな赤い日であった。"
+    },
+    {
+     "h": "それがまた女の云った通り、やがて西へ落ちた。",
+     "say": "それがまたおんなのいった通り、やがて西へ落ちた。"
+    },
+    {
+     "h": "赤いまんまでのっと落ちて行った。",
+     "say": "赤いまんまでのっと落ちて行った。"
+    },
+    {
+     "h": "一つと自分は<ruby>勘定<rt>かんじょう</rt></ruby>した。",
+     "say": "一つとじぶんはかんじょうした。"
+    }
+   ],
+   "en": "I sat down on the moss. Thinking that from now on I would wait like this for a hundred years, I folded my arms and gazed at the round gravestone. Before long, just as she had said, the sun rose in the east. It was a big red sun. And again just as she had said, it soon fell in the west. It went down, still red, without a sound. \"One,\" I counted."
+  },
+  {
+   "s": [
+    {
+     "h": "しばらくするとまた<ruby>唐紅<rt>からくれない</rt></ruby>の<ruby>天道<rt>てんとう</rt></ruby>がのそりと<ruby>上<rt>のぼ</rt></ruby>って来た。",
+     "say": "しばらくするとまたからくれないのてんとうがのそりとのぼって来た。"
+    },
+    {
+     "h": "そうして黙って沈んでしまった。",
+     "say": "そうして黙って沈んでしまった。"
+    },
+    {
+     "h": "二つとまた勘定した。",
+     "say": "二つとまた勘定した。"
+    }
+   ],
+   "en": "After a while a crimson sun came slowly climbing up again. And it sank in silence. \"Two,\" I counted again."
+  },
+  {
+   "s": [
+    {
+     "h": "自分はこう云う風に一つ二つと勘定して行くうちに、赤い日をいくつ見たか分らない。",
+     "say": "じぶんはこういう風に一つ二つと勘定して行くうちに、赤い日をいくつ見たか分らない。"
+    },
+    {
+     "h": "勘定しても、勘定しても、しつくせないほど赤い日が頭の上を通り越して行った。",
+     "say": "勘定しても、勘定しても、しつくせないほど赤い日が頭の上を通り越して行った。"
+    },
+    {
+     "h": "それでも百年がまだ来ない。",
+     "say": "それでもひゃくねんがまだ来ない。"
+    },
+    {
+     "h": "しまいには、<ruby>苔<rt>こけ</rt></ruby>の<ruby>生<rt>は</rt></ruby>えた丸い石を眺めて、自分は女に<ruby>欺<rt>だま</rt></ruby>されたのではなかろうかと思い出した。",
+     "say": "しまいには、こけのはえた丸い石を眺めて、じぶんはおんなにだまされたのではなかろうかと思い出した。"
+    }
+   ],
+   "en": "As I went on counting like this, one, two, I lost track of how many red suns I had seen. Counting and counting, more red suns than I could ever count passed over my head. And still the hundred years did not come. In the end, gazing at the round, moss-covered stone, I began to wonder whether the woman had deceived me."
+  },
+  {
+   "s": [
+    {
+     "h": "すると石の下から<ruby>斜<rt>はす</rt></ruby>に自分の方へ向いて青い<ruby>茎<rt>くき</rt></ruby>が伸びて来た。",
+     "say": "すると石の下からはすにじぶんの方へ向いて青いくきが伸びて来た。"
+    },
+    {
+     "h": "見る間に長くなってちょうど自分の胸のあたりまで来て留まった。",
+     "say": "見る間に長くなってちょうどじぶんの胸のあたりまで来てとまった。"
+    },
+    {
+     "h": "と思うと、すらりと<ruby>揺<rt>ゆら</rt></ruby>ぐ<ruby>茎<rt>くき</rt></ruby>の<ruby>頂<rt>いただき</rt></ruby>に、心持首を<ruby>傾<rt>かたぶ</rt></ruby>けていた細長い<ruby>一輪<rt>いちりん</rt></ruby>の<ruby>蕾<rt>つぼみ</rt></ruby>が、ふっくらと<ruby>弁<rt>はなびら</rt></ruby>を開いた。",
+     "say": "と思うと、すらりとゆらぐくきのいただきに、こころもち首をかたぶけていた細長い一輪のつぼみが、ふっくらとはなびらを開いた。"
+    },
+    {
+     "h": "真白な<ruby>百合<rt>ゆり</rt></ruby>が鼻の先で骨に<ruby>徹<rt>こた</rt></ruby>えるほど匂った。",
+     "say": "まっしろなゆりが鼻の先で骨にこたえるほど匂った。"
+    },
+    {
+     "h": "そこへ<ruby>遥<rt>はるか</rt></ruby>の上から、ぽたりと<ruby>露<rt>つゆ</rt></ruby>が落ちたので、花は自分の重みでふらふらと動いた。",
+     "say": "そこへはるかの上から、ぽたりとつゆが落ちたので、花はじぶんの重みでふらふらと動いた。"
+    },
+    {
+     "h": "自分は首を前へ出して冷たい露の<ruby>滴<rt>したた</rt></ruby>る、白い<ruby>花弁<rt>はなびら</rt></ruby>に<ruby>接吻<rt>せっぷん</rt></ruby>した。",
+     "say": "じぶんは首を前へ出して冷たいつゆのしたたる、白いはなびらにせっぷんした。"
+    },
+    {
+     "h": "自分が百合から顔を離す<ruby>拍子<rt>ひょうし</rt></ruby>に思わず、遠い空を見たら、<ruby>暁<rt>あかつき</rt></ruby>の星がたった一つ<ruby>瞬<rt>またた</rt></ruby>いていた。",
+     "say": "じぶんが百合から顔を離すひょうしに思わず、遠い空を見たら、あかつきの星がたった一つまたたいていた。"
+    }
+   ],
+   "en": "Then from under the stone a green stem came growing slantwise toward me. In a moment it grew long, reached just about to my chest, and stopped. And then, at the top of the gently swaying stem, a single slender bud, its head tilted a little, softly opened its petals. A pure white lily, right under my nose, gave off a scent that pierced to the bone. Just then a drop of dew fell from far above, and the flower swayed under its own weight. I leaned my head forward and kissed the white petal dripping with cold dew. As I drew my face away from the lily, I happened to look at the distant sky, and a single morning star was twinkling there."
+  },
+  {
+   "s": [
+    {
+     "h": "「百年はもう来ていたんだな」",
+     "say": "ひゃくねんはもう来ていたんだな"
+    },
+    {
+     "h": "とこの時始めて気がついた。",
+     "say": "とこの時はじめて気がついた。"
+    }
+   ],
+   "en": "\"So the hundred years had already come,\" I realised then for the first time."
+  }
+ ],
+ "notes": [
+  "坐る = 座る, 云う = 言う: older spellings Sōseki uses throughout.",
+  "判然 has the ruby はっきり: a reading given for meaning (当て字-style). On its own it is はんぜん.",
+  "仰向（あおむき）: modern Japanese prefers 仰向け. 眸（ひとみ）= 瞳. 欺（だま）す = 騙す.",
+  "天道（てんとう）= the sun, as in お天道様. 唐紅（からくれない）= deep crimson, a classical colour word.",
+  "睜（みはっ）たまま: 睜る = 見張る, to open the eyes wide. 傾（かたぶ）ける is an old form of かたむける."
+ ],
+ "vocab": [
+  [
+   "覗き込む",
+   "のぞきこむ",
+   "to peer into",
+   "same today"
+  ],
+  [
+   "鮮やか",
+   "あざやか",
+   "vivid, clear",
+   "same today"
+  ],
+  [
+   "ねんごろに",
+   "ねんごろに",
+   "kindly, with care",
+   "丁寧に・親切に"
+  ],
+  [
+   "一心に",
+   "いっしんに",
+   "earnestly, with all one's heart",
+   "夢中で・熱心に"
+  ],
+  [
+   "首肯く",
+   "うなずく",
+   "to nod",
+   "頷く／うなずく"
+  ],
+  [
+   "思い切った",
+   "おもいきった",
+   "resolute, bold",
+   "決心した"
+  ],
+  [
+   "勘定する",
+   "かんじょうする",
+   "to count",
+   "数える (today 勘定 = the bill)"
+  ],
+  [
+   "欺く",
+   "あざむく／だます",
+   "to deceive",
+   "騙す"
+  ],
+  [
+   "拍子に",
+   "ひょうしに",
+   "at the moment of, by the momentum of",
+   "〜したとたんに"
+  ],
+  [
+   "暁",
+   "あかつき",
+   "dawn, daybreak",
+   "夜明け"
+  ]
+ ],
+ "grammar": [
+  {
+   "t": "とうてい〜ない（到底〜ない）",
+   "f": "とうてい + negative / impossibility",
+   "n": "\"Cannot possibly / by no means.\" 「とうてい死にそうには見えない」: she did not look at all like someone about to die.",
+   "ex": [
+    "この量の仕事は、一日ではとうてい終わらない。",
+    "There is no way this much work will be done in a day."
+   ]
+  },
+  {
+   "t": "〜うちに（変化が起こる間）",
+   "f": "V辞書形／Vている + うちに",
+   "n": "\"While X goes on, (a change happens).\" 「勘定して行くうちに、赤い日をいくつ見たか分らない」「置くうちに、胸と手が少し暖くなった」.",
+   "ex": [
+    "話しているうちに、だんだん気分が楽になった。",
+    "As we talked, I gradually felt better."
+   ]
+  }
+ ],
+ "n1": "N1 link: とうてい is always followed by a negative or impossibility (〜ない, 〜わけがない, 〜べくもない). 〜うちに in N1 is usually the \"change happened while…\" use, not \"before it is too late\": pick it when the second half describes an unplanned change.",
+ "quiz": [
+  {
+   "q": "確認①：女の様子は、死にそうに見えたか。",
+   "o": [
+    "見えなかった。頬に血の色が差し、唇も赤かったから。",
+    "見えた。静かな声で「もう死にます」と言ったから。",
+    "見えた。顔が真白で、血の色がまったくなかったから。",
+    "見えなかった。女はにこにこ笑って冗談を言っていたから。"
+   ],
+   "x": "「真白な頬の底に温かい血の色がほどよく差して…とうてい死にそうには見えない」. Her words say she is dying; her looks say otherwise."
+  },
+  {
+   "q": "確認②：女が墓標にしてほしいと頼んだものは何か。",
+   "o": [
+    "天から落ちて来る星の破片",
+    "大きな真珠貝",
+    "丸い苔の生えた石",
+    "白い百合の花"
+   ],
+   "x": "「天から落ちて来る星の破片を墓標に置いて下さい」. The pearl shell is for digging; the lily comes at the end."
+  },
+  {
+   "q": "確認③：「百年はもう来ていたんだな」と気づいたのは、何を見たときか。",
+   "o": [
+    "百合が咲き、暁の星が一つ瞬いているのを見たとき",
+    "赤い日が百回沈むのを数え終えたとき",
+    "女が石の下から出て来るのを見たとき",
+    "真珠貝の裏に月の光が差したとき"
+   ],
+   "x": "The lily (the woman returning) and the morning star come together. He had lost count of the suns, so it is not ②."
+  },
+  {
+   "q": "復習：「もちろん」の文語的な言い方はどれか。",
+   "o": [
+    "無論",
+    "判然",
+    "仰向",
+    "腕組"
+   ],
+   "x": "無論（むろん）= もちろん."
+  },
+  {
+   "q": "復習：「枕元」の読みはどれか。",
+   "o": [
+    "まくらもと",
+    "ちんげん",
+    "まくらげん",
+    "ちんもと"
+   ],
+   "x": "枕元（まくらもと）= bedside."
+  },
+  {
+   "q": "復習：「とうてい」の後に続けられるのはどれか。",
+   "o": [
+    "間に合わない",
+    "間に合うだろう",
+    "間に合いたい",
+    "間に合った"
+   ],
+   "x": "とうてい + negative."
+  }
+ ],
+ "voices": [
+  "gongitsune",
+  "tebukuro"
+ ],
+ "luck": "明日のN1、頑張ってください！",
+ "audio": {
+  "v": 2,
+  "t": {
+   "gongitsune": [
+    [
+     0.0,
+     2.875
+    ],
+    [
+     2.875,
+     13.075
+    ],
+    [
+     13.075,
+     23.6
+    ],
+    [
+     23.6,
+     33.025
+    ],
+    [
+     33.025,
+     36.675
+    ],
+    [
+     36.675,
+     43.55
+    ],
+    [
+     43.55,
+     48.625
+    ],
+    [
+     48.625,
+     57.3
+    ],
+    [
+     57.3,
+     63.875
+    ],
+    [
+     63.875,
+     73.35
+    ],
+    [
+     73.35,
+     80.95
+    ],
+    [
+     80.95,
+     91.0
+    ],
+    [
+     91.0,
+     101.925
+    ],
+    [
+     101.925,
+     114.55
+    ],
+    [
+     114.55,
+     128.3
+    ],
+    [
+     128.3,
+     133.6
+    ],
+    [
+     133.6,
+     139.375
+    ],
+    [
+     139.375,
+     143.925
+    ],
+    [
+     143.925,
+     147.575
+    ],
+    [
+     147.575,
+     152.0
+    ],
+    [
+     152.0,
+     159.35
+    ],
+    [
+     159.35,
+     164.15
+    ],
+    [
+     164.15,
+     167.2
+    ],
+    [
+     167.2,
+     171.9
+    ],
+    [
+     171.9,
+     174.625
+    ],
+    [
+     174.625,
+     178.425
+    ],
+    [
+     178.425,
+     184.475
+    ],
+    [
+     184.475,
+     194.2
+    ],
+    [
+     194.2,
+     198.075
+    ],
+    [
+     198.075,
+     203.375
+    ],
+    [
+     203.375,
+     206.75
+    ],
+    [
+     206.75,
+     210.175
+    ],
+    [
+     210.175,
+     216.5
+    ],
+    [
+     216.5,
+     219.575
+    ],
+    [
+     219.575,
+     224.075
+    ],
+    [
+     224.075,
+     233.4
+    ],
+    [
+     233.4,
+     244.275
+    ],
+    [
+     244.275,
+     249.725
+    ],
+    [
+     249.725,
+     252.375
+    ],
+    [
+     252.375,
+     258.975
+    ],
+    [
+     258.975,
+     265.325
+    ],
+    [
+     265.325,
+     272.375
+    ],
+    [
+     272.375,
+     275.95
+    ],
+    [
+     275.95,
+     279.65
+    ],
+    [
+     279.65,
+     283.25
+    ],
+    [
+     283.25,
+     288.825
+    ],
+    [
+     288.825,
+     295.025
+    ],
+    [
+     295.025,
+     303.325
+    ],
+    [
+     303.325,
+     306.7
+    ],
+    [
+     306.7,
+     315.975
+    ],
+    [
+     315.975,
+     324.575
+    ],
+    [
+     324.575,
+     328.65
+    ],
+    [
+     328.65,
+     340.225
+    ],
+    [
+     340.225,
+     346.2
+    ],
+    [
+     346.2,
+     349.525
+    ],
+    [
+     349.525,
+     355.825
+    ],
+    [
+     355.825,
+     359.65
+    ],
+    [
+     359.65,
+     363.825
+    ],
+    [
+     363.825,
+     371.0
+    ],
+    [
+     371.0,
+     375.3
+    ],
+    [
+     375.3,
+     378.8
+    ],
+    [
+     378.8,
+     388.475
+    ],
+    [
+     388.475,
+     398.1
+    ],
+    [
+     398.1,
+     402.075
+    ],
+    [
+     402.075,
+     412.9
+    ],
+    [
+     412.9,
+     420.7
+    ],
+    [
+     420.7,
+     428.225
+    ],
+    [
+     428.225,
+     441.975
+    ],
+    [
+     441.975,
+     448.85
+    ],
+    [
+     448.85,
+     458.7
+    ],
+    [
+     458.7,
+     467.65
+    ],
+    [
+     467.65,
+     479.55
+    ],
+    [
+     479.55,
+     483.1
+    ],
+    [
+     483.1,
+     487.0
+    ],
+    [
+     487.0,
+     489.175
+    ],
+    [
+     489.475,
+     491.475
+    ],
+    [
+     491.775,
+     493.8
+    ],
+    [
+     494.1,
+     496.05
+    ],
+    [
+     496.35,
+     498.3
+    ],
+    [
+     498.6,
+     500.775
+    ],
+    [
+     501.075,
+     503.125
+    ],
+    [
+     503.425,
+     505.325
+    ],
+    [
+     505.625,
+     507.525
+    ],
+    [
+     507.825,
+     509.8
+    ],
+    [
+     510.1,
+     515.6
+    ],
+    [
+     515.9,
+     521.275
+    ]
+   ],
+   "tebukuro": [
+    [
+     0.0,
+     2.575
+    ],
+    [
+     2.575,
+     12.575
+    ],
+    [
+     12.575,
+     23.0
+    ],
+    [
+     23.0,
+     32.15
+    ],
+    [
+     32.15,
+     35.55
+    ],
+    [
+     35.55,
+     41.95
+    ],
+    [
+     41.95,
+     46.675
+    ],
+    [
+     46.675,
+     54.925
+    ],
+    [
+     54.925,
+     61.225
+    ],
+    [
+     61.225,
+     70.475
+    ],
+    [
+     70.475,
+     77.8
+    ],
+    [
+     77.8,
+     87.525
+    ],
+    [
+     87.525,
+     98.175
+    ],
+    [
+     98.175,
+     110.6
+    ],
+    [
+     110.6,
+     123.975
+    ],
+    [
+     123.975,
+     129.025
+    ],
+    [
+     129.025,
+     134.45
+    ],
+    [
+     134.45,
+     138.75
+    ],
+    [
+     138.75,
+     142.225
+    ],
+    [
+     142.225,
+     146.175
+    ],
+    [
+     146.175,
+     152.85
+    ],
+    [
+     152.85,
+     157.375
+    ],
+    [
+     157.375,
+     160.1
+    ],
+    [
+     160.1,
+     164.625
+    ],
+    [
+     164.625,
+     167.125
+    ],
+    [
+     167.125,
+     170.65
+    ],
+    [
+     170.65,
+     176.375
+    ],
+    [
+     176.375,
+     185.85
+    ],
+    [
+     185.85,
+     189.45
+    ],
+    [
+     189.45,
+     194.325
+    ],
+    [
+     194.325,
+     197.375
+    ],
+    [
+     197.375,
+     200.55
+    ],
+    [
+     200.55,
+     206.6
+    ],
+    [
+     206.6,
+     209.4
+    ],
+    [
+     209.4,
+     213.4
+    ],
+    [
+     213.4,
+     222.45
+    ],
+    [
+     222.45,
+     232.925
+    ],
+    [
+     232.925,
+     237.95
+    ],
+    [
+     237.95,
+     240.375
+    ],
+    [
+     240.375,
+     246.875
+    ],
+    [
+     246.875,
+     252.9
+    ],
+    [
+     252.9,
+     259.4
+    ],
+    [
+     259.4,
+     262.6
+    ],
+    [
+     262.6,
+     265.875
+    ],
+    [
+     265.875,
+     269.15
+    ],
+    [
+     269.15,
+     274.35
+    ],
+    [
+     274.35,
+     280.125
+    ],
+    [
+     280.125,
+     288.25
+    ],
+    [
+     288.25,
+     291.3
+    ],
+    [
+     291.3,
+     300.2
+    ],
+    [
+     300.2,
+     308.4
+    ],
+    [
+     308.4,
+     312.0
+    ],
+    [
+     312.0,
+     323.45
+    ],
+    [
+     323.45,
+     328.875
+    ],
+    [
+     328.875,
+     331.85
+    ],
+    [
+     331.85,
+     337.65
+    ],
+    [
+     337.65,
+     341.05
+    ],
+    [
+     341.05,
+     344.45
+    ],
+    [
+     344.45,
+     350.875
+    ],
+    [
+     350.875,
+     354.85
+    ],
+    [
+     354.85,
+     357.9
+    ],
+    [
+     357.9,
+     367.125
+    ],
+    [
+     367.125,
+     376.55
+    ],
+    [
+     376.55,
+     380.05
+    ],
+    [
+     380.05,
+     390.625
+    ],
+    [
+     390.625,
+     398.225
+    ],
+    [
+     398.225,
+     405.45
+    ],
+    [
+     405.45,
+     418.925
+    ],
+    [
+     418.925,
+     425.5
+    ],
+    [
+     425.5,
+     435.075
+    ],
+    [
+     435.075,
+     444.025
+    ],
+    [
+     444.025,
+     455.55
+    ],
+    [
+     455.55,
+     458.8
+    ],
+    [
+     458.8,
+     462.25
+    ],
+    [
+     462.25,
+     464.175
+    ],
+    [
+     464.475,
+     466.325
+    ],
+    [
+     466.625,
+     468.475
+    ],
+    [
+     468.775,
+     470.5
+    ],
+    [
+     470.8,
+     472.45
+    ],
+    [
+     472.75,
+     474.65
+    ],
+    [
+     474.95,
+     476.85
+    ],
+    [
+     477.15,
+     478.8
+    ],
+    [
+     479.1,
+     480.775
+    ],
+    [
+     481.075,
+     482.75
+    ],
+    [
+     483.05,
+     488.3
+    ],
+    [
+     488.6,
+     493.55
+    ]
+   ]
+  }
+ }
+}

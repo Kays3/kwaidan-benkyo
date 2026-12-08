@@ -1,0 +1,149 @@
+# Japanese reading: log, plan and banks
+
+Rebuilt on 2026-12-09 from the published day files (2026-12-05 to 2026-12-09). The original
+version of this file was not available. Words and grammar taught before 2026-12-05 (the earlier
+short-story lessons) are missing from the banks below; the 2026-12-05 review questions show at
+least 無論 and 枕元 were taught then. Add them back if the old log turns up.
+
+## Goal
+
+Read modern classics first published before 1929, aiming at JLPT N1-level reading. Short stories
+first. One new day per run, published to the reading page with recorded audio when the TTS setup
+works.
+
+## Current work
+
+小泉八雲『怪談』, Japanese translation on Aozora Bunko (author page: person258).
+
+- 耳無芳一の話, translated by 戸川明三 (card 42927). Aozora 底本: 小泉八雲全集第八卷 家庭版,
+  第一書房, 1937. The card gives no 初出. The NDL catalogue lists the first edition of 第一書房's
+  小泉八雲全集 as 1926–1928, with 第八卷 dated 1927. The catalogue record has no table of contents, so
+  "怪談 is in the 1927 第八卷" is inferred from the 家庭版 volume numbering, not confirmed.
+- The other 怪談 stories on Aozora are translated by 田部隆次 and have the same 1937 底本:
+  おしどり (59734), お貞のはなし (59735), 雪女 (50326), ろくろ首 (50327), 青柳のはなし (59733),
+  食人鬼 (59736), 十六日桜 (59737). A search of the author page for むじな, 乳母, 鏡と鐘, 安芸, 力ばか
+  and 蓬莱 found nothing; 策略, 葬られたる秘密, 日まわり and 虫 were not searched.
+
+Story order: the 2026-12-09 run did not fetch the book's table of contents. Before starting the next
+story, confirm the order of 『怪談』 from a source (not from memory) and record it here. Only the eight
+Aozora cards above are known to be available.
+
+## Plan
+
+| Day | Date | Part | Paragraphs (Aozora, 0-based) | Approx. chars |
+| --- | --- | --- | --- | --- |
+| 1 | 2026-12-09 | 耳無芳一の話（一） | 0–10 | 2,721 |
+| 2 | next run | 耳無芳一の話（二） | 11–32 (ends as the servants drag Hōichi home) | ~2,800 |
+| 3 | after that | 耳無芳一の話（三） | 33–51 (the sutra, the ears, the ending) | ~2,450 |
+
+The story is about 7,970 characters, so it runs across three days.
+
+## Next start
+
+耳無芳一の話（二）, Aozora paragraph 11: 「芳一は気楽にしているようにと云われ、座蒲団が自分のために備えられているのを知った。」
+Gaiji in this part: paragraph 23 「言い[しんにゅう＋官]れる」 (= 逭れる, いいのがれる), paragraph 28 「錚錚
+[口＋戛][口＋戛]」. Map them in tools/build_mimi1.py's GAIJI table (copy it to build_mimi2.py).
+
+## Paused work
+
+- 夏目漱石『夢十夜』: 第一夜 to 第七夜 are done (2026-12-05 to 2026-12-08). Resume at 第八夜
+  「床屋の敷居を跨いだら、白い着物を着てかたまっていた三四人が…」. (An older note said "paused at
+  第六夜"; the published 2026-12-08 day covers 第六夜・第七夜.)
+- The older short-story plan comes after 怪談. Its list was in the original log and is not recoverable
+  from the day files.
+
+## Vocabulary bank (since 2026-12-05)
+
+| Word | Reading | Meaning | Day |
+| --- | --- | --- | --- |
+| 覗き込む | のぞきこむ | to peer into | 2026-12-05 |
+| 鮮やか | あざやか | vivid, clear | 2026-12-05 |
+| ねんごろに | ねんごろに | kindly, with care | 2026-12-05 |
+| 一心に | いっしんに | earnestly | 2026-12-05 |
+| 首肯く | うなずく | to nod | 2026-12-05 |
+| 思い切った | おもいきった | resolute, bold | 2026-12-05 |
+| 勘定する | かんじょうする | to count | 2026-12-05 |
+| 欺く | あざむく | to deceive | 2026-12-05 |
+| 拍子に | ひょうしに | at the moment of | 2026-12-05 |
+| 暁 | あかつき | dawn | 2026-12-05 |
+| 森閑 | しんかん | hushed | 2026-12-06 |
+| 悟る | さとる | to realise | 2026-12-06 |
+| 口惜しい | くやしい | vexing | 2026-12-06 |
+| 辱める | はずかしめる | to humiliate | 2026-12-06 |
+| 現前する | げんぜんする | to appear before one's eyes | 2026-12-06 |
+| 忽然 | こつぜん | suddenly | 2026-12-06 |
+| 好加減 | いいかげん | haphazard | 2026-12-06 |
+| 打遣る | うっちゃる | to throw away | 2026-12-06 |
+| 躊躇する | ちゅうちょする | to hesitate | 2026-12-06 |
+| 際どい | きわどい | a close call | 2026-12-06 |
+| 嘲る | あざける | to mock | 2026-12-06 |
+| 据える | すえる | to set firmly | 2026-12-07 |
+| 澄ます | すます | to look unconcerned | 2026-12-07 |
+| 頬張る | ほおばる | to stuff one's cheeks | 2026-12-07 |
+| 遠慮 | えんりょ | restraint | 2026-12-07 |
+| 生擒（生け捕り） | いけどり | capturing alive | 2026-12-07 |
+| 素樸（素朴） | そぼく | simple, artless | 2026-12-07 |
+| 屈服する | くっぷくする | to submit | 2026-12-07 |
+| 一応 | いちおう | for the time being | 2026-12-07 |
+| 狼狽える | うろたえる | to be flustered | 2026-12-07 |
+| 勇ましい | いさましい | brave, stirring | 2026-12-07 |
+| しきりなしに | しきりなしに | incessantly | 2026-12-07 |
+| 真似 | まね | imitation | 2026-12-07 |
+| 評判 | ひょうばん | reputation | 2026-12-08 |
+| 下馬評 | げばひょう | idle speculation | 2026-12-08 |
+| 拵える | こしらえる | to make | 2026-12-08 |
+| 相違ない | そういない | must be | 2026-12-08 |
+| 頓着 | とんじゃく | heed | 2026-12-08 |
+| 無造作 | むぞうさ | casual, offhand | 2026-12-08 |
+| 疑念 | ぎねん | doubt | 2026-12-08 |
+| 怪訝 | けげん | puzzled | 2026-12-08 |
+| 心細い | こころぼそい | forlorn | 2026-12-08 |
+| 際限 | さいげん | limit, end | 2026-12-08 |
+| 刹那 | せつな | instant | 2026-12-08 |
+| 後悔 | こうかい | regret | 2026-12-08 |
+| 怨霊 | おんりょう | vengeful ghost | 2026-12-09 |
+| 祟る | たたる | to haunt, curse | 2026-12-09 |
+| 凌駕する | りょうがする | to surpass | 2026-12-09 |
+| 招じる | しょうじる | to invite in | 2026-12-09 |
+| 檀家 | だんか | temple parishioner family | 2026-12-09 |
+| 跫音 | あしおと | sound of footsteps | 2026-12-09 |
+| 無作法 | ぶさほう | rude | 2026-12-09 |
+| 威嚇 | いかく | threat | 2026-12-09 |
+| 即刻 | そっこく | at once | 2026-12-09 |
+| 巧者 | こうしゃ | skilful | 2026-12-09 |
+| 見当が付かない | けんとうがつかない | to have no idea | 2026-12-09 |
+| 証拠 | しょうこ | proof | 2026-12-09 |
+
+Also seen in review questions before 2026-12-05: 無論, 枕元.
+
+## Grammar covered
+
+| Point | Form | Day |
+| --- | --- | --- |
+| とうてい〜ない | とうてい + negative | 2026-12-05 |
+| 〜うちに（変化が起こる間） | V辞書形／Vている + うちに | 2026-12-05 |
+| 〜はずはない（〜ぬはずはなかろう） | Vない形＋はずはない | 2026-12-06 |
+| 〜や否や | V辞書形＋や否や | 2026-12-06 |
+| 〜ながら（逆接） | 名詞／形容詞語幹＋ながら | 2026-12-07 |
+| 〜ずに（〜ないで） | Vない形＋ずに | 2026-12-07 |
+| 〜までだ（〜までのことだ） | V辞書形／た形＋までだ | 2026-12-08 |
+| 〜さえ | 名詞（＋助詞）＋さえ | 2026-12-08 |
+| 〜に外ならない | 名詞＋に外ならない | 2026-12-09 |
+| 〜得る／〜得ない | Vます形＋得る／得ない | 2026-12-09 |
+
+Mentioned in N1 lines but not taught as a point: 〜に相違ない (taught as vocab), 〜とさえ, 〜すら, 定めし〜であろう.
+
+## Log
+
+| Date | Day | Part | New words | Grammar | Audio |
+| --- | --- | --- | --- | --- | --- |
+| 2026-12-09 | 怪談 1 | 耳無芳一の話（一）, paras 0–10 | 12 | 〜に外ならない, 〜得る／得ない | no (scripts missing) |
+| 2026-12-08 | 夢十夜 4 | 第六夜・第七夜 | 12 | 〜までだ, 〜さえ | yes |
+| 2026-12-07 | 夢十夜 3 | 第四夜・第五夜 | 12 | 〜ながら, 〜ずに | yes |
+| 2026-12-06 | 夢十夜 2 | 第二夜・第三夜 | 11 | 〜はずはない, 〜や否や | yes |
+| 2026-12-05 | 夢十夜 1 | 第一夜 | 10 | とうてい〜ない, 〜うちに | yes |
+
+2026-12-09 run notes: the build host's SSH alias was missing and was added. The original docs and
+gen_day2.py / attach_audio.py were not found, so
+the day went out without audio. The page title is now 「怪談 — 朗読と読解」; the publish service
+wrapped index.html in an extra document skeleton (outer doctype and a default style block).

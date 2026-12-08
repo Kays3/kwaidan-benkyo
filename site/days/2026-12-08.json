@@ -1,0 +1,1807 @@
+{
+ "date": "2026-12-08",
+ "day": 4,
+ "work": "夏目漱石『夢十夜』(1908)",
+ "part": "第六夜・第七夜",
+ "title": "運慶が護国寺の山門で仁王を刻んでいると云う評判だから…",
+ "source": "https://www.aozora.gr.jp/cards/000148/files/799_14972.html",
+ "chars": 3071,
+ "next": "第八夜「床屋の敷居を跨いだら、白い着物を着てかたまっていた三四人が…」",
+ "paras": [
+  {
+   "s": [
+    {
+     "h": "第六夜",
+     "say": "だいろくや"
+    }
+   ],
+   "en": "The Sixth Night"
+  },
+  {
+   "s": [
+    {
+     "h": "<ruby>運慶<rt>うんけい</rt></ruby>が<ruby>護国寺<rt>ごこくじ</rt></ruby>の山門で<ruby>仁王<rt>におう</rt></ruby>を刻んでいると云う評判だから、散歩ながら行って見ると、自分より先にもう<ruby>大勢<rt>おおぜい</rt></ruby>集まって、しきりに<ruby>下馬評<rt>げばひょう</rt></ruby>をやっていた。",
+     "say": "運慶がごこくじの山門で仁王を刻んでいるという評判だから、散歩ながら行って見ると、じぶんより先にもうおおぜい集まって、しきりにげばひょうをやっていた。"
+    }
+   ],
+   "en": "I heard it said that Unkei was carving Deva Kings at the main gate of Gokokuji, so I strolled over to see, and found a crowd already there ahead of me, busily trading the gossip of bystanders."
+  },
+  {
+   "s": [
+    {
+     "h": "山門の前五六間の所には、大きな赤松があって、その幹が<ruby>斜<rt>なな</rt></ruby>めに山門の<ruby>甍<rt>いらか</rt></ruby>を隠して、遠い青空まで<ruby>伸<rt>の</rt></ruby>びている。",
+     "say": "山門の前ごろっけんのところには、大きな赤松があって、その幹がななめに山門のいらかを隠して、遠い青空までのびている。"
+    },
+    {
+     "h": "松の緑と<ruby>朱塗<rt>しゅぬり</rt></ruby>の門が互いに<ruby>照<rt>うつ</rt></ruby>り合ってみごとに見える。",
+     "say": "松の緑としゅぬりの門が互いにうつり合ってみごとに見える。"
+    },
+    {
+     "h": "その上松の<ruby>位地<rt>いち</rt></ruby>が好い。",
+     "say": "そのうえまつのいちがいい。"
+    },
+    {
+     "h": "門の左の端を<ruby>眼障<rt>めざわり</rt></ruby>にならないように、<ruby>斜<rt>はす</rt></ruby>に切って行って、上になるほど幅を広く屋根まで<ruby>突出<rt>つきだ</rt></ruby>しているのが何となく古風である。",
+     "say": "門の左の端をめざわりにならないように、はすに切って行って、上になるほど幅を広く屋根までつきだしているのがなんとなく古風である。"
+    },
+    {
+     "h": "鎌倉時代とも思われる。",
+     "say": "鎌倉時代とも思われる。"
+    }
+   ],
+   "en": "Five or six ken in front of the gate stood a great red pine, its trunk slanting across the tiles of the gate and stretching up into the distant blue sky. The green of the pine and the vermilion lacquer of the gate set each other off splendidly. And the pine was well placed: it cut diagonally across the left edge of the gate so as not to block the view, and spread wider as it rose until it jutted out over the roof — somehow old-fashioned. It made you think of the Kamakura period."
+  },
+  {
+   "s": [
+    {
+     "h": "ところが見ているものは、みんな自分と同じく、明治の人間である。",
+     "say": "ところが見ているものは、みんなじぶんと同じく、明治の人間である。"
+    },
+    {
+     "h": "その<ruby>中<rt>うち</rt></ruby>でも<ruby>車夫<rt>しゃふ</rt></ruby>が一番多い。",
+     "say": "そのうちでもしゃふが一番多い。"
+    },
+    {
+     "h": "<ruby>辻待<rt>つじまち</rt></ruby>をして退屈だから立っているに<ruby>相違<rt>そうい</rt></ruby>ない。",
+     "say": "つじまちをして退屈だから立っているにそういない。"
+    }
+   ],
+   "en": "Yet the people watching were all, like me, men of Meiji. Rickshaw men were the most numerous of all. No doubt they were standing there because they were bored waiting for fares at the corner."
+  },
+  {
+   "s": [
+    {
+     "h": "「大きなもんだなあ」と云っている。",
+     "say": "大きなもんだなあ、といっている。"
+    }
+   ],
+   "en": "\"Big thing, isn't it,\" one was saying."
+  },
+  {
+   "s": [
+    {
+     "h": "「人間を<ruby>拵<rt>こしら</rt></ruby>えるよりもよっぽど骨が折れるだろう」とも云っている。",
+     "say": "人間をこしらえるよりもよっぽど骨が折れるだろう、ともいっている。"
+    }
+   ],
+   "en": "\"Must be a lot more work than making a person,\" another said."
+  },
+  {
+   "s": [
+    {
+     "h": "そうかと思うと、「へえ仁王だね。今でも仁王を<ruby>彫<rt>ほ</rt></ruby>るのかね。へえそうかね。<ruby>私<rt>わっし</rt></ruby>ゃまた仁王はみんな古いのばかりかと思ってた」と云った男がある。",
+     "say": "そうかと思うと、へえ仁王だね。今でも仁王をほるのかね。へえそうかね。わっしゃまた仁王はみんな古いのばかりかと思ってた、といった男がある。"
+    }
+   ],
+   "en": "Then again, there was a man who said, \"Well, Deva Kings! They still carve Deva Kings these days? Well, is that so. And here I thought Deva Kings were all old ones.\""
+  },
+  {
+   "s": [
+    {
+     "h": "「どうも強そうですね。なんだってえますぜ。昔から誰が強いって、仁王ほど強い人あ無いって云いますぜ。何でも<ruby>日本武尊<rt>やまとだけのみこと</rt></ruby>よりも強いんだってえからね」と話しかけた男もある。",
+     "say": "どうも強そうですね。なんだってえますぜ。昔から誰が強いって、仁王ほど強い人あないっていいますぜ。なんでもやまとだけのみことよりも強いんだってえからね、と話しかけた男もある。"
+    },
+    {
+     "h": "この男は尻を<ruby>端折<rt>はしょ</rt></ruby>って、帽子を<ruby>被<rt>かぶ</rt></ruby>らずにいた。",
+     "say": "この男は尻をはしょって、帽子をかぶらずにいた。"
+    },
+    {
+     "h": "よほど無教育な男と見える。",
+     "say": "よほど無教育な男と見える。"
+    }
+   ],
+   "en": "And there was a man who chimed in: \"They sure look strong. You know what they say? Since the old days, when it comes to who's strongest, nobody's as strong as a Deva King. They say he's stronger even than Yamato Takeru, you know.\" This man had his kimono hitched up at the back and wore no hat. He looked a thoroughly uneducated fellow."
+  },
+  {
+   "s": [
+    {
+     "h": "運慶は<ruby>見物人<rt>けんぶつにん</rt></ruby>の評判には<ruby>委細<rt>いさい</rt></ruby><ruby>頓着<rt>とんじゃく</rt></ruby>なく<ruby>鑿<rt>のみ</rt></ruby>と<ruby>槌<rt>つち</rt></ruby>を動かしている。",
+     "say": "運慶はけんぶつにんの評判には委細とんじゃくなくのみとつちを動かしている。"
+    },
+    {
+     "h": "いっこう振り向きもしない。",
+     "say": "いっこう振り向きもしない。"
+    },
+    {
+     "h": "高い所に乗って、仁王の顔の<ruby>辺<rt>あたり</rt></ruby>をしきりに<ruby>彫<rt>ほ</rt></ruby>り<ruby>抜<rt>ぬ</rt></ruby>いて行く。",
+     "say": "高いところに乗って、仁王の顔のあたりをしきりにほりぬいて行く。"
+    }
+   ],
+   "en": "Unkei paid no heed at all to what the onlookers said, and kept his chisel and mallet moving. He never once turned round. Perched up high, he went on carving out the area around the Deva King's face."
+  },
+  {
+   "s": [
+    {
+     "h": "運慶は頭に小さい<ruby>烏帽子<rt>えぼし</rt></ruby>のようなものを乗せて、<ruby>素袍<rt>すおう</rt></ruby>だか何だかわからない大きな<ruby>袖<rt>そで</rt></ruby>を<ruby>背中<rt>せなか</rt></ruby>で<ruby>括<rt>くく</rt></ruby>っている。",
+     "say": "運慶は頭に小さいえぼしのようなものを乗せて、すおうだかなんだかわからない大きなそでをせなかでくくっている。"
+    },
+    {
+     "h": "その様子がいかにも古くさい。",
+     "say": "その様子がいかにも古くさい。"
+    },
+    {
+     "h": "わいわい云ってる<ruby>見物人<rt>けんぶつにん</rt></ruby>とはまるで釣り合が取れないようである。",
+     "say": "わいわいいってるけんぶつにんとはまるでつりあいが取れないようである。"
+    },
+    {
+     "h": "自分はどうして<ruby>今時分<rt>いまじぶん</rt></ruby>まで運慶が生きているのかなと思った。",
+     "say": "じぶんはどうして今時分まで運慶が生きているのかなと思った。"
+    },
+    {
+     "h": "どうも不思議な事があるものだと考えながら、やはり立って見ていた。",
+     "say": "どうも不思議な事があるものだと考えながら、やはり立って見ていた。"
+    }
+   ],
+   "en": "On his head Unkei wore something like a small eboshi cap, and the big sleeves of what might have been a suō robe were tied back behind him. He looked thoroughly antique. He did not match the chattering onlookers at all. I wondered how it was that Unkei was still alive at this late date. Thinking what a strange thing it was, I went on standing there watching."
+  },
+  {
+   "s": [
+    {
+     "h": "しかし運慶の方では不思議とも<ruby>奇体<rt>きたい</rt></ruby>ともとんと感じ得ない様子で一生懸命に彫っている。",
+     "say": "しかし運慶の方では不思議ともきたいともとんと感じ得ない様子で一生懸命にほっている。"
+    },
+    {
+     "h": "<ruby>仰向<rt>あおむ</rt></ruby>いてこの態度を眺めていた一人の若い男が、自分の方を振り向いて、",
+     "say": "あおむいてこの態度を眺めていたひとりの若い男が、じぶんの方を振り向いて、"
+    }
+   ],
+   "en": "But Unkei himself seemed to feel nothing strange or odd about it at all, and carved away with all his might. A young man who had been gazing up at this bearing turned to me and"
+  },
+  {
+   "s": [
+    {
+     "h": "「さすがは運慶だな。<ruby>眼中<rt>がんちゅう</rt></ruby>に我々なしだ。天下の英雄はただ仁王と<ruby>我<rt>わ</rt></ruby>れとあるのみと云う態度だ。<ruby>天晴<rt>あっぱ</rt></ruby>れだ」と云って<ruby>賞<rt>ほ</rt></ruby>め出した。",
+     "say": "さすがは運慶だな。がんちゅうにわれわれなしだ。天下の英雄はただ仁王とわれとあるのみという態度だ。あっぱれだ、といってほめ出した。"
+    }
+   ],
+   "en": "began to praise him: \"That's Unkei for you. We don't exist in his eyes. His attitude is: the only heroes under heaven are the Deva King and I. Splendid.\""
+  },
+  {
+   "s": [
+    {
+     "h": "自分はこの言葉を面白いと思った。",
+     "say": "じぶんはこの言葉を面白いと思った。"
+    },
+    {
+     "h": "それでちょっと若い男の方を見ると、若い男は、すかさず、",
+     "say": "それでちょっと若い男の方を見ると、若い男は、すかさず、"
+    }
+   ],
+   "en": "I found these words interesting. So I glanced at the young man, and he said at once,"
+  },
+  {
+   "s": [
+    {
+     "h": "「あの鑿と槌の使い方を見たまえ。<ruby>大自在<rt>だいじざい</rt></ruby>の<ruby>妙境<rt>みょうきょう</rt></ruby>に達している」と云った。",
+     "say": "あののみとつちの使い方を見たまえ。だいじざいのみょうきょうに達している、といった。"
+    }
+   ],
+   "en": "\"Look at how he uses that chisel and mallet. He has reached the sublime state of perfect freedom.\""
+  },
+  {
+   "s": [
+    {
+     "h": "運慶は今太い<ruby>眉<rt>まゆ</rt></ruby>を<ruby>一寸<rt>いっすん</rt></ruby>の高さに横へ彫り抜いて、鑿の歯を<ruby>竪<rt>たて</rt></ruby>に返すや否や<ruby>斜<rt>は</rt></ruby>すに、上から槌を<ruby>打<rt>う</rt></ruby>ち<ruby>下<rt>おろ</rt></ruby>した。",
+     "say": "運慶はいま太いまゆをいっすんの高さに横へほり抜いて、のみの歯をたてに返すや否やはすに、上からつちをうちおろした。"
+    },
+    {
+     "h": "堅い木を<ruby>一<rt>ひ</rt></ruby>と<ruby>刻<rt>きざ</rt></ruby>みに<ruby>削<rt>けず</rt></ruby>って、厚い<ruby>木屑<rt>きくず</rt></ruby>が槌の声に応じて飛んだと思ったら、小鼻のおっ<ruby>開<rt>ぴら</rt></ruby>いた怒り鼻の側面がたちまち浮き上がって来た。",
+     "say": "堅い木をひときざみにけずって、厚いきくずがつちの声に応じて飛んだと思ったら、小鼻のおっぴらいた怒り鼻の側面がたちまち浮き上がって来た。"
+    },
+    {
+     "h": "その<ruby>刀<rt>とう</rt></ruby>の入れ方がいかにも<ruby>無遠慮<rt>ぶえんりょ</rt></ruby>であった。",
+     "say": "そのとうの入れ方がいかにもぶえんりょであった。"
+    },
+    {
+     "h": "そうして少しも<ruby>疑念<rt>ぎねん</rt></ruby>を<ruby>挾<rt>さしはさ</rt></ruby>んでおらんように見えた。",
+     "say": "そうして少しもぎねんをさしはさんでおらんように見えた。"
+    }
+   ],
+   "en": "Unkei had just carved a thick eyebrow an inch high across, and the moment he turned the chisel's edge upright he brought the mallet down at a slant from above. He shaved off the hard wood in a single stroke, thick chips flew at the sound of the mallet — and in that instant the side of an angry nose with flaring nostrils rose up out of the wood. The way he set his blade was utterly bold. And he did not seem to harbor the slightest doubt."
+  },
+  {
+   "s": [
+    {
+     "h": "「よくああ<ruby>無造作<rt>むぞうさ</rt></ruby>に鑿を使って、思うような<ruby>眉<rt>まみえ</rt></ruby>や鼻ができるものだな」と自分はあんまり感心したから<ruby>独言<rt>ひとりごと</rt></ruby>のように言った。",
+     "say": "よくああむぞうさにのみを使って、思うようなまみえや鼻ができるものだな、とじぶんはあんまり感心したからひとりごとのように言った。"
+    },
+    {
+     "h": "するとさっきの若い男が、",
+     "say": "するとさっきの若い男が、"
+    }
+   ],
+   "en": "\"How can he use the chisel so casually and still get exactly the brows and nose he wants?\" I said, half to myself, so impressed was I. Then the young man from before said,"
+  },
+  {
+   "s": [
+    {
+     "h": "「なに、あれは眉や鼻を鑿で作るんじゃない。あの通りの眉や鼻が木の中に<ruby>埋<rt>うま</rt></ruby>っているのを、<ruby>鑿<rt>のみ</rt></ruby>と<ruby>槌<rt>つち</rt></ruby>の力で掘り出すまでだ。まるで土の中から石を掘り出すようなものだからけっして間違うはずはない」と云った。",
+     "say": "なに、あれはまゆや鼻をのみで作るんじゃない。あの通りのまゆや鼻が木の中にうまっているのを、のみとつちの力で掘り出すまでだ。まるで土の中から石を掘り出すようなものだからけっして間違うはずはない、といった。"
+    }
+   ],
+   "en": "\"Oh, he isn't making the brows and nose with the chisel. Brows and a nose just like those are buried in the wood, and he only digs them out with the strength of chisel and mallet. It's just like digging a stone out of the earth, so he can never go wrong.\""
+  },
+  {
+   "s": [
+    {
+     "h": "自分はこの時始めて<ruby>彫刻<rt>ちょうこく</rt></ruby>とはそんなものかと思い出した。",
+     "say": "じぶんはこの時始めてちょうこくとはそんなものかと思い出した。"
+    },
+    {
+     "h": "はたしてそうなら誰にでもできる事だと思い出した。",
+     "say": "はたしてそうなら誰にでもできる事だと思い出した。"
+    },
+    {
+     "h": "それで急に自分も仁王が<ruby>彫<rt>ほ</rt></ruby>ってみたくなったから<ruby>見物<rt>けんぶつ</rt></ruby>をやめてさっそく<ruby>家<rt>うち</rt></ruby>へ帰った。",
+     "say": "それで急にじぶんも仁王がほってみたくなったからけんぶつをやめてさっそくうちへ帰った。"
+    }
+   ],
+   "en": "Only then did it begin to dawn on me that this is what sculpture is. And if that was so, I thought, anyone could do it. So all at once I wanted to carve a Deva King myself, stopped watching, and hurried home."
+  },
+  {
+   "s": [
+    {
+     "h": "<ruby>道具箱<rt>どうぐばこ</rt></ruby>から<ruby>鑿<rt>のみ</rt></ruby>と<ruby>金槌<rt>かなづち</rt></ruby>を持ち出して、裏へ出て見ると、せんだっての<ruby>暴風<rt>あらし</rt></ruby>で倒れた<ruby>樫<rt>かし</rt></ruby>を、<ruby>薪<rt>まき</rt></ruby>にするつもりで、<ruby>木挽<rt>こびき</rt></ruby>に<ruby>挽<rt>ひ</rt></ruby>かせた手頃な<ruby>奴<rt>やつ</rt></ruby>が、たくさん積んであった。",
+     "say": "どうぐばこからのみとかなづちを持ち出して、裏へ出て見ると、せんだってのあらしで倒れたかしを、まきにするつもりで、こびきにひかせた手頃なやつが、たくさん積んであった。"
+    }
+   ],
+   "en": "I took a chisel and hammer out of the toolbox and went out back, where a pile of handy logs lay stacked — an oak that had fallen in the recent storm, which I had had the sawyer cut up for firewood."
+  },
+  {
+   "s": [
+    {
+     "h": "自分は一番大きいのを選んで、勢いよく<ruby>彫<rt>ほ</rt></ruby>り始めて見たが、不幸にして、仁王は見当らなかった。",
+     "say": "じぶんは一番大きいのを選んで、勢いよくほり始めて見たが、不幸にして、仁王は見当らなかった。"
+    },
+    {
+     "h": "その次のにも運悪く掘り当てる事ができなかった。",
+     "say": "その次のにも運悪く掘り当てる事ができなかった。"
+    },
+    {
+     "h": "三番目のにも仁王はいなかった。",
+     "say": "三番目のにも仁王はいなかった。"
+    },
+    {
+     "h": "自分は積んである薪を<ruby>片<rt>かた</rt></ruby>っ<ruby>端<rt>ぱし</rt></ruby>から彫って見たが、どれもこれも仁王を<ruby>蔵<rt>かく</rt></ruby>しているのはなかった。",
+     "say": "じぶんは積んであるまきをかたっぱしからほって見たが、どれもこれも仁王をかくしているのはなかった。"
+    },
+    {
+     "h": "ついに明治の木にはとうてい仁王は<ruby>埋<rt>うま</rt></ruby>っていないものだと悟った。",
+     "say": "ついに明治の木にはとうてい仁王はうまっていないものだと悟った。"
+    },
+    {
+     "h": "それで運慶が<ruby>今日<rt>きょう</rt></ruby>まで生きている理由もほぼ解った。",
+     "say": "それで運慶がきょうまで生きている理由もほぼわかった。"
+    }
+   ],
+   "en": "I chose the biggest and set about carving it vigorously, but unfortunately no Deva King turned up. The next one too, by bad luck, I could not strike one in. There was no Deva King in the third either. I carved through the stacked firewood one log after another, but not one of them hid a Deva King. At last I realized that in the wood of Meiji there are no Deva Kings buried at all. And with that I more or less understood why Unkei is still alive today."
+  },
+  {
+   "s": [
+    {
+     "h": "第七夜",
+     "say": "だいななや"
+    }
+   ],
+   "en": "The Seventh Night"
+  },
+  {
+   "s": [
+    {
+     "h": "何でも大きな船に乗っている。",
+     "say": "なんでも大きな船に乗っている。"
+    }
+   ],
+   "en": "I was aboard some large ship."
+  },
+  {
+   "s": [
+    {
+     "h": "この船が毎日<ruby>毎夜<rt>まいよ</rt></ruby>すこしの<ruby>絶間<rt>たえま</rt></ruby>なく黒い<ruby>煙<rt>けぶり</rt></ruby>を吐いて<ruby>浪<rt>なみ</rt></ruby>を切って進んで行く。",
+     "say": "この船が毎日まいよすこしのたえまなく黒いけぶりを吐いてなみを切って進んで行く。"
+    },
+    {
+     "h": "<ruby>凄<rt>すさま</rt></ruby>じい音である。",
+     "say": "すさまじい音である。"
+    },
+    {
+     "h": "けれどもどこへ行くんだか分らない。",
+     "say": "けれどもどこへ行くんだかわからない。"
+    },
+    {
+     "h": "ただ波の底から<ruby>焼火箸<rt>やけひばし</rt></ruby>のような太陽が出る。",
+     "say": "ただ波の底からやけひばしのような太陽が出る。"
+    },
+    {
+     "h": "それが高い<ruby>帆柱<rt>ほばしら</rt></ruby>の真上まで来てしばらく<ruby>挂<rt>かか</rt></ruby>っているかと思うと、いつの間にか大きな船を追い越して、先へ行ってしまう。",
+     "say": "それが高いほばしらの真上まで来てしばらくかかっているかと思うと、いつの間にか大きな船を追い越して、先へ行ってしまう。"
+    },
+    {
+     "h": "そうして、しまいには<ruby>焼火箸<rt>やけひばし</rt></ruby>のようにじゅっといってまた波の底に沈んで行く。",
+     "say": "そうして、しまいにはやけひばしのようにじゅっといってまた波の底に沈んで行く。"
+    },
+    {
+     "h": "そのたんびに<ruby>蒼<rt>あお</rt></ruby>い波が遠くの向うで、<ruby>蘇枋<rt>すおう</rt></ruby>の色に<ruby>沸<rt>わ</rt></ruby>き返る。",
+     "say": "そのたんびにあおい波が遠くの向うで、すおうの色にわき返る。"
+    },
+    {
+     "h": "すると船は<ruby>凄<rt>すさま</rt></ruby>じい音を立ててその<ruby>跡<rt>あと</rt></ruby>を<ruby>追<rt>おっ</rt></ruby>かけて行く。",
+     "say": "すると船はすさまじい音を立ててそのあとをおっかけて行く。"
+    },
+    {
+     "h": "けれども決して追つかない。",
+     "say": "けれども決しておっつかない。"
+    }
+   ],
+   "en": "Day after day and night after night, without the slightest pause, this ship spat black smoke and cut through the waves. It made a tremendous noise. But where it was going I did not know. Only, from the bottom of the waves a sun like a red-hot poker would rise. It would come up right over the tall mast and seem to hang there a while, then before you knew it, it had overtaken the big ship and gone on ahead. And in the end, like a red-hot poker, it would sink with a hiss back into the bottom of the waves. Each time, the blue waves far off would boil up the dark red of sappanwood. Then the ship, making its tremendous noise, would chase after it. But it never caught up."
+  },
+  {
+   "s": [
+    {
+     "h": "ある時自分は、船の男を<ruby>捕<rt>つら</rt></ruby>まえて聞いて見た。",
+     "say": "ある時じぶんは、船の男をつらまえて聞いて見た。"
+    }
+   ],
+   "en": "Once I caught one of the ship's men and asked him."
+  },
+  {
+   "s": [
+    {
+     "h": "「この船は西へ行くんですか」",
+     "say": "この船は西へ行くんですか"
+    }
+   ],
+   "en": "\"Is this ship going west?\""
+  },
+  {
+   "s": [
+    {
+     "h": "船の男は<ruby>怪訝<rt>けげん</rt></ruby>な顔をして、しばらく自分を見ていたが、やがて、",
+     "say": "船の男はけげんな顔をして、しばらくじぶんを見ていたが、やがて、"
+    }
+   ],
+   "en": "The man looked at me with a puzzled face for a while, then at last"
+  },
+  {
+   "s": [
+    {
+     "h": "「なぜ」と問い返した。",
+     "say": "なぜ、と問い返した。"
+    }
+   ],
+   "en": "asked back, \"Why?\""
+  },
+  {
+   "s": [
+    {
+     "h": "「落ちて行く日を追かけるようだから」",
+     "say": "落ちて行く日をおっかけるようだから"
+    }
+   ],
+   "en": "\"Because it seems to be chasing the setting sun.\""
+  },
+  {
+   "s": [
+    {
+     "h": "船の男はからからと笑った。",
+     "say": "船の男はからからと笑った。"
+    },
+    {
+     "h": "そうして向うの方へ行ってしまった。",
+     "say": "そうして向うの方へ行ってしまった。"
+    }
+   ],
+   "en": "The ship's man laughed loudly and went off toward the other side."
+  },
+  {
+   "s": [
+    {
+     "h": "「西へ行く日の、<ruby>果<rt>はて</rt></ruby>は東か。それは<ruby>本真<rt>ほんま</rt></ruby>か。<ruby>東<rt>ひがし</rt></ruby>出る日の、<ruby>御里<rt>おさと</rt></ruby>は西か。それも本真か。身は波の上。<ruby>戢枕<rt>かじまくら</rt></ruby>。流せ流せ」と<ruby>囃<rt>はや</rt></ruby>している。",
+     "say": "西へ行く日の、はてはひがしか。それはほんまか。ひがし出る日の、おさとは西か。それもほんまか。身は波の上。かじまくら。流せ流せ、とはやしている。"
+    },
+    {
+     "h": "<ruby>舳<rt>へさき</rt></ruby>へ行って見たら、<ruby>水夫<rt>すいふ</rt></ruby>が<ruby>大勢<rt>おおぜい</rt></ruby>寄って、太い<ruby>帆綱<rt>ほづな</rt></ruby>を<ruby>手繰<rt>たぐ</rt></ruby>っていた。",
+     "say": "へさきへ行って見たら、すいふがおおぜい寄って、太いほづなをたぐっていた。"
+    }
+   ],
+   "en": "\"The sun that goes west — does it end in the east? Is that true? The sun that rises in the east — is its home the west? Is that true too? Our bodies on the waves, our pillow the oar. Let her drift, let her drift,\" they were chanting. When I went to the bow, a crowd of sailors had gathered and were hauling on a thick sail rope."
+  },
+  {
+   "s": [
+    {
+     "h": "自分は大変心細くなった。",
+     "say": "じぶんは大変心細くなった。"
+    },
+    {
+     "h": "いつ<ruby>陸<rt>おか</rt></ruby>へ上がれる事か分らない。",
+     "say": "いつおかへ上がれる事かわからない。"
+    },
+    {
+     "h": "そうしてどこへ行くのだか知れない。",
+     "say": "そうしてどこへ行くのだか知れない。"
+    },
+    {
+     "h": "ただ黒い<ruby>煙<rt>けぶり</rt></ruby>を吐いて波を切って行く事だけはたしかである。",
+     "say": "ただ黒いけぶりを吐いて波を切って行く事だけはたしかである。"
+    },
+    {
+     "h": "その波はすこぶる広いものであった。",
+     "say": "その波はすこぶる広いものであった。"
+    },
+    {
+     "h": "<ruby>際限<rt>さいげん</rt></ruby>もなく<ruby>蒼<rt>あお</rt></ruby>く見える。",
+     "say": "さいげんもなくあおく見える。"
+    },
+    {
+     "h": "時には<ruby>紫<rt>むらさき</rt></ruby>にもなった。",
+     "say": "時にはむらさきにもなった。"
+    },
+    {
+     "h": "ただ船の動く<ruby>周囲<rt>まわり</rt></ruby>だけはいつでも真白に<ruby>泡<rt>あわ</rt></ruby>を吹いていた。",
+     "say": "ただ船の動くまわりだけはいつでもまっしろにあわを吹いていた。"
+    },
+    {
+     "h": "自分は大変心細かった。",
+     "say": "じぶんは大変心細かった。"
+    },
+    {
+     "h": "こんな船にいるよりいっそ身を投げて死んでしまおうかと思った。",
+     "say": "こんな船にいるよりいっそ身を投げて死んでしまおうかと思った。"
+    }
+   ],
+   "en": "I felt terribly forlorn. I did not know when I could get ashore. Nor did I know where we were going. All that was certain was that we spat black smoke and cut through the waves. Those waves were enormously wide. They looked endlessly blue. At times they turned purple, too. Only around the moving ship did they always foam pure white. I felt terribly forlorn. Rather than stay on such a ship, I thought, I might as well throw myself in and die."
+  },
+  {
+   "s": [
+    {
+     "h": "<ruby>乗合<rt>のりあい</rt></ruby>はたくさんいた。",
+     "say": "のりあいはたくさんいた。"
+    },
+    {
+     "h": "たいていは<ruby>異人<rt>いじん</rt></ruby>のようであった。",
+     "say": "たいていはいじんのようであった。"
+    },
+    {
+     "h": "しかしいろいろな顔をしていた。",
+     "say": "しかしいろいろな顔をしていた。"
+    },
+    {
+     "h": "空が曇って船が揺れた時、一人の女が<ruby>欄<rt>てすり</rt></ruby>に<ruby>倚<rt>よ</rt></ruby>りかかって、しきりに泣いていた。",
+     "say": "空が曇って船が揺れた時、ひとりのおんながてすりによりかかって、しきりに泣いていた。"
+    },
+    {
+     "h": "眼を拭く<ruby>手巾<rt>ハンケチ</rt></ruby>の色が白く見えた。",
+     "say": "めを拭くハンケチの色が白く見えた。"
+    },
+    {
+     "h": "しかし<ruby>身体<rt>からだ</rt></ruby>には<ruby>更紗<rt>さらさ</rt></ruby>のような洋服を着ていた。",
+     "say": "しかしからだにはさらさのような洋服を着ていた。"
+    },
+    {
+     "h": "この女を見た時に、悲しいのは自分ばかりではないのだと気がついた。",
+     "say": "このおんなを見た時に、悲しいのはじぶんばかりではないのだと気がついた。"
+    }
+   ],
+   "en": "There were many passengers. Most seemed to be foreigners, but they had all sorts of faces. Once when the sky clouded over and the ship rolled, a woman leaning on the rail was weeping and weeping. The handkerchief she wiped her eyes with looked white. On her body she wore a Western dress like printed calico. When I saw this woman, I realized I was not the only one who was sad."
+  },
+  {
+   "s": [
+    {
+     "h": "ある晩<ruby>甲板<rt>かんぱん</rt></ruby>の上に出て、一人で星を眺めていたら、一人の<ruby>異人<rt>いじん</rt></ruby>が来て、<ruby>天文学<rt>てんもんがく</rt></ruby>を知ってるかと尋ねた。",
+     "say": "ある晩かんぱんの上に出て、ひとりで星を眺めていたら、ひとりのいじんが来て、てんもんがくを知ってるかと尋ねた。"
+    },
+    {
+     "h": "自分はつまらないから死のうとさえ思っている。",
+     "say": "じぶんはつまらないから死のうとさえ思っている。"
+    },
+    {
+     "h": "<ruby>天文学<rt>てんもんがく</rt></ruby>などを知る必要がない。",
+     "say": "てんもんがくなどを知る必要がない。"
+    },
+    {
+     "h": "黙っていた。",
+     "say": "黙っていた。"
+    },
+    {
+     "h": "するとその<ruby>異人<rt>いじん</rt></ruby>が<ruby>金牛宮<rt>きんぎゅうきゅう</rt></ruby>の<ruby>頂<rt>いただき</rt></ruby>にある<ruby>七星<rt>しちせい</rt></ruby>の話をして聞かせた。",
+     "say": "するとそのいじんがきんぎゅうきゅうのいただきにあるしちせいの話をして聞かせた。"
+    },
+    {
+     "h": "そうして星も海もみんな神の作ったものだと云った。",
+     "say": "そうして星も海もみんな神の作ったものだといった。"
+    },
+    {
+     "h": "最後に自分に神を<ruby>信仰<rt>しんこう</rt></ruby>するかと尋ねた。",
+     "say": "最後にじぶんに神をしんこうするかと尋ねた。"
+    },
+    {
+     "h": "自分は空を見て黙っていた。",
+     "say": "じぶんは空を見て黙っていた。"
+    }
+   ],
+   "en": "One evening I went up on deck and was gazing at the stars alone when a foreigner came and asked whether I knew astronomy. I was bored enough that I was even thinking of dying. I had no need to know astronomy. I kept silent. Then the foreigner told me about the seven stars at the crown of Taurus. And he said that the stars and the sea were all made by God. Finally he asked whether I believed in God. I looked at the sky and kept silent."
+  },
+  {
+   "s": [
+    {
+     "h": "或時サローンに<ruby>這入<rt>はい</rt></ruby>ったら<ruby>派手<rt>はで</rt></ruby>な<ruby>衣裳<rt>いしょう</rt></ruby>を着た若い女が向うむきになって、<ruby>洋琴<rt>ピアノ</rt></ruby>を<ruby>弾<rt>ひ</rt></ruby>いていた。",
+     "say": "あるときサローンにはいったら派手な衣裳を着た若いおんなが向うむきになって、ピアノをひいていた。"
+    },
+    {
+     "h": "その<ruby>傍<rt>そば</rt></ruby>に背の高い立派な男が立って、<ruby>唱歌<rt>しょうか</rt></ruby>を<ruby>唄<rt>うた</rt></ruby>っている。",
+     "say": "そのそばに背の高い立派な男が立って、しょうかをうたっている。"
+    },
+    {
+     "h": "その口が大変大きく見えた。",
+     "say": "その口が大変大きく見えた。"
+    },
+    {
+     "h": "けれども二人は二人以外の事にはまるで<ruby>頓着<rt>とんじゃく</rt></ruby>していない様子であった。",
+     "say": "けれどもふたりはふたり以外の事にはまるでとんじゃくしていない様子であった。"
+    },
+    {
+     "h": "船に乗っている事さえ忘れているようであった。",
+     "say": "船に乗っている事さえ忘れているようであった。"
+    }
+   ],
+   "en": "Once when I went into the saloon, a young woman in showy clothes sat with her back to me playing the piano. Beside her a tall, fine-looking man stood singing a song. His mouth looked enormous. But the two of them seemed to care nothing at all for anything but each other. They seemed to have forgotten even that they were on a ship."
+  },
+  {
+   "s": [
+    {
+     "h": "自分はますますつまらなくなった。",
+     "say": "じぶんはますますつまらなくなった。"
+    },
+    {
+     "h": "とうとう死ぬ事に決心した。",
+     "say": "とうとう死ぬ事に決心した。"
+    },
+    {
+     "h": "それである晩、あたりに人のいない<ruby>時分<rt>じぶん</rt></ruby>、思い切って海の中へ飛び込んだ。",
+     "say": "それである晩、あたりに人のいないじぶん、思い切って海の中へ飛び込んだ。"
+    },
+    {
+     "h": "ところが――自分の足が<ruby>甲板<rt>かんぱん</rt></ruby>を離れて、船と<ruby>縁<rt>えん</rt></ruby>が切れたその<ruby>刹那<rt>せつな</rt></ruby>に、急に命が惜しくなった。",
+     "say": "ところが、じぶんの足がかんぱんを離れて、船とえんが切れたそのせつなに、急に命が惜しくなった。"
+    },
+    {
+     "h": "心の底からよせばよかったと思った。",
+     "say": "心の底からよせばよかったと思った。"
+    },
+    {
+     "h": "けれども、もう遅い。",
+     "say": "けれども、もう遅い。"
+    },
+    {
+     "h": "自分は<ruby>厭<rt>いや</rt></ruby>でも応でも海の中へ這入らなければならない。",
+     "say": "じぶんはいやでもおうでも海の中へはいらなければならない。"
+    },
+    {
+     "h": "ただ大変高くできていた船と見えて、身体は船を離れたけれども、足は<ruby>容易<rt>ようい</rt></ruby>に水に着かない。",
+     "say": "ただ大変高くできていた船と見えて、からだは船を離れたけれども、足はよういに水に着かない。"
+    },
+    {
+     "h": "しかし<ruby>捕<rt>つか</rt></ruby>まえるものがないから、しだいしだいに水に近づいて来る。",
+     "say": "しかしつかまえるものがないから、しだいしだいに水に近づいて来る。"
+    },
+    {
+     "h": "いくら足を<ruby>縮<rt>ちぢ</rt></ruby>めても近づいて来る。",
+     "say": "いくら足をちぢめても近づいて来る。"
+    },
+    {
+     "h": "水の色は黒かった。",
+     "say": "水の色は黒かった。"
+    }
+   ],
+   "en": "I grew more and more bored. At last I resolved to die. And so one evening, when there was no one about, I leapt boldly into the sea. But — the instant my feet left the deck and my ties with the ship were cut, I suddenly clung to my life. From the bottom of my heart I wished I hadn't. But it was too late. Like it or not, I had to go into the sea. Only, the ship must have been built very high, for though my body had left it, my feet would not easily reach the water. Yet with nothing to catch hold of, I drew nearer and nearer to the water. However much I drew my legs up, it came nearer. The water was black."
+  },
+  {
+   "s": [
+    {
+     "h": "そのうち船は例の通り黒い<ruby>煙<rt>けぶり</rt></ruby>を吐いて、通り過ぎてしまった。",
+     "say": "そのうち船は例の通り黒いけぶりを吐いて、通り過ぎてしまった。"
+    },
+    {
+     "h": "自分はどこへ行くんだか判らない船でも、やっぱり乗っている方がよかったと始めて悟りながら、しかもその悟りを利用する事ができずに、<ruby>無限<rt>むげん</rt></ruby>の<ruby>後悔<rt>こうかい</rt></ruby>と<ruby>恐怖<rt>きょうふ</rt></ruby>とを<ruby>抱<rt>いだ</rt></ruby>いて黒い波の方へ静かに落ちて行った。",
+     "say": "じぶんはどこへ行くんだかわからない船でも、やっぱり乗っている方がよかったと始めて悟りながら、しかもその悟りを利用する事ができずに、むげんのこうかいときょうふとをいだいて黒い波の方へ静かに落ちて行った。"
+    }
+   ],
+   "en": "Meanwhile the ship, spitting black smoke as always, passed on by. Even a ship whose destination I didn't know, I realized for the first time, would have been better to stay on — and yet, unable to make any use of that realization, I fell quietly toward the black waves, carrying endless regret and terror."
+  }
+ ],
+ "notes": [
+  "云う＝言う、眼＝目、這入る＝入る、好い＝良い：漱石の常用字。わかるは「分らない・判らない・解った」と三通りに書き分けている。",
+  "拵（こしら）える＝作る。位地＝位置。釣り合＝釣り合い。或時＝ある時。浪＝波。挂（かか）る＝掛かる。",
+  "斜（なな）め・斜（はす）・斜（は）す：同じ「斜」に三通りのルビ。はす＝ななめ。",
+  "眉（まゆ）と眉（まみえ）：まみえは「眉目」の古い言い方で、眉や目もと。",
+  "彫る（ほる＝carve）と掘る（ほる＝dig）：若い男の「掘り出すまでだ」以降、漱石は二つの字を意図的に交ぜている。",
+  "私（わっし）ゃ＝私は、なんだってえますぜ＝何だと言いますよ、人あ無い＝人は無い：車夫たちの江戸っ子言葉。",
+  "煙（けぶり）＝けむり（古形）。捕（つら）まえる＝つかまえる（東京の古い口語）。追（おっ）かける＝追いかける、追つかない＝追いつかない。",
+  "本真（ほんま）＝本当（関西方言）。戢枕（かじまくら）＝楫枕、船旅で眠ること。「戢」は青空文庫では外字（JIS X 0213 1-84-66）。",
+  "手巾（ハンケチ）＝ハンカチ、洋琴（ピアノ）、サローン＝サロン：明治の外来語の表記。",
+  "金牛宮（きんぎゅうきゅう）＝おうし座、その頂の七星（しちせい）＝プレアデス星団（すばる）。素袍（すおう）は武士の礼服、蘇枋（すおう）は赤い染料：同音異義。",
+  "見たまえ：〜たまえ は対等以下の相手へのやわらかい男性の命令形。"
+ ],
+ "vocab": [
+  [
+   "評判",
+   "ひょうばん",
+   "reputation; talk of the town",
+   "うわさ"
+  ],
+  [
+   "下馬評",
+   "げばひょう",
+   "outsiders' gossip, idle speculation",
+   "うわさ／予想"
+  ],
+  [
+   "拵える",
+   "こしらえる",
+   "to make, prepare",
+   "作る"
+  ],
+  [
+   "相違ない",
+   "そういない",
+   "there is no doubt; must be",
+   "違いない"
+  ],
+  [
+   "頓着",
+   "とんじゃく／とんちゃく",
+   "concern, heed (usu. 頓着しない)",
+   "気にすること"
+  ],
+  [
+   "無造作",
+   "むぞうさ",
+   "effortless, casual, offhand",
+   "気軽に／簡単に"
+  ],
+  [
+   "疑念",
+   "ぎねん",
+   "doubt, misgiving",
+   "疑い"
+  ],
+  [
+   "怪訝",
+   "けげん",
+   "puzzled, dubious (怪訝な顔)",
+   "不思議そう"
+  ],
+  [
+   "心細い",
+   "こころぼそい",
+   "forlorn, uneasy, helpless",
+   "不安な"
+  ],
+  [
+   "際限",
+   "さいげん",
+   "limit, end (際限なく)",
+   "限り"
+  ],
+  [
+   "刹那",
+   "せつな",
+   "instant, moment",
+   "瞬間"
+  ],
+  [
+   "後悔",
+   "こうかい",
+   "regret",
+   "悔やむこと"
+  ]
+ ],
+ "grammar": [
+  {
+   "t": "〜までだ（〜までのことだ）",
+   "f": "動詞辞書形／た形＋までだ",
+   "n": "第六夜「鑿と槌の力で掘り出すまでだ」— 'it is merely / nothing more than'. 辞書形は「（他に方法がなければ）〜するだけだ」、た形は「〜しただけだ」。",
+   "ex": [
+    "バスがなければ、歩いて行くまでだ。",
+    "If there's no bus, I'll simply walk."
+   ]
+  },
+  {
+   "t": "〜さえ",
+   "f": "名詞（＋助詞）＋さえ／〜とさえ思う",
+   "n": "第七夜「死のうとさえ思っている」「船に乗っている事さえ忘れているよう」— 'even'; picks out an extreme case so that everything else follows.",
+   "ex": [
+    "忙しくて、水を飲む時間さえなかった。",
+    "I was so busy I didn't even have time to drink water."
+   ]
+  }
+ ],
+ "n1": "N1 では「〜までだ」「〜に相違ない」「〜とさえ」のような書き言葉の断定・強調がよく出る。既習の「〜や否や」も第六夜に再登場（鑿の歯を竪に返すや否や）。",
+ "quiz": [
+  {
+   "q": "若い男によれば、運慶はどうやって仁王の眉や鼻を作っているのか。",
+   "o": [
+    "木の中に埋まっている眉や鼻を掘り出しているだけだ",
+    "先に下絵を描いてから彫っている",
+    "鎌倉時代の古い仁王を写している",
+    "見物人の評判を聞いて形を決めている"
+   ],
+   "x": "「あの通りの眉や鼻が木の中に埋っているのを、鑿と槌の力で掘り出すまでだ」。"
+  },
+  {
+   "q": "家で薪を彫っても仁王が出てこなかったことから、自分は何を悟ったか。",
+   "o": [
+    "明治の木には仁王が埋まっていない",
+    "自分は鑿の使い方が下手だ",
+    "樫の木は硬すぎて彫れない",
+    "仁王は大きな木にしか入っていない"
+   ],
+   "x": "「明治の木にはとうてい仁王は埋っていないものだと悟った」。だから運慶が今日まで生きている理由もわかった。"
+  },
+  {
+   "q": "第七夜で、海へ飛び込んだ刹那に自分はどう感じたか。",
+   "o": [
+    "急に命が惜しくなり、よせばよかったと思った",
+    "やっと楽になれると安心した",
+    "船の男に助けを求めて叫んだ",
+    "遠くに陸が見えて嬉しくなった"
+   ],
+   "x": "「船と縁が切れたその刹那に、急に命が惜しくなった。心の底からよせばよかったと思った」。"
+  },
+  {
+   "q": "「森閑とした境内」の「森閑」に最も近い語はどれか。",
+   "o": [
+    "ひっそり",
+    "にぎやか",
+    "ひんやり",
+    "ぼんやり"
+   ],
+   "x": "森閑（しんかん）＝ひっそりと静まり返っているさま。第三夜で既習。"
+  },
+  {
+   "q": "「ベルが鳴るや否や、生徒たちは教室を飛び出した」の意味として正しいものは？",
+   "o": [
+    "ベルが鳴るとすぐに飛び出した",
+    "ベルが鳴るかどうか分からないうちに飛び出した",
+    "ベルが鳴らなかったので飛び出した",
+    "ベルが鳴ってからしばらくして飛び出した"
+   ],
+   "x": "〜や否や＝〜するとすぐに（第三夜で既習）。今日の第六夜にも「返すや否や」と出てくる。"
+  },
+  {
+   "q": "「突然の質問に狼狽えた」の「狼狽えた」の読みと意味は？",
+   "o": [
+    "うろたえた — あわてた",
+    "ためらった — 迷った",
+    "おびえた — 怖がった",
+    "とまどった — 困った"
+   ],
+   "x": "狼狽える（うろたえる）＝あわてる。第五夜で既習。"
+  }
+ ],
+ "voices": [
+  "gongitsune",
+  "tebukuro"
+ ],
+ "audio": {
+  "v": 2,
+  "t": {
+   "gongitsune": [
+    [
+     0.0,
+     1.836
+    ],
+    [
+     1.836,
+     17.773
+    ],
+    [
+     17.773,
+     31.257
+    ],
+    [
+     31.257,
+     38.021
+    ],
+    [
+     38.021,
+     40.796
+    ],
+    [
+     40.796,
+     54.877
+    ],
+    [
+     54.877,
+     58.015
+    ],
+    [
+     58.015,
+     65.077
+    ],
+    [
+     65.077,
+     68.641
+    ],
+    [
+     68.641,
+     73.891
+    ],
+    [
+     73.891,
+     77.177
+    ],
+    [
+     77.177,
+     83.707
+    ],
+    [
+     83.707,
+     99.025
+    ],
+    [
+     99.025,
+     118.056
+    ],
+    [
+     118.056,
+     123.86
+    ],
+    [
+     123.86,
+     127.339
+    ],
+    [
+     127.339,
+     135.745
+    ],
+    [
+     135.745,
+     138.605
+    ],
+    [
+     138.605,
+     145.092
+    ],
+    [
+     145.092,
+     156.976
+    ],
+    [
+     156.976,
+     160.412
+    ],
+    [
+     160.412,
+     167.219
+    ],
+    [
+     167.219,
+     173.961
+    ],
+    [
+     173.961,
+     180.832
+    ],
+    [
+     180.832,
+     190.519
+    ],
+    [
+     190.519,
+     199.032
+    ],
+    [
+     199.032,
+     213.604
+    ],
+    [
+     213.604,
+     218.149
+    ],
+    [
+     218.149,
+     225.34
+    ],
+    [
+     225.34,
+     233.96
+    ],
+    [
+     233.96,
+     246.633
+    ],
+    [
+     246.633,
+     261.653
+    ],
+    [
+     261.653,
+     266.647
+    ],
+    [
+     266.647,
+     272.728
+    ],
+    [
+     272.728,
+     285.657
+    ],
+    [
+     285.657,
+     289.157
+    ],
+    [
+     289.157,
+     311.857
+    ],
+    [
+     311.857,
+     318.685
+    ],
+    [
+     318.685,
+     324.681
+    ],
+    [
+     324.681,
+     333.856
+    ],
+    [
+     333.856,
+     350.177
+    ],
+    [
+     350.177,
+     361.08
+    ],
+    [
+     361.08,
+     366.799
+    ],
+    [
+     366.799,
+     370.725
+    ],
+    [
+     370.725,
+     380.455
+    ],
+    [
+     380.455,
+     387.283
+    ],
+    [
+     387.283,
+     393.343
+    ],
+    [
+     393.343,
+     395.221
+    ],
+    [
+     395.221,
+     398.999
+    ],
+    [
+     398.999,
+     408.195
+    ],
+    [
+     408.195,
+     410.692
+    ],
+    [
+     410.692,
+     414.619
+    ],
+    [
+     414.619,
+     420.209
+    ],
+    [
+     420.209,
+     433.501
+    ],
+    [
+     433.501,
+     442.121
+    ],
+    [
+     442.121,
+     449.077
+    ],
+    [
+     449.077,
+     455.372
+    ],
+    [
+     455.372,
+     458.403
+    ],
+    [
+     458.403,
+     463.993
+    ],
+    [
+     463.993,
+     467.643
+    ],
+    [
+     467.643,
+     475.047
+    ],
+    [
+     475.047,
+     477.928
+    ],
+    [
+     477.928,
+     481.556
+    ],
+    [
+     481.556,
+     485.461
+    ],
+    [
+     485.461,
+     489.473
+    ],
+    [
+     489.473,
+     506.093
+    ],
+    [
+     506.093,
+     513.412
+    ],
+    [
+     513.412,
+     517.445
+    ],
+    [
+     517.445,
+     521.287
+    ],
+    [
+     521.287,
+     525.277
+    ],
+    [
+     525.277,
+     532.233
+    ],
+    [
+     532.233,
+     536.459
+    ],
+    [
+     536.459,
+     539.553
+    ],
+    [
+     539.553,
+     543.267
+    ],
+    [
+     543.267,
+     550.137
+    ],
+    [
+     550.137,
+     554.043
+    ],
+    [
+     554.043,
+     560.871
+    ],
+    [
+     560.871,
+     563.752
+    ],
+    [
+     563.752,
+     566.889
+    ],
+    [
+     566.889,
+     570.176
+    ],
+    [
+     570.176,
+     579.628
+    ],
+    [
+     579.628,
+     583.832
+    ],
+    [
+     583.832,
+     588.975
+    ],
+    [
+     588.975,
+     597.04
+    ],
+    [
+     597.04,
+     608.199
+    ],
+    [
+     608.199,
+     613.043
+    ],
+    [
+     613.043,
+     616.735
+    ],
+    [
+     616.735,
+     618.741
+    ],
+    [
+     618.741,
+     626.892
+    ],
+    [
+     626.892,
+     632.888
+    ],
+    [
+     632.888,
+     637.988
+    ],
+    [
+     637.988,
+     641.765
+    ],
+    [
+     641.765,
+     651.772
+    ],
+    [
+     651.772,
+     658.621
+    ],
+    [
+     658.621,
+     662.505
+    ],
+    [
+     662.505,
+     670.699
+    ],
+    [
+     670.699,
+     675.713
+    ],
+    [
+     675.713,
+     679.853
+    ],
+    [
+     679.853,
+     683.119
+    ],
+    [
+     683.119,
+     690.821
+    ],
+    [
+     690.821,
+     701.063
+    ],
+    [
+     701.063,
+     705.651
+    ],
+    [
+     705.651,
+     708.319
+    ],
+    [
+     708.319,
+     714.635
+    ],
+    [
+     714.635,
+     724.94
+    ],
+    [
+     724.94,
+     731.64
+    ],
+    [
+     731.64,
+     735.716
+    ],
+    [
+     735.716,
+     738.491
+    ],
+    [
+     738.491,
+     745.831
+    ],
+    [
+     745.831,
+     767.144
+    ],
+    [
+     767.144,
+     768.332
+    ],
+    [
+     768.632,
+     770.161
+    ],
+    [
+     770.461,
+     771.969
+    ],
+    [
+     772.269,
+     773.671
+    ],
+    [
+     773.971,
+     775.18
+    ],
+    [
+     775.48,
+     776.839
+    ],
+    [
+     777.139,
+     778.391
+    ],
+    [
+     778.691,
+     779.9
+    ],
+    [
+     780.2,
+     781.879
+    ],
+    [
+     782.179,
+     783.58
+    ],
+    [
+     783.88,
+     785.345
+    ],
+    [
+     785.645,
+     786.705
+    ],
+    [
+     787.005,
+     790.753
+    ],
+    [
+     791.053,
+     795.185
+    ]
+   ],
+   "tebukuro": [
+    [
+     0.0,
+     1.601
+    ],
+    [
+     1.601,
+     17.432
+    ],
+    [
+     17.432,
+     30.447
+    ],
+    [
+     30.447,
+     37.083
+    ],
+    [
+     37.083,
+     39.665
+    ],
+    [
+     39.665,
+     53.896
+    ],
+    [
+     53.896,
+     56.756
+    ],
+    [
+     56.756,
+     63.499
+    ],
+    [
+     63.499,
+     66.636
+    ],
+    [
+     66.636,
+     71.672
+    ],
+    [
+     71.672,
+     74.553
+    ],
+    [
+     74.553,
+     80.677
+    ],
+    [
+     80.677,
+     95.505
+    ],
+    [
+     95.505,
+     113.875
+    ],
+    [
+     113.875,
+     119.06
+    ],
+    [
+     119.06,
+     122.368
+    ],
+    [
+     122.368,
+     130.519
+    ],
+    [
+     130.519,
+     132.739
+    ],
+    [
+     132.739,
+     138.82
+    ],
+    [
+     138.82,
+     150.661
+    ],
+    [
+     150.661,
+     153.671
+    ],
+    [
+     153.671,
+     160.307
+    ],
+    [
+     160.307,
+     166.345
+    ],
+    [
+     166.345,
+     172.96
+    ],
+    [
+     172.96,
+     182.476
+    ],
+    [
+     182.476,
+     190.989
+    ],
+    [
+     190.989,
+     205.049
+    ],
+    [
+     205.049,
+     209.275
+    ],
+    [
+     209.275,
+     216.124
+    ],
+    [
+     216.124,
+     224.275
+    ],
+    [
+     224.275,
+     236.607
+    ],
+    [
+     236.607,
+     251.435
+    ],
+    [
+     251.435,
+     255.831
+    ],
+    [
+     255.831,
+     261.336
+    ],
+    [
+     261.336,
+     274.073
+    ],
+    [
+     274.073,
+     277.104
+    ],
+    [
+     277.104,
+     299.42
+    ],
+    [
+     299.42,
+     306.141
+    ],
+    [
+     306.141,
+     311.625
+    ],
+    [
+     311.625,
+     320.693
+    ],
+    [
+     320.693,
+     336.417
+    ],
+    [
+     336.417,
+     347.021
+    ],
+    [
+     347.021,
+     352.057
+    ],
+    [
+     352.057,
+     355.493
+    ],
+    [
+     355.493,
+     364.839
+    ],
+    [
+     364.839,
+     371.496
+    ],
+    [
+     371.496,
+     377.044
+    ],
+    [
+     377.044,
+     378.667
+    ],
+    [
+     378.667,
+     381.847
+    ],
+    [
+     381.847,
+     391.064
+    ],
+    [
+     391.064,
+     393.433
+    ],
+    [
+     393.433,
+     396.763
+    ],
+    [
+     396.763,
+     402.396
+    ],
+    [
+     402.396,
+     415.389
+    ],
+    [
+     415.389,
+     423.732
+    ],
+    [
+     423.732,
+     430.133
+    ],
+    [
+     430.133,
+     436.151
+    ],
+    [
+     436.151,
+     439.117
+    ],
+    [
+     439.117,
+     444.26
+    ],
+    [
+     444.26,
+     447.461
+    ],
+    [
+     447.461,
+     454.631
+    ],
+    [
+     454.631,
+     457.107
+    ],
+    [
+     457.107,
+     460.201
+    ],
+    [
+     460.201,
+     463.509
+    ],
+    [
+     463.509,
+     466.817
+    ],
+    [
+     466.817,
+     482.584
+    ],
+    [
+     482.584,
+     489.54
+    ],
+    [
+     489.54,
+     493.296
+    ],
+    [
+     493.296,
+     496.732
+    ],
+    [
+     496.732,
+     500.147
+    ],
+    [
+     500.147,
+     506.761
+    ],
+    [
+     506.761,
+     510.624
+    ],
+    [
+     510.624,
+     513.42
+    ],
+    [
+     513.42,
+     516.643
+    ],
+    [
+     516.643,
+     523.279
+    ],
+    [
+     523.279,
+     526.779
+    ],
+    [
+     526.779,
+     533.201
+    ],
+    [
+     533.201,
+     535.763
+    ],
+    [
+     535.763,
+     538.495
+    ],
+    [
+     538.495,
+     541.376
+    ],
+    [
+     541.376,
+     550.551
+    ],
+    [
+     550.551,
+     554.179
+    ],
+    [
+     554.179,
+     559.044
+    ],
+    [
+     559.044,
+     566.789
+    ],
+    [
+     566.789,
+     577.713
+    ],
+    [
+     577.713,
+     582.259
+    ],
+    [
+     582.259,
+     585.567
+    ],
+    [
+     585.567,
+     587.381
+    ],
+    [
+     587.381,
+     595.169
+    ],
+    [
+     595.169,
+     600.483
+    ],
+    [
+     600.483,
+     605.241
+    ],
+    [
+     605.241,
+     608.677
+    ],
+    [
+     608.677,
+     618.193
+    ],
+    [
+     618.193,
+     624.467
+    ],
+    [
+     624.467,
+     627.945
+    ],
+    [
+     627.945,
+     635.947
+    ],
+    [
+     635.947,
+     640.535
+    ],
+    [
+     640.535,
+     644.12
+    ],
+    [
+     644.12,
+     646.873
+    ],
+    [
+     646.873,
+     654.107
+    ],
+    [
+     654.107,
+     663.985
+    ],
+    [
+     663.985,
+     668.211
+    ],
+    [
+     668.211,
+     670.708
+    ],
+    [
+     670.708,
+     676.853
+    ],
+    [
+     676.853,
+     687.329
+    ],
+    [
+     687.329,
+     693.688
+    ],
+    [
+     693.688,
+     697.273
+    ],
+    [
+     697.273,
+     699.813
+    ],
+    [
+     699.813,
+     706.748
+    ],
+    [
+     706.748,
+     728.104
+    ],
+    [
+     728.104,
+     729.207
+    ],
+    [
+     729.507,
+     730.865
+    ],
+    [
+     731.165,
+     732.524
+    ],
+    [
+     732.824,
+     733.991
+    ],
+    [
+     734.291,
+     735.521
+    ],
+    [
+     735.821,
+     737.116
+    ],
+    [
+     737.416,
+     738.455
+    ],
+    [
+     738.755,
+     739.836
+    ],
+    [
+     740.136,
+     741.665
+    ],
+    [
+     741.965,
+     743.089
+    ],
+    [
+     743.389,
+     744.428
+    ],
+    [
+     744.728,
+     745.745
+    ],
+    [
+     746.045,
+     749.58
+    ],
+    [
+     749.88,
+     754.119
+    ]
+   ]
+  }
+ }
+}
