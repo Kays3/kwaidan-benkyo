@@ -61,3 +61,13 @@ Extra study readings (`study`) go only on kanji-only words, never on a base with
 6. Keep 刃 and 絵 as kanji: kana は/え after a noun is read as a particle.
 
 Check every line with `tools/check_readings.py` before recording. Typical problems: a kana word followed by は/へ, compounds split in the wrong place (はでないしょう → *hade nai shō*), numbers with counters (五六間 → ごろっけん), and 当て字 (判らない, 解った → わからない, わかった).
+
+## Before-you-read notes (`works.json`)
+
+Step 0 of the reader comes from `works.json`, not from the day file:
+
+- `works.<id>`: title, reading, English title, author, a facts table, and three short paragraphs: `about`, `author_note`, `context`. `parts` lists the work's chapters for the "where today's reading sits" strip.
+- `timeline`: the shared timeline. `w` is `yume`, `kwaidan`, `both`, or empty for an era marker.
+- `days.<date>`: `work` (an id above), `parts` (indexes into that work's `parts`), and `today`, a two- or three-sentence summary of the day's passage.
+
+Add a `days` entry for every new day. If it is missing, the reader hides step 0 for that day.

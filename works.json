@@ -1,0 +1,66 @@
+{
+  "note": "Before-you-read notes for each work and day. Shown as step 0 of the reader. Facts only; readings of the stories are marked as readings.",
+  "works": {
+    "yume": {
+      "title": "夢十夜",
+      "yomi": "ゆめじゅうや",
+      "en": "Ten Nights of Dreams",
+      "author": "夏目漱石",
+      "author_yomi": "なつめ そうせき",
+      "author_en": "Natsume Sōseki (1867–1916)",
+      "facts": [
+        ["書いた人", "夏目漱石 · novelist, former English lecturer"],
+        ["発表", "東京・大阪朝日新聞, 25 July – 5 August 1908"],
+        ["形", "10 short dream pieces; four open with 「こんな夢を見た。」"],
+        ["時代", "明治41年 (late Meiji), three years after the Russo-Japanese War"],
+        ["ここの本文", "青空文庫, modern kana spelling"]
+      ],
+      "about": "Ten short pieces, each a single dream told in the first person. They have no frame story and give no explanations: a dying woman asks to be waited for a hundred years; a samurai races a clock to reach enlightenment; a father carries a blind child who knows too much. The language is plain and the sentences short, which makes it a good first classic to read in the original.",
+      "author_note": "Sōseki was born in Edo in 1867, the year before the Meiji Restoration. He studied English, spent 1900–1902 in London on a government scholarship, and in 1903 took over Lafcadio Hearn's English literature lectures at Tokyo Imperial University. In 1907 he left the university to write full time for the Asahi newspaper, which first printed these dreams. He died on 9 December 1916; the day is still marked as 漱石忌.",
+      "context": "Japan in 1908 had steamships, railways, a constitution and a recent victory over Russia, but temples, sword etiquette and Edo-period place names were still within living memory. The dreams move between these worlds. The sixth night sets the Kamakura sculptor Unkei among 'men of Meiji'; the seventh puts the dreamer on a steamship among foreigners, often read as an echo of Sōseki's own voyage to London.",
+      "parts_label": "十夜",
+      "parts": ["第一夜", "第二夜", "第三夜", "第四夜", "第五夜", "第六夜", "第七夜", "第八夜", "第九夜", "第十夜"]
+    },
+    "kwaidan": {
+      "title": "怪談",
+      "yomi": "かいだん",
+      "en": "Kwaidan: Stories and Studies of Strange Things",
+      "author": "小泉八雲（ラフカディオ・ハーン）／ 戸川明三 訳",
+      "author_yomi": "こいずみ やくも",
+      "author_en": "Lafcadio Hearn (1850–1904); Japanese translation by Togawa Akizō (Shūkotsu, 1871–1939)",
+      "facts": [
+        ["書いた人", "小泉八雲 (Lafcadio Hearn), written in English"],
+        ["発表", "Boston: Houghton Mifflin, April 1904"],
+        ["訳", "戸川明三 (戸川秋骨); this text from 小泉八雲全集, 第一書房, 1937"],
+        ["形", "17 retold ghost stories, then 'Insect Studies'"],
+        ["ここの本文", "青空文庫, modern kana spelling"]
+      ],
+      "about": "Hearn retold old Japanese ghost stories in English, many of them told to him by his wife, Koizumi Setsu. Kwaidan was published in 1904, the year he died, and introduced 'Mimi-nashi-Hōichi', 'Yuki-onna' and 'Mujina' to readers abroad. You are reading the Japanese translation, so the story comes back into Japanese by way of English: a Japanese tale, written down by a foreign-born writer and translated by a Japanese English scholar.",
+      "author_note": "Hearn was born on the Greek island of Lefkada in 1850 to an Irish father and a Greek mother, grew up in Dublin, and worked as a journalist in Cincinnati and New Orleans. He came to Japan in 1890, taught in Matsue, married Setsu, and in 1896 became a Japanese citizen under the name 小泉八雲. From 1896 to 1903 he lectured on English literature at Tokyo Imperial University, where Natsume Sōseki succeeded him. He died in Tokyo on 26 September 1904.",
+      "context": "The first story looks back to 1185, when the Heike (Taira) clan was destroyed by the Genji (Minamoto) in the sea battle of Dan-no-ura, at the Straits of Shimonoseki; the child emperor Antoku drowned with them. For centuries blind biwa players (琵琶法師) recited this war as 『平家物語』. Hōichi is one of them, living at Amidaji temple in Akamagaseki; Akama Shrine stands on that site today.",
+      "parts_label": "怪談の十七話",
+      "parts": ["耳無芳一の話", "おしどり", "お貞の話", "乳母桜", "策略", "鏡と鐘", "食人鬼", "むじな", "ろくろ首", "葬られたる秘密", "雪女", "青柳の話", "十六桜", "安芸之介の夢", "力ばか", "日まわり", "蓬莱"]
+    }
+  },
+  "timeline": [
+    {"y": 1185, "t": "Battle of Dan-no-ura", "jp": "壇ノ浦の戦い", "w": "kwaidan"},
+    {"y": 1223, "t": "Unkei, sculptor, dies", "jp": "運慶 没", "w": "yume"},
+    {"y": 1850, "t": "Hearn born, Lefkada", "jp": "ハーン 誕生", "w": "kwaidan"},
+    {"y": 1867, "t": "Sōseki born, Edo", "jp": "漱石 誕生", "w": "yume"},
+    {"y": 1868, "t": "Meiji era begins", "jp": "明治元年", "w": ""},
+    {"y": 1890, "t": "Hearn arrives in Japan", "jp": "ハーン 来日", "w": "kwaidan"},
+    {"y": 1900, "t": "Sōseki to London", "jp": "漱石 ロンドンへ", "w": "yume"},
+    {"y": 1903, "t": "Sōseki takes over Hearn's lectures", "jp": "東大で八雲の後任に", "w": "both"},
+    {"y": 1904, "t": "Kwaidan published; Hearn dies", "jp": "『怪談』刊行・八雲 没", "w": "kwaidan"},
+    {"y": 1908, "t": "Ten Nights of Dreams serialised", "jp": "『夢十夜』連載", "w": "yume"},
+    {"y": 1916, "t": "Sōseki dies, 9 December", "jp": "漱石 没", "w": "yume"},
+    {"y": 1937, "t": "Togawa translation, edition used here", "jp": "戸川訳 全集版", "w": "kwaidan"}
+  ],
+  "days": {
+    "2026-12-05": {"work": "yume", "parts": [0], "today": "The whole First Night. A woman says calmly that she is about to die and asks the dreamer to bury her with a pearl shell, mark the grave with a fallen star, and wait a hundred years. Watch how time is counted: by red suns rising and setting."},
+    "2026-12-06": {"work": "yume", "parts": [1, 2], "today": "Second Night: a samurai sits in meditation with a dagger under his cushion, determined to reach enlightenment before the clock strikes or to die. Third Night: a father carries his blind six-year-old son through the rice fields at night, and the child seems to know the way and the past."},
+    "2026-12-07": {"work": "yume", "parts": [3, 4], "today": "Fourth Night: a strange old man at a teahouse promises children that his towel will turn into a snake, and walks into the river. Fifth Night: in the age of the gods, a captured warrior waits for his lover to ride to him before the cock crows."},
+    "2026-12-08": {"work": "yume", "parts": [5, 6], "today": "Sixth Night: Unkei carves guardian kings at a temple gate in Meiji Tokyo while onlookers chatter, and the dreamer learns what carving is. Seventh Night: a steamship heads west with no known destination, and the bored dreamer jumps."},
+    "2026-12-09": {"work": "kwaidan", "parts": [0], "today": "The opening of 'Mimi-nashi-Hōichi'. Hearn sets the scene at Dan-no-ura and introduces Hōichi, a blind biwa player famed for reciting the Heike war. One summer night, alone at the temple, he is summoned by a samurai voice to perform for a lord of high rank."}
+  }
+}

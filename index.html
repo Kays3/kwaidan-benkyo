@@ -93,6 +93,49 @@ input[type=range]{width:96px;accent-color:var(--ai)}
 .prog{font-size:13px;color:var(--muted);margin-left:auto;font-variant-numeric:tabular-nums}
 .warn{font-size:14px;line-height:1.6;border-left:3px solid var(--shu);padding:2px 0 2px 12px;margin:12px 0 0}
 
+/* step 0: before you read */
+.sec.s0{--c:var(--ink)}
+.intro{display:grid;gap:18px}
+.wk{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px}
+.wk .t{font-family:var(--jp);font-size:30px;line-height:1.2}
+.wk .y{font-family:var(--jpui);font-size:13px;color:var(--muted)}
+.wk .e{font-family:var(--serif);font-style:italic;font-size:17px;flex-basis:100%}
+.wk .a{font-size:14px;color:var(--muted);flex-basis:100%}
+.facts{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:6px 14px;margin:0;font-size:14px;line-height:1.5;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:10px 0}
+.facts dt{font-family:var(--jpui);color:var(--muted)}
+.facts dd{margin:0}
+.ib h3{font-family:var(--serif);font-weight:400;font-size:19px;margin:0 0 4px;display:flex;gap:8px;align-items:baseline}
+.ib h3 .jp{font-family:var(--jpui);font-size:14px;color:var(--muted)}
+.ib p{margin:0;font-size:15px;line-height:1.7}
+.ib.today{border-left:3px solid var(--ai);padding-left:12px}
+.brief{display:grid;gap:16px}.info{display:grid;gap:18px}
+.info h3{font-family:var(--serif);font-weight:400;font-size:19px;margin:0 0 8px}
+/* infographic: where today's part sits */
+.strip{display:flex;flex-wrap:wrap;gap:6px;margin:0;padding:0;list-style:none}
+.strip li{font-family:var(--jpui);font-size:13px;border:1px solid var(--line);border-radius:3px;padding:4px 8px;background:var(--sheet);color:var(--muted)}
+.strip li.done{color:var(--ink);border-color:var(--ai);border-style:dashed}
+.strip li.now{color:var(--sheet);background:var(--ai);border-color:var(--ai);font-weight:600}
+.legend{font-size:12px;color:var(--muted);margin:6px 0 0}
+/* infographic: two lives, one timeline */
+.tl{position:relative;display:grid;grid-template-columns:minmax(0,1fr) 64px minmax(0,1fr);margin:6px 0 0;font-size:13px;line-height:1.35}
+.tl:before{content:"";position:absolute;left:50%;top:26px;bottom:4px;width:2px;margin-left:-1px;background:var(--line)}
+.tl .hd{font-family:var(--jpui);font-size:13px;font-weight:600;padding-bottom:8px}
+.tl .hd.l{text-align:right}
+.tl .ev{padding:5px 0;opacity:.45}
+.tl .ev.on{opacity:1}
+.tl .ev.l{text-align:right}
+.tl .ev .jp{display:block;font-family:var(--jpui);font-size:12px;color:var(--muted)}
+.tl .yr{position:relative;z-index:1;align-self:center;justify-self:center;font-variant-numeric:tabular-nums;font-size:12px;font-weight:600;background:var(--paper);border:1.5px solid var(--line);border-radius:999px;padding:1px 6px}
+.tl .yr.on{border-color:var(--ai);color:var(--ai)}
+.tl .yr.both{background:var(--ai);border-color:var(--ai);color:var(--sheet)}
+.tl .gap{grid-column:1/-1;text-align:center;font-size:12px;color:var(--muted);font-style:italic;padding:4px 0;position:relative;z-index:1}
+.tl .gap span{background:var(--paper);padding:0 6px}
+.tl .era{grid-column:1/-1;text-align:center;font-size:12px;color:var(--muted);padding:3px 0;position:relative;z-index:1}
+.tl .era span{background:var(--paper);border:1px dashed var(--line);border-radius:999px;padding:1px 10px}
+.intro.folded>*:not(.wk):not(.brief){display:none}
+.intro.folded{display:block}.intro.folded .brief>.ib:not(.today){display:none}
+@media (min-width:860px){.intro:not(.folded){grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);align-items:start}.intro .wk,.intro .facts{grid-column:1/-1}}
+
 /* sections */
 .sec{margin:34px 0 0}
 .sec>h2{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;font-family:var(--serif);font-weight:400;font-size:26px;line-height:1.2;margin:0 0 14px;padding-bottom:8px;border-bottom:2px solid var(--c,var(--ai))}
@@ -200,11 +243,18 @@ ruby rt{font-family:var(--jpui);font-size:.5em;color:var(--muted)}
 <nav class="days" id="days" aria-label="Lessons"></nav>
 
 <ul class="steps" aria-label="Steps">
+  <li><a href="#h-hajime"><span class="num">0</span>はじめに · Before you read</a></li>
   <li><a href="#h-honbun"><span class="num">1</span>本文 · Read and listen</a></li>
   <li><a href="#h-goi"><span class="num">2</span>語彙 · Words</a></li>
   <li><a href="#h-bunpou"><span class="num">3</span>文法 · Grammar</a></li>
   <li><a href="#h-kakunin"><span class="num">4</span>確認 · Check</a></li>
 </ul>
+
+<section class="sec s0" aria-labelledby="h-hajime" id="introsec" hidden>
+  <h2 id="h-hajime"><span class="num">0</span><span class="jp">はじめに</span> Before you read<button class="chip of" id="fold" type="button" aria-expanded="true" aria-controls="intro">Fold</button></h2>
+  <p class="hint">Two minutes on the work, its author and its time before the text itself.</p>
+  <div class="card intro" id="intro"></div>
+</section>
 
 <div class="settings" role="group" aria-label="Settings">
   <label class="ctl">声 <select id="voice" aria-label="Voice"></select></label>
@@ -267,7 +317,7 @@ let D=null, date='', voice='gongitsune', order=[];
 
 /* Narration: one mp3 per voice per day. The page plays audio/<date>/<voice>.mp3 from this site (GitHub Pages serves it
    with byte ranges, so seeking is instant). audio.json may also list a Google Drive copy; it is tried only if the local file fails. */
-let AUD=null, ART=null;
+let AUD=null, ART=null, WK=null;
 function audioSrcs(d,v){const id=AUD&&AUD.files&&AUD.files[d]&&AUD.files[d][v]; const l=['audio/'+d+'/'+v+'.mp3']; if(id&&AUD.url) l.push(AUD.url.replace('{id}',id)); return l;}
 function audioView(d,v){const id=AUD&&AUD.files&&AUD.files[d]&&AUD.files[d][v]; return id&&AUD.view?AUD.view.replace('{id}',id):'';}
 async function getJSON(u){const r=await fetch(u,{cache:'no-cache'}); if(!r.ok) throw new Error(u+' '+r.status); return r.json();}
@@ -275,6 +325,7 @@ async function init(){
   let idx=[];
   try{AUD=await getJSON('audio.json');}catch(e){AUD=null;}
   try{ART=await getJSON('art.json');}catch(e){ART=null;}
+  try{WK=await getJSON('works.json');}catch(e){WK=null;}
   try{idx=await getJSON('days/index.json');}catch(e){$('passage').innerHTML='<p class="warn">The lesson list could not be loaded.</p>';return;}
   const want=(location.hash||'').slice(1);
   const pick=idx.find(d=>'d'+d.date.replace(/-/g,'')===want)||idx[idx.length-1];
@@ -299,6 +350,41 @@ function renderArt(){
   c.innerHTML='今日の絵'+(a.why?' · '+esc(a.why):'')+' — <b>'+esc(a.artist)+'</b>, <i>'+esc(a.title)+'</i>'+(a.date?', '+esc(a.date):'')+
     ' · '+esc(a.credit)+' · '+esc(a.license)+' · <a href="'+esc(a.link)+'" target="_blank" rel="noopener">source</a>';
 }
+function renderIntro(){
+  const sec=$('introsec'), dd=WK&&WK.days&&WK.days[date], w=dd&&WK.works[dd.work];
+  if(!w){sec.hidden=true;$('intro').innerHTML='';return;}
+  sec.hidden=false;
+  // parts read on earlier days of the same work, for the "where you are" strip
+  const done=new Set(); Object.keys(WK.days).forEach(k=>{const x=WK.days[k]; if(k<date&&x.work===dd.work)(x.parts||[]).forEach(i=>done.add(i));});
+  const now=new Set(dd.parts||[]);
+  const strip='<ol class="strip">'+w.parts.map((p,i)=>'<li class="'+(now.has(i)?'now':done.has(i)?'done':'')+'">'+esc(p)+'</li>').join('')+'</ol>';
+  // two-sided timeline: Sōseki on the left, Hearn on the right
+  let tl='<div class="tl" role="list" aria-label="Timeline"><div class="hd l">夏目漱石 · 夢十夜</div><div></div><div class="hd">小泉八雲 · 怪談</div>', prev=null;
+  WK.timeline.forEach(e=>{
+    if(prev&&e.y-prev>200) tl+='<div class="gap"><span>… '+(Math.round((e.y-prev)/100)*100)+' years …</span></div>';
+    prev=e.y;
+    if(!e.w){tl+='<div class="era" role="listitem"><span>'+e.y+' · '+esc(e.jp)+' · '+esc(e.t)+'</span></div>';return;}
+    const on=e.w===dd.work||e.w==='both', txt='<span class="jp">'+esc(e.jp)+'</span>'+esc(e.t);
+    const L=e.w==='yume'||e.w==='both', R=e.w==='kwaidan'||e.w==='both';
+    tl+='<div class="ev l'+(on?' on':'')+'" role="listitem">'+(L?txt:'')+'</div><div class="yr'+(e.w==='both'?' both':on?' on':'')+'">'+e.y+'</div><div class="ev'+(on?' on':'')+'">'+(R&&e.w!=='both'?txt:'')+'</div>';
+  });
+  tl+='</div>';
+  $('intro').innerHTML=
+    '<div class="wk"><span class="t">'+esc(w.title)+'</span><span class="y">'+esc(w.yomi)+'</span><span class="e">'+esc(w.en)+'</span><span class="a">'+esc(w.author)+' · '+esc(w.author_en)+'</span></div>'+
+    '<dl class="facts">'+w.facts.map(f=>'<dt>'+esc(f[0])+'</dt><dd>'+esc(f[1])+'</dd>').join('')+'</dl>'+
+    '<div class="brief">'+
+      '<div class="ib today"><h3>Today <span class="jp">今日の範囲 · '+esc(D.part)+'</span></h3><p>'+esc(dd.today)+'</p></div>'+
+      '<div class="ib"><h3>The work <span class="jp">作品</span></h3><p>'+esc(w.about)+'</p></div>'+
+      '<div class="ib"><h3>The author <span class="jp">作者</span></h3><p>'+esc(w.author_note)+'</p></div>'+
+      '<div class="ib"><h3>Historical context <span class="jp">時代背景</span></h3><p>'+esc(w.context)+'</p></div>'+
+    '</div>'+
+    '<div class="info">'+
+      '<div><h3>Where today’s reading sits · '+esc(w.parts_label)+'</h3>'+strip+'<p class="legend">Filled: today · dashed: earlier lessons</p></div>'+
+      '<div><h3>Two writers, one timeline</h3>'+tl+'<p class="legend">Their careers crossed in 1903, when Sōseki took over Hearn’s English literature lectures at Tokyo Imperial University.</p></div>'+
+    '</div>';
+}
+function syncFold(){let f=false;try{f=localStorage.getItem('intro-folded')==='1';}catch(e){} $('intro').classList.toggle('folded',f); $('fold').textContent=f?'Show all':'Fold'; $('fold').setAttribute('aria-expanded',String(!f));}
+$('fold').addEventListener('click',()=>{const f=!$('intro').classList.contains('folded');try{localStorage.setItem('intro-folded',f?'1':'0');}catch(e){} syncFold();});
 function render(){
   $('ey').textContent=D.work+' · Day '+D.day+' · '+D.date;
   $('ttl').textContent=D.part;
@@ -326,6 +412,7 @@ function render(){
   $('sub').textContent=(ok?'Listen sentence by sentence, then learn ':'Text only for now. Read the passage, then learn ')+D.vocab.length+' words and '+D.grammar.length+' grammar points and check yourself with a short quiz.';
   const w=$('novoice'); w.hidden=ok; w.textContent=ok?'':'この日の朗読はまだありません（テキストのみ）。The narration for this day has not been recorded yet.';
   renderArt();
+  renderIntro(); syncFold();
   if(ok) getAudio();   // start loading the file now so the first tap plays at once
   quiz();
 }
