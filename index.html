@@ -142,6 +142,12 @@ summary{cursor:pointer;font-weight:700;min-height:28px}
 .art .cr{font-size:12px;color:var(--muted)}
 .art .cr a{color:var(--ai)}
 @media (max-width:560px){.art{grid-template-columns:1fr}.art img{max-height:340px}}
+/* embedded in another page (e.g. kays3.github.io/education/lessons/kwaidan/): shorter header */
+.embed .night svg{height:128px}
+.embed .title{bottom:10px}
+.embed .title h1{font-size:30px}
+.embed .title p{display:none}
+.embed .wrap{gap:14px;padding-bottom:32px}
 @media (max-width:640px){.shellg{display:none}}
 @media (max-width:520px){.passage{font-size:18px;line-height:2.25}.sheet{padding:16px}select{max-width:150px}}
 @media (prefers-reduced-motion:reduce){.s{transition:none}}
@@ -229,6 +235,8 @@ summary{cursor:pointer;font-weight:700;min-height:28px}
 
 <script>
 {
+/* inside a frame: compact layout, and links open outside the frame */
+if(window.self!==window.top){document.documentElement.classList.add('embed');const b=document.createElement('base');b.target='_blank';document.head.appendChild(b);}
 const $ = id => document.getElementById(id);
 const esc = t => String(t).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 /* ruby markup in day files is limited to <ruby>, <rt>; everything else is escaped */
