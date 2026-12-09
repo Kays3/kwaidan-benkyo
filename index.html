@@ -3,235 +3,256 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>怪談 — 朗読と読解</title>
-<meta name="claude:search" content="A Japanese reading page for classic Meiji literature, one lesson per day. Each sentence can be tapped to hear it read aloud, with play, pause, resume and speed controls, furigana and English translation toggles. Below the text are vocabulary, grammar points and a short multiple-choice quiz, styled like a Japanese exam paper.">
+<title>朗読と読解 · kwaidan-benkyo</title>
+<meta name="description" content="Daily Japanese reading lessons from public-domain classics (夢十夜, 怪談): tap a sentence to hear it, with furigana, translation, vocabulary, grammar and a quiz.">
+<meta name="theme-color" content="#f4efe1">
+<script>
+/* same theme setting as kays3.github.io (localStorage "theme": dark | light | system) */
+(function(){var s='system';try{s=localStorage.getItem('theme')||'system';}catch(e){}
+var d=s==='dark'||(s!=='light'&&matchMedia('(prefers-color-scheme: dark)').matches);if(d)document.documentElement.setAttribute('data-theme','dark');})();
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@300;400;500;600&family=Shippori+Mincho:wght@500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-/* VOICE: quiet, literary; the same exam-paper look as N1 道場.
-   IDEA: a reading sheet from a Meiji book: each sentence a line you can tap to hear read aloud.
-   PICTURE: the night of 第一夜: deep sky, a falling star fragment, a pearl shell on the dark ground.
-   COLOUR and TYPE: 道場 paper and sheet, 藍 blue for the voice, 朱 red for marks; Shippori Mincho + Zen Kaku Gothic New.
-   LAYOUT: one 720px column: night band, player, 本文, 語彙, 文法, 意味, 確認, 復習. */
+/* Layout and colours follow kays3.github.io: dark green top bar, framed artwork banner, serif page title over a
+   brass rule, sections with serif headings and a coloured underline, cards with a coloured bottom edge. */
 :root{
-  --paper:#efe9dc;--sheet:#fbf8f2;--ink:#1f1c19;--muted:#6b6358;--line:#ddd4c4;
-  --ai:#1f4e8c;--ai-soft:#e3ecf7;--shu:#b3412e;--shu-soft:#f6e4dc;--ok:#197a5a;--ok-soft:#e2f3ec;--mark:#ffe58a;--kin:#8a5a00;
-  --night:#14213a;--night2:#0b1426;
-  --display:"Shippori Mincho","Hiragino Mincho ProN","Yu Mincho",serif;
-  --body:"Zen Kaku Gothic New","Hiragino Sans","Yu Gothic","Noto Sans JP",sans-serif;
+  --ink:#282a24;--muted:#57574b;--line:#c8bea8;--paper:#f5efdf;--sheet:#fcf8ed;--sand:#ede2ca;
+  --ai:#245b59;--ai-deep:#184340;--ai-soft:#e2ece7;--nav:#293b32;--brass:#9a7639;
+  --shu:#9a452d;--shu-soft:#f3e1d7;--ok:#3e553e;--ok-soft:#e7ebdc;--mark:#f2dd9c;--focus:#96512d;
+  --shadow:0 10px 28px rgba(34,34,34,.08);
+  --sans:"Work Sans",-apple-system,BlinkMacSystemFont,"Segoe UI","Hiragino Sans","Zen Kaku Gothic New","Yu Gothic",sans-serif;
+  --serif:Georgia,"Times New Roman","Hiragino Mincho ProN","Shippori Mincho",serif;
+  --jp:"Shippori Mincho","Hiragino Mincho ProN","Yu Mincho",serif;
+  --jpui:"Zen Kaku Gothic New","Hiragino Sans","Yu Gothic",var(--sans);
 }
-@media (prefers-color-scheme: dark){
-  :root:not([data-theme="light"]){--paper:#0e1724;--sheet:#162132;--ink:#e5eaf2;--muted:#96a3b6;--line:#2b3b53;--ai:#86b4ec;--ai-soft:#1c2f49;--shu:#f07a66;--shu-soft:#3a201d;--ok:#5ec9a2;--ok-soft:#15322a;--mark:#5c4a0c;--kin:#e8c35a;--night:#0a1220;--night2:#050a14;color-scheme:dark}
-}
-:root[data-theme="dark"]{--paper:#0e1724;--sheet:#162132;--ink:#e5eaf2;--muted:#96a3b6;--line:#2b3b53;--ai:#86b4ec;--ai-soft:#1c2f49;--shu:#f07a66;--shu-soft:#3a201d;--ok:#5ec9a2;--ok-soft:#15322a;--mark:#5c4a0c;--kin:#e8c35a;--night:#0a1220;--night2:#050a14;color-scheme:dark}
-:root[data-theme="light"]{color-scheme:light}
+html[data-theme="dark"]{--ink:#ece5d4;--muted:#c1bcac;--line:#4b5245;--paper:#1d241f;--sheet:#262e27;--sand:#342f25;
+  --ai:#8fc5bc;--ai-deep:#b3ded4;--ai-soft:#25362f;--nav:#202d25;--brass:#c9ab69;--shu:#e3a07f;--shu-soft:#3a2a22;
+  --ok:#b0c19a;--ok-soft:#293027;--mark:#5c4a12;--focus:#e2bc77;--shadow:0 10px 28px rgba(0,0,0,.45);color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 [hidden]{display:none!important}
 html,body{margin:0}
-body{background:var(--paper);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.8;overflow-x:clip;-webkit-text-size-adjust:100%}
+body{background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.7;-webkit-text-size-adjust:100%;overflow-x:clip}
 button,select,input{font:inherit;color:inherit}
 button{cursor:pointer}
-button:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--ai);outline-offset:2px}
-.wrap{max-width:720px;margin:0 auto;padding:0 16px 72px;display:flex;flex-direction:column;gap:20px}
-h1,h2,h3{font-family:var(--display);font-weight:700;margin:0;line-height:1.3;text-wrap:balance}
-h2{font-size:21px}
+a{color:var(--ai)}
+:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
 .muted{color:var(--muted)} .small{font-size:14px;line-height:1.6}
 
-/* night band */
-.night{position:relative;margin:0 -16px;background:linear-gradient(180deg,var(--night2),var(--night));color:#eef2fa;overflow:hidden}
-.night svg{display:block;width:100%;height:clamp(240px,42vw,300px)}
-.title{position:absolute;left:20px;bottom:18px;right:20px;max-width:520px;text-shadow:0 1px 8px rgba(5,10,20,.8)}
-.title .ey{font-size:13px;color:#b9c6dd;letter-spacing:.04em}
-.title h1{font-size:clamp(32px,7vw,46px);line-height:1.1;letter-spacing:.06em;color:#fff}
-.title p{margin:4px 0 0;font-size:14px;color:#c9d3e6}
+/* top bar, as on kays3.github.io */
+.topnav{background:var(--nav);border-bottom:2px solid var(--brass);color:#fff}
+.topnav .in{max-width:1000px;margin:0 auto;padding:0 16px;display:flex;align-items:center;gap:4px;min-height:48px;overflow-x:auto}
+.topnav a,.topnav button{color:#fff;text-decoration:none;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;padding:14px 10px;white-space:nowrap;background:none;border:0}
+.topnav a[aria-current="page"]{box-shadow:inset 0 -2px 0 #fff}
+.topnav .sp{flex:1}
+.topnav .theme{border-left:1px solid rgba(255,255,255,.45);padding-left:14px}
 
-/* sheets */
-.sheet{background:var(--sheet);border:1px solid var(--line);border-radius:6px;padding:20px;display:flex;flex-direction:column;gap:14px}
-.mondai{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;border-bottom:2px solid var(--ink);padding-bottom:8px}
-.mondai .tag{font-family:var(--display);font-weight:700;font-size:19px}
-.mondai .of{margin-left:auto;font-size:13px;color:var(--muted)}
+.wrap{max-width:1000px;margin:0 auto;padding:16px 16px 0}
+.col{max-width:780px;margin:0 auto}
 
-/* player */
-.player{position:sticky;top:0;z-index:5;background:var(--paper);border-bottom:1px solid var(--line);margin:0 -16px;padding:10px 16px;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
-.btn{border:1.5px solid var(--ink);background:var(--ink);color:var(--sheet);border-radius:6px;padding:9px 18px;font-weight:700;font-size:16px;min-height:44px}
-.btn.ghost{background:transparent;color:var(--ink);font-weight:500}
-.btn.ghost:hover{background:var(--ai-soft)}
+/* banner: today's picture, framed; a blurred copy fills the frame so any shape fits */
+.banner{margin:0;position:relative;height:clamp(190px,30vw,300px);border-radius:6px;overflow:hidden;box-shadow:var(--shadow);background:var(--sand)}
+.banner .bg{position:absolute;inset:-20px;background-size:cover;background-position:center;filter:blur(18px) saturate(1.1);opacity:.75}
+.banner img{position:relative;display:block;height:100%;width:100%;object-fit:contain}
+.artcap{font-size:12px;color:var(--muted);margin:6px 2px 0;line-height:1.5}
+.artcap b{font-weight:600;color:var(--ink)}
+.pagehead{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:8px 32px;align-items:end;padding:14px 0 14px;border-bottom:2px solid var(--brass);margin-bottom:18px}
+.pagehead .ey{grid-column:1/-1;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.pagehead h1{font-family:var(--serif);font-weight:400;font-size:clamp(28px,4.6vw,40px);line-height:1.15;margin:0}
+.pagehead p{margin:0;font-size:15px;color:var(--muted);line-height:1.55}
+
+/* lessons: cards like the Education page */
+.lab{font-family:var(--serif);font-size:20px;margin:0 0 8px}
+.days{display:flex;gap:10px;overflow-x:auto;padding:2px 2px 10px;scroll-snap-type:x mandatory}
+.dayb{flex:none;scroll-snap-align:start;text-align:left;background:var(--sheet);border:1px solid var(--line);border-bottom:3px solid var(--line);border-radius:2px;padding:8px 14px;min-height:56px;font-size:14px;line-height:1.35;font-family:var(--jpui)}
+.dayb small{display:block;font-family:var(--sans);font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.dayb:hover{border-bottom-color:var(--ai)}
+.dayb[aria-current="true"]{border-color:var(--ai);border-bottom-color:var(--ai);background:var(--ai-soft)}
+
+/* steps */
+.steps{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 4px;padding:0;list-style:none}
+.steps a{display:inline-flex;align-items:center;gap:8px;text-decoration:none;color:var(--ink);font-size:14px;border:1px solid var(--line);border-radius:999px;padding:4px 12px 4px 4px;background:var(--sheet)}
+.steps a:hover{border-color:var(--ai)}
+.num{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--ai);color:var(--sheet);font-size:12px;font-weight:600;flex:none}
+
+/* player bar: every control in one place, stays on screen while reading */
+.settings{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;margin:14px 0 0}
+.player{position:sticky;top:0;z-index:5;background:var(--paper);border-bottom:1px solid var(--line);margin:8px -16px 0;padding:8px 16px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.btn{border:1.5px solid var(--ai);background:var(--ai);color:var(--sheet);border-radius:3px;padding:8px 16px;font-weight:600;font-size:13px;letter-spacing:.06em;text-transform:uppercase;min-height:42px;font-family:var(--sans)}
+.btn:hover:not(:disabled){background:var(--ai-deep);border-color:var(--ai-deep)}
+.btn.ghost{background:transparent;color:var(--ai)}
+.btn.ghost:hover:not(:disabled){background:var(--ai-soft)}
 .btn:disabled{opacity:.4;cursor:default}
+.btn .jp{font-family:var(--jpui);text-transform:none;letter-spacing:0;font-weight:500;margin-left:4px}
 .ctl{display:flex;align-items:center;gap:6px;font-size:13px;color:var(--muted)}
-select{font-size:14px;background:var(--sheet);border:1px solid var(--line);border-radius:6px;padding:6px 8px;max-width:190px;min-height:40px}
+select{font-size:14px;background:var(--sheet);border:1px solid var(--line);border-radius:3px;padding:6px 8px;max-width:220px;min-height:38px}
 input[type=range]{width:96px;accent-color:var(--ai)}
-.warn{font-size:14px;line-height:1.6;border-left:3px solid var(--shu);padding:2px 0 2px 12px}
+.chip{display:inline-flex;align-items:center;gap:6px;font-size:13px;color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:4px 12px;background:var(--sheet);cursor:pointer;min-height:34px}
+.chip input{width:16px;height:16px;margin:0;accent-color:var(--ai)}
+.chip:has(input:checked){border-color:var(--ai);background:var(--ai-soft)}
+.prog{font-size:13px;color:var(--muted);margin-left:auto;font-variant-numeric:tabular-nums}
+.warn{font-size:14px;line-height:1.6;border-left:3px solid var(--shu);padding:2px 0 2px 12px;margin:12px 0 0}
+
+/* sections */
+.sec{margin:34px 0 0}
+.sec>h2{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;font-family:var(--serif);font-weight:400;font-size:26px;line-height:1.2;margin:0 0 14px;padding-bottom:8px;border-bottom:2px solid var(--c,var(--ai))}
+.sec>h2 .num{background:var(--c,var(--ai))}
+.sec>h2 .jp{font-family:var(--jp);font-size:22px;white-space:nowrap}
+.sec>h2 .of{margin-left:auto;font-family:var(--sans);font-size:13px;color:var(--muted)}
+.sec.s1{--c:var(--ai)} .sec.s2{--c:var(--shu)} .sec.s3{--c:var(--ok)} .sec.s4{--c:var(--brass)}
+.hint{font-size:14px;color:var(--muted);margin:-6px 0 12px}
+.card{background:var(--sheet);border:1px solid var(--line);border-radius:3px;padding:20px}
 
 /* passage */
-.passage{font-family:var(--display);font-size:20px;line-height:2.3;margin:0}
+.passage{font-family:var(--jp);font-size:20px;line-height:2.3}
 .s{border-radius:3px;cursor:pointer;transition:background .2s,box-shadow .2s;padding:1px 0}
 .s:hover{background:var(--ai-soft);box-shadow:0 0 0 2px var(--ai-soft)}
-.noaudio .s{cursor:text}.noaudio .s:hover{background:none;box-shadow:none}
 .s.now{background:var(--mark);box-shadow:0 0 0 3px var(--mark)}
-.s sup{font-family:var(--body);font-size:10px;color:var(--muted);margin-right:2px}
-ruby rt{font-family:var(--body);font-size:.5em;color:var(--muted)}
+.noaudio .s{cursor:text}.noaudio .s:hover{background:none;box-shadow:none}
+ruby rt{font-family:var(--jpui);font-size:.5em;color:var(--muted)}
 .noruby rt{visibility:hidden}
-.notes{display:flex;flex-direction:column;gap:4px;font-size:14px;line-height:1.6;border-top:1px dashed var(--line);padding-top:10px}
-.notes b{font-family:var(--display);font-size:16px}
-.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
-.tog{display:flex;align-items:center;gap:6px;font-size:14px;color:var(--muted);cursor:pointer}
-.tog input{width:18px;height:18px;accent-color:var(--ai)}
+.para{margin:0 0 .9em;text-indent:1em}
+.para.q0{text-indent:0}
+.pen{display:none;font-family:var(--sans);font-size:15px;line-height:1.65;color:var(--muted);border-left:2px solid var(--ai);padding-left:12px;margin:-.4em 0 1.1em;text-indent:0}
+.showen .pen{display:block}
+.notes{display:flex;flex-direction:column;gap:4px;font-size:14px;line-height:1.6;border-top:1px dashed var(--line);padding-top:12px;margin-top:8px}
+.notes b{font-family:var(--serif);font-weight:400;font-size:17px}
 
 /* vocab */
-.voc{display:grid;grid-template-columns:44px minmax(0,1fr);gap:4px 12px;align-items:start;padding:10px 0;border-top:1px solid var(--line)}
-.voc:first-of-type{border-top:0}
+.voc{display:grid;grid-template-columns:44px minmax(0,1fr);gap:4px 12px;align-items:start;padding:12px 0;border-top:1px solid var(--line)}
+.voc:first-child{border-top:0;padding-top:0}
 .say{width:40px;height:40px;border-radius:50%;border:1.5px solid var(--ai);background:transparent;color:var(--ai);font-size:13px;display:grid;place-items:center}
 .say:hover{background:var(--ai-soft)}
-.voc .w{font-family:var(--display);font-size:22px;line-height:1.3}
-.voc .r{font-size:14px;color:var(--ai);margin-left:8px;font-family:var(--body)}
+.voc .w{font-family:var(--jp);font-size:22px;line-height:1.3}
+.voc .r{font-size:14px;color:var(--ai);margin-left:8px;font-family:var(--jpui)}
 .voc .m{font-size:15px;line-height:1.55}
 .voc .mod{font-size:13px;color:var(--muted)}
 
 /* grammar */
-.lz{border:1px solid var(--line);border-left:3px solid var(--ai);border-radius:4px;padding:12px 14px;display:flex;flex-direction:column;gap:6px;font-size:15px;line-height:1.65}
-.lz .lt{font-family:var(--display);font-weight:700;font-size:21px}
-.lz .lf{font-size:14px;color:var(--ai)}
+.lz{background:var(--sheet);border:1px solid var(--line);border-bottom:3px solid var(--ok);border-radius:3px;padding:14px 16px;display:flex;flex-direction:column;gap:6px;font-size:15px;line-height:1.65}
+.lz .lt{font-family:var(--jp);font-weight:700;font-size:21px}
+.lz .lf{font-size:14px;color:var(--ok);font-family:var(--jpui)}
 .ex{display:flex;gap:10px;align-items:flex-start}
-.ex .jp{font-size:17px}
-.ex .en{display:block;font-size:13px;color:var(--muted)}
-.n1{border-left:3px solid var(--shu);padding:2px 0 2px 12px;font-size:15px;line-height:1.7}
-
-details{border:1px solid var(--line);border-radius:6px;padding:10px 14px;background:var(--sheet)}
-summary{cursor:pointer;font-weight:700;min-height:28px}
-.tr{font-size:16px;line-height:1.75;margin:10px 0 0}
-.tr span{display:block;margin-bottom:6px}
+.ex .jp{font-size:17px;font-family:var(--jpui)}
+.ex .en{display:block;font-size:13px;color:var(--muted);font-family:var(--sans)}
+.n1{border-left:3px solid var(--brass);padding:2px 0 2px 12px;font-size:15px;line-height:1.7}
 
 /* quiz */
-.q{font-size:18px;line-height:1.7}
+.q{font-size:18px;line-height:1.7;font-family:var(--jpui)}
 .opts{display:flex;flex-direction:column;gap:10px}
-.opt{display:flex;gap:14px;align-items:center;text-align:left;background:var(--sheet);border:1px solid var(--line);border-radius:6px;padding:11px 14px;font-size:16px;line-height:1.6;width:100%;min-height:48px}
+.opt{display:flex;gap:14px;align-items:center;text-align:left;background:var(--sheet);border:1px solid var(--line);border-radius:3px;padding:11px 14px;font-size:16px;line-height:1.6;width:100%;min-height:48px;font-family:var(--jpui)}
 .opt:hover:not(:disabled){border-color:var(--ai);background:var(--ai-soft)}
-.oval{flex:none;width:34px;height:22px;border:1.5px solid var(--ink);border-radius:50%;display:grid;place-items:center;font-size:12px;font-weight:700}
+.oval{flex:none;width:30px;height:22px;border:1.5px solid var(--ink);border-radius:50%;display:grid;place-items:center;font-size:12px;font-weight:700;font-family:var(--sans)}
 .opt:disabled{cursor:default}
 .opt.right{border-color:var(--ok);background:var(--ok-soft)}
 .opt.right .oval{background:var(--ok);border-color:var(--ok);color:var(--sheet)}
 .opt.wrong{border-color:var(--shu);background:var(--shu-soft)}
 .opt.wrong .oval{background:var(--shu);border-color:var(--shu);color:var(--sheet)}
 .opt.dim{opacity:.55}
-.fb{border-radius:6px;padding:10px 14px;font-size:15px;line-height:1.65}
+.fb{border-radius:3px;padding:10px 14px;font-size:15px;line-height:1.65}
 .fb.ok{background:var(--ok-soft);color:var(--ok)} .fb.ng{background:var(--shu-soft);color:var(--shu)}
 .fb p{margin:0;color:var(--ink)}
-.qi{display:flex;flex-direction:column;gap:10px;padding-top:12px;border-top:1px dashed var(--line)}
-.qi:first-of-type{border-top:0;padding-top:0}
-.score{font-family:var(--display);font-size:18px}
-.luck{font-family:var(--display);font-size:22px;text-align:center;color:var(--shu);margin:6px 0 0}
-.src{font-size:13px;color:var(--muted);line-height:1.7}
-.src a{color:var(--ai)}
-.days{display:flex;gap:8px;overflow-x:auto;padding:2px 0 6px;scroll-snap-type:x mandatory}
-.dayb{flex:none;scroll-snap-align:start;border:1.5px solid var(--line);background:var(--sheet);border-radius:999px;padding:6px 14px;font-size:14px;line-height:1.3;min-height:40px;text-align:left}
-.dayb small{display:block;font-size:11px;color:var(--muted)}
-.dayb[aria-current="true"]{border-color:var(--ai);background:var(--ai-soft)}
-.para{margin:0 0 .9em;text-indent:1em}
-.para.q0{text-indent:0}
-.passage{margin:0}
-.pen{font-size:15px;line-height:1.7;color:var(--muted);border-left:2px solid var(--line);padding-left:10px;margin:-.4em 0 1em;font-family:var(--body);text-indent:0}
-.showen .pen{display:block}
-.pen{display:none}
-.prog{font-size:13px;color:var(--muted);margin-left:auto}
-.art{margin:0;background:var(--sheet);border:1px solid var(--line);border-radius:6px;overflow:hidden;display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr)}
-.art a.img{display:flex;align-items:center;justify-content:center;background:#e9e3d6;padding:10px}
-.art img{display:block;max-width:100%;max-height:300px;width:auto;height:auto}
-.art figcaption{padding:14px 16px;font-size:14px;line-height:1.6;display:flex;flex-direction:column;gap:4px}
-.art .why{font-family:var(--display);font-size:16px}
-.art .at{font-weight:700}
-.art .cr{font-size:12px;color:var(--muted)}
-.art .cr a{color:var(--ai)}
-@media (max-width:560px){.art{grid-template-columns:1fr}.art img{max-height:340px}}
-/* embedded in another page (e.g. kays3.github.io/education/lessons/kwaidan/): shorter header */
-.embed .night svg{height:128px}
-.embed .title{bottom:10px}
-.embed .title h1{font-size:30px}
-.embed .title p{display:none}
-.embed .wrap{gap:14px;padding-bottom:32px}
-@media (max-width:640px){.shellg{display:none}}
-@media (max-width:520px){.passage{font-size:18px;line-height:2.25}.sheet{padding:16px}select{max-width:150px}}
+.qi{display:flex;flex-direction:column;gap:10px;padding-top:16px;margin-top:16px;border-top:1px dashed var(--line)}
+.qi:first-child{border-top:0;padding-top:0;margin-top:0}
+.score{font-variant-numeric:tabular-nums}
+.luck{font-family:var(--jp);font-size:22px;text-align:center;color:var(--shu);margin:24px 0 0}
+
+/* footer, as on kays3.github.io */
+.foot{background:var(--nav);color:#e8e4d8;border-top:2px solid var(--brass);margin-top:48px}
+.foot .in{max-width:780px;margin:0 auto;padding:22px 16px 30px;font-size:13px;line-height:1.7}
+.foot a{color:#fff}
+.foot .links{font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;margin-top:10px}
+.foot .links a{margin-right:14px;text-decoration:none}
+
+/* embedded in another page (kays3.github.io/education/lessons/kwaidan/): no site chrome, smaller banner */
+.embed .topnav,.embed .foot{display:none}
+.embed .banner{height:130px}
+.embed .pagehead h1{font-size:26px}
+.embed .pagehead p{display:none}
+
+@media (min-width:900px){.days{flex-wrap:wrap;overflow:visible}}
+@media (max-width:640px){.sec>h2 .of{flex-basis:100%;margin-left:34px}.btn{padding:8px 12px}.pagehead{grid-template-columns:1fr}.passage{font-size:18px;line-height:2.25}.card{padding:16px}.prog{margin-left:0}.sec>h2{font-size:22px}}
 @media (prefers-reduced-motion:reduce){.s{transition:none}}
 </style>
 </head>
 <body>
+<header class="topnav"><nav class="in" aria-label="Site">
+  <a href="https://kays3.github.io/">Home</a>
+  <a href="https://kays3.github.io/education/#lessons">Education</a>
+  <a href="./" aria-current="page">朗読と読解</a>
+  <a href="https://github.com/Kays3/kwaidan-benkyo">Source</a>
+  <span class="sp"></span>
+  <button class="theme" id="theme" type="button" aria-pressed="false">☾ Night</button>
+</nav></header>
+
 <div class="wrap">
+<figure class="banner" id="art" hidden></figure>
+<p class="artcap" id="artcap" hidden></p>
 
-<header class="night" aria-label="夢十夜">
-<svg viewBox="0 0 720 300" preserveAspectRatio="xMaxYMin slice" role="img" aria-label="Night sky with a falling star fragment above a pearl shell on dark ground">
-  <defs>
-    <radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#fff6d8" stop-opacity=".9"/><stop offset="1" stop-color="#fff6d8" stop-opacity="0"/></radialGradient>
-    <linearGradient id="trail" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff3c4" stop-opacity=".9"/></linearGradient>
-    <linearGradient id="shell" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4efe6"/><stop offset="1" stop-color="#b9b2c9"/></linearGradient>
-    <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b2a45"/><stop offset="1" stop-color="#0b1426"/></linearGradient>
-    <circle id="st" r="1.3" fill="#dfe6f5"/>
-  </defs>
-  <g opacity=".85">
-    <use href="#st" x="40" y="30"/><use href="#st" x="96" y="72"/><use href="#st" x="150" y="22"/><use href="#st" x="212" y="58"/><use href="#st" x="268" y="18"/>
-    <use href="#st" x="330" y="64"/><use href="#st" x="392" y="30"/><use href="#st" x="450" y="80"/><use href="#st" x="520" y="24"/><use href="#st" x="590" y="56"/>
-    <use href="#st" x="650" y="20"/><use href="#st" x="690" y="70"/><use href="#st" x="120" y="120"/><use href="#st" x="300" y="110"/><use href="#st" x="610" y="118"/>
-  </g>
-  <path d="M470 40 L590 150" stroke="url(#trail)" stroke-width="3" stroke-linecap="round"/>
-  <circle cx="594" cy="154" r="26" fill="url(#glow)"/>
-  <path d="M594 146 l3 6 7 1 -5 5 1 7 -6 -3 -6 3 1 -7 -5 -5 7 -1z" fill="#fff6d8"/>
-  <path d="M0 238 C160 222 300 230 420 236 C540 242 640 228 720 232 L720 300 L0 300Z" fill="url(#ground)"/>
-  <g class="shellg" transform="translate(560 236)">
-    <ellipse cx="0" cy="10" rx="48" ry="7" fill="#050a14" opacity=".6"/>
-    <path d="M-44 6 C-40 -30 40 -30 44 6 Z" fill="url(#shell)"/>
-    <path d="M-30 4 C-22 -14 -10 -20 0 -22 M30 4 C22 -14 10 -20 0 -22 M-14 6 C-10 -10 -4 -16 0 -22 M14 6 C10 -10 4 -16 0 -22" stroke="#9b93ad" stroke-width="1.2" fill="none"/>
-    <path d="M-44 6 C-40 -30 40 -30 44 6" stroke="#fff" stroke-opacity=".6" stroke-width="1.2" fill="none"/>
-  </g>
-</svg>
-<div class="title">
+<div class="pagehead">
   <div class="ey" id="ey"></div>
-  <h1 id="ttl">夢十夜</h1>
-  <p id="sub">Tap any sentence to hear it read aloud</p>
+  <h1 id="ttl">朗読と読解</h1>
+  <p id="sub">Daily readings from Japanese classics. Tap any sentence to hear it read aloud from there.</p>
 </div>
-</header>
 
-<nav class="days" id="days" aria-label="Days"></nav>
+<div class="col">
+<h2 class="lab">Lessons</h2>
+<nav class="days" id="days" aria-label="Lessons"></nav>
 
+<ul class="steps" aria-label="Steps">
+  <li><a href="#h-honbun"><span class="num">1</span>本文 · Read and listen</a></li>
+  <li><a href="#h-goi"><span class="num">2</span>語彙 · Words</a></li>
+  <li><a href="#h-bunpou"><span class="num">3</span>文法 · Grammar</a></li>
+  <li><a href="#h-kakunin"><span class="num">4</span>確認 · Check</a></li>
+</ul>
+
+<div class="settings" role="group" aria-label="Settings">
+  <label class="ctl">声 <select id="voice" aria-label="Voice"></select></label>
+  <label class="ctl">速さ <input type="range" id="rate" min="0.7" max="1.3" step="0.05" value="1" aria-label="Speed"><span id="rateV">1.00</span></label>
+  <label class="chip"><input type="checkbox" id="ruby" checked> ふりがな</label>
+  <label class="chip"><input type="checkbox" id="en"> English</label>
+  <label class="chip"><input type="checkbox" id="slow"> 一文ずつ止まる</label>
+</div>
 <div class="player" role="group" aria-label="朗読">
   <button class="btn" id="play">▶ 全文を聞く</button>
   <button class="btn ghost" id="pause" disabled aria-pressed="false">❚❚ 一時停止</button>
   <button class="btn ghost" id="stop" disabled>■ 止める</button>
-  <label class="ctl">声 <select id="voice" aria-label="Voice"></select></label>
-  <label class="ctl">速さ <input type="range" id="rate" min="0.7" max="1.3" step="0.05" value="1" aria-label="Speed"><span id="rateV">1.00</span></label>
-  <span class="prog" id="prog"></span>
+  <span class="prog" id="prog" aria-live="polite"></span>
 </div>
 <p class="warn" id="novoice" hidden></p>
 
-<figure class="art" id="art" hidden></figure>
-
-<section class="sheet" aria-labelledby="h-honbun">
-  <div class="mondai"><span class="tag" id="h-honbun">本文</span><span class="of" id="meta"></span></div>
-  <div class="passage" id="passage"><p class="muted">読み込み中…</p></div>
-  <div class="row">
-    <label class="tog"><input type="checkbox" id="ruby" checked> ふりがな</label>
-    <label class="tog"><input type="checkbox" id="slow"> 一文ずつ止まる</label>
-    <label class="tog"><input type="checkbox" id="en"> 段落ごとの英訳</label>
-  </div>
-  <div class="notes" id="notes"></div>
+<section class="sec s1" aria-labelledby="h-honbun">
+  <h2 id="h-honbun"><span class="num">1</span><span class="jp">本文</span> Read and listen<span class="of" id="meta"></span></h2>
+  <p class="hint">Tap a sentence to hear it from there. Press <b>▶ 全文を聞く</b> to hear the whole passage; the sentence being read is highlighted. Turn on <b>English</b> for a translation under each paragraph.</p>
+  <div class="card"><div class="passage" id="passage"><p class="muted">読み込み中…</p></div>
+  <div class="notes" id="notes"></div></div>
 </section>
 
-<section class="sheet" aria-labelledby="h-goi">
-  <div class="mondai"><span class="tag" id="h-goi">語彙</span><span class="of" id="vn"></span></div>
-  <div id="vocab"></div>
+<section class="sec s2" aria-labelledby="h-goi">
+  <h2 id="h-goi"><span class="num">2</span><span class="jp">語彙</span> Words<span class="of" id="vn"></span></h2>
+  <div class="card" id="vocab"></div>
 </section>
 
-<section class="sheet" aria-labelledby="h-bunpou">
-  <div class="mondai"><span class="tag" id="h-bunpou">文法</span></div>
+<section class="sec s3" aria-labelledby="h-bunpou">
+  <h2 id="h-bunpou"><span class="num">3</span><span class="jp">文法</span> Grammar</h2>
   <div id="gram" style="display:flex;flex-direction:column;gap:12px"></div>
   <p class="n1" id="n1" hidden></p>
 </section>
 
-<section class="sheet" aria-labelledby="h-kakunin">
-  <div class="mondai"><span class="tag" id="h-kakunin">確認・復習</span><span class="of score" id="score"></span></div>
-  <div id="quiz"></div>
+<section class="sec s4" aria-labelledby="h-kakunin">
+  <h2 id="h-kakunin"><span class="num">4</span><span class="jp">確認</span> Check<span class="of score" id="score"></span></h2>
+  <p class="hint">Three questions on today's passage and three reviewing earlier lessons.</p>
+  <div class="card" id="quiz"></div>
 </section>
 
 <p class="luck" id="luck" hidden></p>
-<p class="src" id="src"></p>
 </div>
+</div>
+
+<footer class="foot"><div class="in">
+  <div id="src"></div>
+  <div class="links"><a href="https://kays3.github.io/">kays3.github.io</a><a href="https://kays3.github.io/education/#lessons">Education</a><a href="https://github.com/Kays3/kwaidan-benkyo">GitHub</a></div>
+</div></footer>
 
 <script>
 {
@@ -241,7 +262,7 @@ const $ = id => document.getElementById(id);
 const esc = t => String(t).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 /* ruby markup in day files is limited to <ruby>, <rt>; everything else is escaped */
 const rb = t => esc(t).replace(/&lt;(\/?)(ruby|rt)&gt;/g,'<$1$2>');
-const VN = {gongitsune:'語り（やわらか）',tebukuro:'語り（落ち着き）',alpha:'標準',nezumi:'明るめ'};
+const VN = {gongitsune:'語り（やわらか・女声）',ryusei:'語り（男声・青山龍星）',tebukuro:'語り（落ち着き）',alpha:'標準',nezumi:'明るめ'};
 let D=null, date='', voice='gongitsune', order=[];
 
 /* Narration: one mp3 per voice per day. The page plays audio/<date>/<voice>.mp3 from this site (GitHub Pages serves it
@@ -257,7 +278,7 @@ async function init(){
   try{idx=await getJSON('days/index.json');}catch(e){$('passage').innerHTML='<p class="warn">The lesson list could not be loaded.</p>';return;}
   const want=(location.hash||'').slice(1);
   const pick=idx.find(d=>'d'+d.date.replace(/-/g,'')===want)||idx[idx.length-1];
-  $('days').innerHTML=idx.map(d=>'<button class="dayb" data-d="'+esc(d.date)+'"><small>'+esc(d.date.slice(5).replace('-','/'))+' · Day '+esc(d.day)+'</small>'+esc(d.label)+'</button>').join('');
+  $('days').innerHTML=idx.map(d=>'<button class="dayb" data-d="'+esc(d.date)+'"><small>Day '+esc(d.day)+' · '+esc(d.date.slice(5).replace('-','/'))+'</small>'+esc(d.label)+'</button>').join('');
   $('days').addEventListener('click',e=>{const b=e.target.closest('.dayb'); if(b) load(b.dataset.d);});
   load(pick.date);
 }
@@ -271,18 +292,17 @@ async function load(d){
 }
 const hasAudio=()=>!!(D&&D.audio&&D.audio.v===2&&D.voices&&D.voices.length&&D.audio.t&&D.audio.t[voice]);
 function renderArt(){
-  const a=ART&&ART.files&&ART.files[date], f=$('art');
-  if(!a){f.hidden=true;f.innerHTML='';return;}
-  f.hidden=false;
-  f.innerHTML='<a class="img" href="'+esc(a.link)+'" target="_blank" rel="noopener"><img src="'+esc(a.src)+'" alt="'+esc(a.alt||a.title)+'" loading="lazy"></a>'+
-    '<figcaption><span class="muted small">今日の絵</span>'+(a.why?'<span class="why">'+esc(a.why)+'</span>':'')+
-    '<span><span class="at">'+esc(a.artist)+'</span>, <i>'+esc(a.title)+'</i>'+(a.date?', '+esc(a.date):'')+'</span>'+
-    (a.medium?'<span class="small muted">'+esc(a.medium)+'</span>':'')+
-    '<span class="cr">'+esc(a.credit)+' · '+esc(a.license)+' · <a href="'+esc(a.link)+'" target="_blank" rel="noopener">source</a></span></figcaption>';
+  const a=ART&&ART.files&&ART.files[date], f=$('art'), c=$('artcap');
+  if(!a){f.hidden=true;c.hidden=true;f.innerHTML='';return;}
+  f.hidden=false; c.hidden=false;
+  f.innerHTML='<div class="bg" style="background-image:url(\''+esc(a.src)+'\')"></div><img src="'+esc(a.src)+'" alt="'+esc(a.alt||a.title)+'">';
+  c.innerHTML='今日の絵'+(a.why?' · '+esc(a.why):'')+' — <b>'+esc(a.artist)+'</b>, <i>'+esc(a.title)+'</i>'+(a.date?', '+esc(a.date):'')+
+    ' · '+esc(a.credit)+' · '+esc(a.license)+' · <a href="'+esc(a.link)+'" target="_blank" rel="noopener">source</a>';
 }
 function render(){
-  $('ey').textContent=D.work+' · '+D.part+' · '+D.date;
-  $('ttl').textContent=D.title;
+  $('ey').textContent=D.work+' · Day '+D.day+' · '+D.date;
+  $('ttl').textContent=D.part;
+  document.title=D.part+' · '+D.work+' · 朗読と読解';
   $('meta').textContent='約'+D.chars+'字 · 青空文庫より';
   order=[];
   $('passage').innerHTML=D.paras.map((p,i)=>'<p class="para'+(/^[「（]/.test(p.s[0].h)?' q0':'')+'">'+p.s.map((s,j)=>{order.push([i,j]);return '<span class="s" data-n="'+(order.length-1)+'" tabindex="0" role="button">'+rb(s.h)+'</span>';}).join('')+'</p><p class="pen">'+esc(p.en)+'</p>').join('');
@@ -292,7 +312,7 @@ function render(){
   $('gram').innerHTML=D.grammar.map((g,i)=>'<div class="lz"><span class="lt">'+esc(g.t)+'</span><span class="lf">'+esc(g.f)+'</span><span>'+esc(g.n)+'</span><div class="ex"><button class="say" data-a="g'+i+'" aria-label="例文を聞く">▶</button><span class="jp">'+esc(g.ex[0])+'<span class="en">'+esc(g.ex[1])+'</span></span></div></div>').join('');
   $('n1').hidden=!D.n1; $('n1').textContent=D.n1||'';
   $('luck').hidden=!D.luck; $('luck').textContent=D.luck||'';
-  $('src').innerHTML='Text: <a href="'+esc(D.source)+'">青空文庫 '+esc(D.work)+'</a> (public domain). Rubies on the original are kept; a few extra readings are study aids. Audio: Kokoro-82M female voices, readings set by hand. Art: public-domain / CC0 museum images (see the caption). Next: '+esc(D.next);
+  $('src').innerHTML='Text: <a href="'+esc(D.source)+'">青空文庫 '+esc(D.work)+'</a> (public domain). Rubies on the original are kept; a few extra readings are study aids. Audio: Kokoro-82M (jf_gongitsune) and <a href="https://voicevox.hiroshiba.jp/">VOICEVOX</a>:青山龍星, readings set by hand. Art: public-domain / CC0 museum images (see the caption). Next: '+esc(D.next);
   let sv=null; try{sv=localStorage.getItem('yume-v2');}catch(e){}
   const vs=D.voices||[];
   voice=vs.includes(sv)?sv:(vs[0]||'');
@@ -303,7 +323,7 @@ function render(){
   $('play').disabled=!ok; $('voice').disabled=!ok;
   document.querySelectorAll('.say').forEach(b=>b.hidden=!ok);
   $('passage').classList.toggle('noaudio',!ok);
-  $('sub').textContent=ok?'Tap any sentence to hear it read aloud':'Text only for now: the narration for this day has not been recorded yet';
+  $('sub').textContent=(ok?'Listen sentence by sentence, then learn ':'Text only for now. Read the passage, then learn ')+D.vocab.length+' words and '+D.grammar.length+' grammar points and check yourself with a short quiz.';
   const w=$('novoice'); w.hidden=ok; w.textContent=ok?'':'この日の朗読はまだありません（テキストのみ）。The narration for this day has not been recorded yet.';
   renderArt();
   if(ok) getAudio();   // start loading the file now so the first tap plays at once
@@ -314,6 +334,10 @@ $('voice').addEventListener('change',e=>{
   if(j){const k=j.hl?j.k:j.from, to=j.to; stopAll(); startJob(k,to,j.hl);} else if(hasAudio()) getAudio();
 });
 $('rate').addEventListener('input',e=>{$('rateV').textContent=(+e.target.value).toFixed(2); if(cur) cur.playbackRate=+e.target.value;});
+/* Night toggle: same storage key as kays3.github.io */
+function syncTheme(){const d=document.documentElement.getAttribute('data-theme')==='dark';$('theme').textContent=d?'☀ Day':'☾ Night';$('theme').setAttribute('aria-pressed',String(d));}
+$('theme').addEventListener('click',()=>{const d=document.documentElement.getAttribute('data-theme')!=='dark';if(d)document.documentElement.setAttribute('data-theme','dark');else document.documentElement.removeAttribute('data-theme');try{localStorage.setItem('theme',d?'dark':'light');}catch(e){}syncTheme();});
+syncTheme();
 $('ruby').addEventListener('change',e=>$('passage').classList.toggle('noruby',!e.target.checked));
 $('en').addEventListener('change',e=>$('passage').classList.toggle('showen',e.target.checked));
 

@@ -36,7 +36,7 @@ audio/<YYYY-MM-DD>/<voice>.mp3   one file per voice per day (audio v2)
 | n1 | string, optional | one N1-oriented line |
 | luck | string, optional | shown under the quiz (used on the first two days only) |
 | quiz | list | 6 × `{"q","o":[4 options],"x": explanation}`; **the first option is the correct one** (the page shuffles them); 3 on today's text, 3 reviewing earlier words or grammar |
-| voices | list | voice ids that have audio, e.g. `["gongitsune","tebukuro"]`; `[]` on a day without audio |
+| voices | list | voice ids that have audio, e.g. `["gongitsune","ryusei"]`; `[]` on a day without audio |
 | audio | object, optional | `{"v":2,"t":{voice:[[start,end],…]}}`; omit on a day without audio |
 
 ### Ruby (`h`)
@@ -61,7 +61,7 @@ recording (MISSING: the exact check procedure).
 - `audio.t[voice]` lists `[start, end]` in seconds for every sentence in reading order, then every
   vocab item (`vocab[i][0]`), then every grammar example (`grammar[i].ex[0]`). The page seeks to
   `start` and stops at `end`.
-- Voices used: `gongitsune` (語り・やわらか) and `tebukuro` (語り・落ち着き), Kokoro-82M female voices.
+- Voices used: `gongitsune` (語り・やわらか, Kokoro-82M female voice) and `ryusei` (男声, VOICEVOX:青山龍星, tools/gen_audio_voicevox.py). `tebukuro` was replaced by `ryusei` on 2026-12-09.
   Their exact voice blends were defined in `gen_day2.py`, which is missing.
 - Kokoro venv: `~/japanese-reading/tts-env`, python3 from Homebrew, plain `pip install torch`
   (MISSING: the rest of the setup steps).

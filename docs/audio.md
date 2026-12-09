@@ -11,12 +11,35 @@ Needs Python 3.10–3.12 and ffmpeg. The model files come from the kokoro-onnx G
 
 `tools/gen_audio_torch.py` does the same with the PyTorch `kokoro` package (weights from huggingface.co/hexgrad/Kokoro-82M); days 1–3 were recorded that way.
 
+## Male voice: VOICEVOX
+
+The male voice is VOICEVOX:青山龍星 (style ノーマル, id 13), recorded with `tools/gen_audio_voicevox.py`, which keeps
+the same layout and timings file as `gen_audio.py`. It replaced Kokoro's `jf_tebukuro` on 2026-12-09: Kokoro's only
+Japanese male voice (`jm_kumo`) had poor pitch accent, and VOICEVOX is built for Japanese.
+
+Install the engine once (CPU build, about 2 GB, from https://github.com/VOICEVOX/voicevox_engine/releases).
+For an Intel Mac the `macos-x64 …vvppp` parts concatenate into a zip:
+
+```bash
+mkdir -p ~/opt/voicevox && cd ~/opt/voicevox
+B=https://github.com/VOICEVOX/voicevox_engine/releases/download/0.26.2
+curl -L -o p1 $B/voicevox_engine-macos-x64-0.26.2.001.vvppp
+curl -L -o p2 $B/voicevox_engine-macos-x64-0.26.2.002.vvppp
+cat p1 p2 > engine.zip && unzip -q engine.zip -d engine && rm p1 p2 engine.zip
+~/opt/voicevox/engine/run --host 127.0.0.1 --cpu_num_threads 8 &
+python tools/gen_audio_voicevox.py --list        # speakers and style ids
+```
+
+Terms: audio made with 青山龍星 may be used free, commercially or not, with the credit 「VOICEVOX:青山龍星」.
+If a company is involved, ask ななはぴ first (https://v.seventhh.com/contact/). The page shows the credit under the
+lesson. Other male voices tried: 玄野武宏 (11), 白上虎太郎 (12), 剣崎雌雄 (21).
+
 ## Recording a day
 
 ```bash
 python tools/check_readings.py days/2026-12-10.json      # fix readings first
 python tools/gen_audio.py 2026-12-10 gongitsune &
-python tools/gen_audio.py 2026-12-10 tebukuro &
+python tools/gen_audio_voicevox.py 2026-12-10 ryusei &   # needs the VOICEVOX engine, below
 wait
 python tools/attach_audio.py . 2026-12-10
 python3 tools/validate.py
@@ -54,7 +77,7 @@ is why the site does not depend on it. Adding a Drive id for a new day is option
 
 After recording a day:
 
-1. Keep `audio/<date>/gongitsune.mp3` and `tebukuro.mp3` in place and commit them (the `*.times.json` files are ignored).
+1. Keep `audio/<date>/gongitsune.mp3` and `ryusei.mp3` in place and commit them (the `*.times.json` files are ignored).
 2. Optionally upload them to the Drive folder as `<date>_<voice>.mp3` and add the file ids to `audio.json`.
 3. Run `python3 tools/validate.py`. It checks that each mp3 exists and is long enough for its timings.
 

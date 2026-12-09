@@ -114,7 +114,7 @@ def main():
     for k in ('n1', 'quiz', 'luck'):
         if k in L:
             day[k] = L[k]
-    day['voices'] = L.get('voices', ['gongitsune', 'tebukuro'])
+    day['voices'] = L.get('voices', ['gongitsune', 'ryusei'])
     out = os.path.join(root, 'days', m['date'] + '.json')
     old = json.load(open(out, encoding='utf-8')) if os.path.exists(out) else {}
     if 'audio' in old and '--keep-audio' in sys.argv:

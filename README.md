@@ -9,7 +9,7 @@ Aimed at JLPT N1 reading.
 Each lesson is one long passage (about 2,500–3,000 characters), so a whole work is finished in a week or less. Every lesson has:
 
 - the original text with its furigana, plus a few extra readings as study aids
-- two recorded voices (Kokoro-82M `jf_gongitsune` and `jf_tebukuro`): tap any sentence to hear it from there, or play the whole passage with pause, resume and speed control
+- two recorded voices (a female voice, Kokoro-82M `jf_gongitsune`, and a male voice, VOICEVOX:青山龍星): tap any sentence to hear it from there, or play the whole passage with pause, resume and speed control
 - an English translation of every paragraph, hidden until you switch it on
 - notes on old spellings, 当て字 and period words
 - 8–12 new vocabulary items with a modern everyday equivalent and audio
@@ -60,7 +60,9 @@ python3 tools/build_day.py lessons/2026-12-10.json
 # 3. audio (once: ./tools/setup_tts.sh)
 . .venv/bin/activate
 python tools/check_readings.py days/2026-12-10.json
-python tools/gen_audio.py 2026-12-10 gongitsune & python tools/gen_audio.py 2026-12-10 tebukuro & wait
+python tools/gen_audio.py 2026-12-10 gongitsune &
+~/opt/voicevox/engine/run --host 127.0.0.1 &          # VOICEVOX engine, see docs/audio.md
+python tools/gen_audio_voicevox.py 2026-12-10 ryusei & wait
 python tools/attach_audio.py . 2026-12-10
 #    commit audio/2026-12-10/*.mp3 (optional: also upload to the Drive folder and add the ids to audio.json)
 #    add a picture: art/2026-12-10.jpg plus an entry in art.json (public domain / CC0 only, with credit and link)
@@ -85,7 +87,7 @@ their colophon (入力・校正 credits); the source files in `sources/aozora/` 
 1916, 小泉八雲 in 1904, and 戸川明三 (戸川秋骨) in 1939.
 
 The English translations, notes, vocabulary, grammar notes and quiz questions were written for these
-lessons. The audio was synthesised with [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M)
+lessons. The male voice is [VOICEVOX](https://voicevox.hiroshiba.jp/):青山龍星 (credit required by its terms). The female voice was synthesised with [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M)
 (Apache-2.0), through [kokoro-onnx](https://github.com/thewh1teagle/kokoro-onnx) from 2026-12-08, with
 [misaki](https://github.com/hexgrad/misaki) for Japanese readings, corrected by hand.
 

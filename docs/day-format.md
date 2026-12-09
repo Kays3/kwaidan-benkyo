@@ -30,7 +30,7 @@ The page opens the newest day unless the URL has `#dYYYYMMDD`.
 | `grammar` | `[{"t": title, "f": form, "n": note quoting the passage, "ex": [modern example, English]}]` |
 | `n1` | optional line linking the day's grammar to JLPT N1 question patterns |
 | `quiz` | `[{"q": question, "o": [correct, wrong, wrong, wrong], "x": explanation}]`; the page shuffles the options |
-| `voices` | e.g. `["gongitsune", "tebukuro"]` |
+| `voices` | e.g. `["gongitsune", "ryusei"]` |
 | `audio` | `{"v": 2, "t": {"<voice>": [[start, end], …]}}` in seconds: one pair per sentence in reading order, then per vocab item, then per grammar example (written by `tools/attach_audio.py`) |
 | `luck` | optional closing line |
 

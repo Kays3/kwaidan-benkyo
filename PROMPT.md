@@ -21,6 +21,6 @@ Build today's Japanese reading lesson (`<YYYY-MM-DD>`) in the repository at `<pa
    - an optional `n1` line
    - 6 `quiz` questions: 3 on today's passage, 3 reviewing earlier words or grammar; correct answer first, 3 plausible distractors, short explanation
 3. **Readings.** `python3 tools/build_day.py lessons/<date>.json --say-only`, then build and run `tools/check_readings.py`. Fix every wrong reading with `keep`, `say_fix` or `study`, rebuild, and check again.
-4. **Audio.** Record both voices (`gongitsune`, `tebukuro`) with `tools/gen_audio.py`, in parallel, then `tools/attach_audio.py`. If recording fails, publish the lesson text-only and tell me.
+4. **Audio.** Record both voices in parallel: `gongitsune` with `tools/gen_audio.py` and `ryusei` with `tools/gen_audio_voicevox.py` (VOICEVOX engine running), then `tools/attach_audio.py`. If recording fails, publish the lesson text-only and tell me.
 5. **Publish.** Upload the two mp3s to the Google Drive audio folder (see `docs/audio.md`) and add their file ids to `audio.json`. Append `{"date": …, "day": …, "label": "<work short name> <part>"}` to `days/index.json`. Run `python3 tools/validate.py` until it passes. Commit only the new lesson, source, day file, `days/index.json` and `audio.json` (never the mp3s or `.times.json`), with the message `Day: <label>`, and push. Do not rewrite `index.html` unless I ask.
 6. **Report** in a few lines: the passage with its first words, the number of new words, the two grammar points, whether audio is included, and the page link.
