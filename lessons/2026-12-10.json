@@ -1,0 +1,618 @@
+{
+ "meta": {
+  "date": "2026-12-10",
+  "day": 2,
+  "work": "小泉八雲『怪談』戸川明三訳",
+  "part": "耳無芳一の話（二）",
+  "title": "芳一は気楽にしているようにと云われ、座蒲団が自分のた…",
+  "source": "https://www.aozora.gr.jp/cards/000258/files/42927_15424.html",
+  "next": "耳無芳一の話（三）「芳一は長い間それを語るに躊躇していた…」"
+ },
+ "text": "sources/2026-12-10.txt",
+ "fix_base": [],
+ "study": [
+  [
+   "演奏",
+   "｜演奏（えんそう）"
+  ]
+ ],
+ "keep": [],
+ "say_fix": [
+  [
+   "処置",
+   "しょち"
+  ],
+  [
+   "高く誦して",
+   "たかく、じゅして"
+  ],
+  [
+   "音等を",
+   "音などを"
+  ],
+  [
+   "はッしと",
+   "はっしと"
+  ],
+  [
+   "集り",
+   "あつまり"
+  ],
+  [
+   "供を",
+   "ともを"
+  ],
+  [
+   "その後を",
+   "そのあとを"
+  ],
+  [
+   "国中",
+   "くにじゅう"
+  ],
+  [
+   "そんな風に",
+   "そんなふうに"
+  ],
+  [
+   "御上り",
+   "おのぼり"
+  ],
+  [
+   "御帰り",
+   "おかえり"
+  ],
+  [
+   "御伝え",
+   "おつたえ"
+  ],
+  [
+   "御考え",
+   "おかんがえ"
+  ],
+  [
+   "処",
+   "ところ"
+  ],
+  [
+   "芳一",
+   "ほういち"
+  ],
+  [
+   "声をかけた『",
+   "声をかけた、"
+  ],
+  [
+   "吟誦",
+   "ぎんしょう"
+  ],
+  [
+   "誦し",
+   "じゅし"
+  ],
+  [
+   "座蒲団",
+   "ざぶとん"
+  ],
+  [
+   "と判じた",
+   "と、はんじた"
+  ],
+  [
+   "それ故",
+   "それゆえ"
+  ],
+  [
+   "御気に",
+   "おきに"
+  ],
+  [
+   "御礼",
+   "おれい"
+  ],
+  [
+   "伺候中",
+   "しこうちゅう"
+  ],
+  [
+   "何も",
+   "なにも"
+  ],
+  [
+   "の外、",
+   "のほか、"
+  ],
+  [
+   "これには下男達",
+   "これには、げなん達"
+  ],
+  [
+   "『",
+   ""
+  ],
+  [
+   "』",
+   ""
+  ],
+  [
+   "女中頭",
+   "じょちゅうがしら"
+  ],
+  [
+   "取り締る",
+   "とりしまる"
+  ],
+  [
+   "幾晩",
+   "いくばん"
+  ],
+  [
+   "訊ね",
+   "たずね"
+  ],
+  [
+   "何という",
+   "なんという"
+  ],
+  [
+   "橈",
+   "かい"
+  ],
+  [
+   "以て",
+   "もって"
+  ],
+  [
+   "陥る",
+   "おちいる"
+  ],
+  [
+   "森として",
+   "しんとして"
+  ],
+  [
+   "双腕",
+   "もろうで"
+  ],
+  [
+   "二位の尼",
+   "にいのあま"
+  ],
+  [
+   "入水",
+   "じゅすい"
+  ],
+  [
+   "慄える",
+   "ふるえる"
+  ],
+  [
+   "哭き",
+   "なき"
+  ],
+  [
+   "哀哭",
+   "あいこく"
+  ],
+  [
+   "聴者",
+   "ちょうしゃ"
+  ],
+  [
+   "私共",
+   "わたくしども"
+  ],
+  [
+   "下すった",
+   "くだすった"
+  ],
+  [
+   "お有ち",
+   "おもち"
+  ],
+  [
+   "由を",
+   "よしを"
+  ],
+  [
+   "これから後六日",
+   "これからのちむいか"
+  ],
+  [
+   "御前（ごぜん）",
+   "ごぜん"
+  ],
+  [
+   "御意",
+   "ぎょい"
+  ],
+  [
+   "御上意",
+   "ごじょうい"
+  ],
+  [
+   "明晩",
+   "みょうばん"
+  ],
+  [
+   "も一つ",
+   "もひとつ"
+  ],
+  [
+   "赤間ヶ関",
+   "あかまがせき"
+  ],
+  [
+   "御坊",
+   "ごぼう"
+  ],
+  [
+   "御殿",
+   "ごてん"
+  ],
+  [
+   "誰れ",
+   "だれ"
+  ],
+  [
+   "昼の中",
+   "ひるのうち"
+  ],
+  [
+   "一言",
+   "ひとこと"
+  ],
+  [
+   "夜中",
+   "よなか"
+  ],
+  [
+   "前囘",
+   "ぜんかい"
+  ],
+  [
+   "贏ち得た",
+   "かちえた"
+  ],
+  [
+   "伺候",
+   "しこう"
+  ],
+  [
+   "一人で",
+   "ひとりで"
+  ],
+  [
+   "険難",
+   "けんなん"
+  ],
+  [
+   "何故",
+   "なぜ"
+  ],
+  [
+   "下男",
+   "げなん"
+  ],
+  [
+   "言い逭れる",
+   "いいのがれる"
+  ],
+  [
+   "御免下さいまし",
+   "ごめんくださいまし"
+  ],
+  [
+   "私用",
+   "しよう"
+  ],
+  [
+   "跟け",
+   "つけ"
+  ],
+  [
+   "翌晩",
+   "よくばん"
+  ],
+  [
+   "脱け出",
+   "ぬけだ"
+  ],
+  [
+   "盲目",
+   "もうもく"
+  ],
+  [
+   "悪るかった",
+   "わるかった"
+  ],
+  [
+   "阿彌陀寺",
+   "あみだじ"
+  ],
+  [
+   "吃驚",
+   "びっくり"
+  ],
+  [
+   "真暗",
+   "まっくら"
+  ],
+  [
+   "独り",
+   "ひとり"
+  ],
+  [
+   "霊火",
+   "れいか"
+  ],
+  [
+   "蝋燭",
+   "ろうそく"
+  ],
+  [
+   "籠めて",
+   "こめて"
+  ],
+  [
+   "錚錚嘎嘎",
+   "そうそうかつかつ"
+  ],
+  [
+   "帰んなさい",
+   "かえんなさい"
+  ],
+  [
+   "方方",
+   "かたがた"
+  ],
+  [
+   "無気味",
+   "ぶきみ"
+  ],
+  [
+   "拘らず",
+   "かかわらず"
+  ],
+  [
+   "起たせ",
+   "たたせ"
+  ],
+  [
+   "著物",
+   "きもの"
+  ],
+  [
+   "著せられ",
+   "きせられ"
+  ],
+  [
+   "琵琶師",
+   "びわし"
+  ],
+  [
+   "謡い手",
+   "うたいて"
+  ],
+  [
+   "謡",
+   "うた"
+  ],
+  [
+   "弾じられ",
+   "だんじられ"
+  ],
+  [
+   "鬼火",
+   "おにび"
+  ],
+  [
+   "御所望",
+   "ごしょもう"
+  ],
+  [
+   "弾き",
+   "ひき"
+  ]
+ ],
+ "say_after": [
+  [
+   "老おんな",
+   "老女"
+  ]
+ ],
+ "en": [
+  "Hōichi was told to make himself at ease, and found that a cushion had been set out for him. So he took his seat on it and tuned his biwa, and a woman's voice (Hōichi judged her to be the rōjo, that is, the head maid who supervises the women's affairs) addressed him thus:",
+  "\"It is now requested that you recite the story of the Heike to the accompaniment of the biwa.\"",
+  "Now, to recite the whole of it would take many nights, so Hōichi ventured to ask:",
+  "\"The whole of the story cannot be told in a short while. Which section does his lordship wish me to recite?\"",
+  "The woman's voice answered:",
+  "\"Recite the story of the battle at Dan-no-ura, for that section is the most deeply moving.\"",
+  "Hōichi lifted up his voice and sang the song of the fierce sea fight, making the biwa sound like the pulling of oars and the driving of ships, the whirr and hiss of arrows, the shouting of men, the trampling of feet, the ring of blades on helmets, and the plunging of the slain into the sea, all to a marvellous degree. In the pauses of his playing he heard, to his left and right, voices murmuring praise: \"What a fine biwa player!\" \"Never in our own province have we heard such playing!\" \"There cannot be another singer like Hōichi in all the land!\" At this he took fresh courage, and played and sang better still. And in their wonder everything around him fell silent. But when at last he came to the fate of the fair and the helpless, the pitiful end of the women and children, and the plunge of the Nun of the Second Rank into the sea with the infant emperor in her arms, then all the listeners together uttered one long, long, trembling cry of anguish, and afterwards they wept and wailed so wildly that Hōichi was frightened by the violence of the grief he had caused. For some time the sobbing went on. But gradually the sounds of lamentation died away, and in the great stillness that followed, Hōichi heard the voice of the woman he took to be the rōjo.",
+  "She said:",
+  "\"Although we had been told that you were a master of the biwa, and without an equal in recitation, we did not think you could have such skill as you have shown us tonight. Our lord has been greatly pleased, and it is his intention to reward you well, which I am to convey to you. But it is his wish that you perform before him once each night for the next six nights; after that he will probably set out on his journey home. Tomorrow night, then, come here at the same hour. The retainer who brought you tonight will come for you again… There is one more thing I have been told to tell you. Our lord desires that you speak to no one of your visits to this palace during his stay at Akamagaseki. As he is travelling incognito, it is his command that nothing of this be mentioned to anyone… You are now free to go back to your temple.\"",
+  "Hōichi expressed his thanks fully, and a woman led him by the hand to the entrance of the house, where the same retainer who had brought him was waiting to take him home. The retainer led him to the veranda at the back of the temple, and there bade him farewell.",
+  "It was almost dawn when Hōichi returned, but no one had noticed his absence from the temple: the priest had come back very late and supposed he was asleep. During the day Hōichi was able to rest a little, and he said not a word about his strange adventure. In the middle of the following night the samurai came again to fetch him and led him to the noble gathering, where he recited again and won the same success his earlier performance had earned. But during this second visit his absence from the temple was discovered by chance. So after he came back in the morning he was summoned before the priest, who said to him in a tone of gentle reproach:",
+  "\"Hōichi, we have been very anxious about you. To go out alone, blind as you are, and so late, is dangerous. Why did you go without telling us? I would have had a servant go with you. And where have you been?\"",
+  "Hōichi answered evasively:",
+  "\"Pardon me, kind master! I had some private business to see to, and I could not attend to it at any other hour.\"",
+  "The priest was surprised, rather than worried, that Hōichi kept silent. He felt it was unnatural, and suspected that something might be wrong. He feared that the blind youth had been bewitched or deceived by evil spirits. So he asked no more questions, but privately instructed the temple servants to keep watch on Hōichi, and to follow him if he should leave the temple again after dark.",
+  "On the very next night they saw Hōichi slip out of the temple, and at once the servants lit their lanterns and followed him. But it was a rainy night and very dark, and before they reached the road, Hōichi had disappeared. Clearly he had walked very fast, which was strange considering his blindness, for the road was bad. The men hurried through the streets, going to the houses Hōichi usually visited and asking after him, but nobody knew anything of him. At last, coming back to the temple by the shore road, they were startled to hear a biwa being played furiously in the cemetery of Amidaji. Apart from two or three ghost fires, such as were usually seen flickering there on dark nights, everything in that direction was pitch black. But the men hurried at once to the cemetery, and there by the light of their lanterns they found Hōichi, sitting alone in the rain before the memorial tomb of the emperor Antoku, playing his biwa and loudly chanting the battle of Dan-no-ura. Behind him and around him, and everywhere above the many tombs, the ghost fires of the dead were burning like candles. Never before had so many ghost fires been seen by human eyes…",
+  "\"Hōichi-san! Hōichi-san!\" the servants cried. \"You are bewitched!… Hōichi-san!\"",
+  "But the blind man did not seem to hear. With all his strength he made his biwa clang and rattle, and chanted the battle of Dan-no-ura ever more fiercely. The men seized hold of him and shouted into his ear:",
+  "\"Hōichi-san! Hōichi-san! Come home with us at once!\"",
+  "Hōichi spoke to them reproachfully:",
+  "\"To interrupt me in such a way, before this noble company, will not be tolerated.\"",
+  "Uncanny as the whole thing was, the servants could not help laughing at this. Since Hōichi was certainly bewitched, they seized him, lifted him bodily to his feet and dragged him back to the temple in haste. There, by the priest's order, Hōichi had his wet clothes taken off, was dressed in new ones, and was given food and drink. Then the priest insisted on a full explanation of Hōichi's astonishing behaviour."
+ ],
+ "notes": [
+  "この訳では会話を『』でくくり、地の文の中の短い声（賞讃の囁き）だけを「」にしている。",
+  "著物（きもの）・著せる（きせる）＝着物・着せる。前囘（ぜんかい）の囘＝回。誰れ＝誰。悪るかった＝悪かった。起（た）たせる＝立たせる。哭（な）く＝泣く。慄（ふる）える＝震える。",
+  "言い逭（のが）れる＝言い逃れる。「逭」は底本ではしんにゅう＋官の外字。錚錚嘎嘎（そうそうかつかつ）は琵琶を強くかき鳴らす音。「嘎」は底本の口＋戛（外字）を青空文庫が当てた字。",
+  "条下（くさり）・一条下（ひとくさり）＝語り物のひと区切り。今も「ひとくさり話す」と言う。贏（か）ち得る＝勝ち得る。跟（つ）ける＝後をつける、尾行する。魅（ばか）される＝化かされる（狐などに）。",
+  "老女（ろうじょ）はここでは年寄りの女ではなく、武家の奥向きを取り締まる女中頭の役名。御意（ぎょい）・御上意（ごじょうい）＝主君のお考え・ご命令。御忍び＝身分を隠しての旅。御坊（ごぼう）＝寺。",
+  "険難（けんなん）＝危険で困難なこと。伺候（しこう）＝貴人のもとへ参上すること。二位の尼＝平清盛の妻、平時子。安徳天皇を抱いて壇ノ浦に身を投げた。",
+  "方方＝方々（かたがた）。「何故かと云うに」＝なぜかと言うと。「〜に拘らず」は今の「〜にもかかわらず」（文法参照）。"
+ ],
+ "vocab": [
+  [
+   "用向き",
+   "ようむき",
+   "business, errand; what one has come about",
+   "用事"
+  ],
+  [
+   "賞讃",
+   "しょうさん",
+   "praise, admiration",
+   "称賛"
+  ],
+  [
+   "囁く",
+   "ささやく",
+   "to whisper",
+   "小声で話す"
+  ],
+  [
+   "苦悶",
+   "くもん",
+   "agony, anguish",
+   "もだえ苦しむこと"
+  ],
+  [
+   "由",
+   "よし",
+   "(that) it is said; the purport, the fact that",
+   "〜とのこと"
+  ],
+  [
+   "口外する",
+   "こうがいする",
+   "to let out (a secret), to tell others",
+   "人に話す"
+  ],
+  [
+   "言い逭れる",
+   "いいのがれる",
+   "to give an evasive answer, to talk one's way out",
+   "言い逃れる"
+  ],
+  [
+   "跟ける",
+   "つける",
+   "to follow, shadow (someone)",
+   "後をつける・尾行する"
+  ],
+  [
+   "吃驚",
+   "びっくり",
+   "surprise, being startled",
+   "驚く"
+  ],
+  [
+   "無気味",
+   "ぶきみ",
+   "eerie, uncanny",
+   "不気味"
+  ],
+  [
+   "容赦",
+   "ようしゃ",
+   "pardon, leniency (often 容赦しない)",
+   "許すこと"
+  ],
+  [
+   "説き明かす",
+   "ときあかす",
+   "to explain fully, to make clear",
+   "説明する"
+  ]
+ ],
+ "grammar": [
+  {
+   "t": "〜に（も）かかわらず（〜に拘らず）",
+   "f": "名詞／普通形（ナ形容詞は「な」）＋にもかかわらず",
+   "n": "本文「事柄の無気味なに拘らず、これには下男達も笑わずにはいられなかった」— 'in spite of, although'. 戦前の文章では「も」のない形でもこの意味で使った。今は逆接なら「にもかかわらず」、「天候にかかわらず実施する」のように「も」のない形は 'regardless of' の意味になる。",
+   "ex": [
+    "雨にもかかわらず、大勢の人が集まった。",
+    "Despite the rain, a large crowd gathered."
+   ]
+  },
+  {
+   "t": "〜ずにはいられない",
+   "f": "動詞ない形＋ずにはいられない（する→せずにはいられない）",
+   "n": "本文「下男達も笑わずにはいられなかった」— 'cannot help doing'. 気持ちが抑えられず、自然にそうしてしまうこと。既習の「〜ずに（＝ないで）」に「は＋いられない」が付いた形。書き言葉では「〜ずにはおかない」「〜ないではいられない」とも。",
+   "ex": [
+    "あの映画を見ると、泣かずにはいられない。",
+    "I can't help crying whenever I watch that film."
+   ]
+  }
+ ],
+ "n1": "N1 では「〜にもかかわらず」と「〜にかかわらず」（＝関係なく）の区別、「〜ずにはいられない」「〜ずにはおかない」の使い分けがよく問われる。本文の「またとあるまい」（＝二人といないだろう）の「まい」、「驚くべき」の「べき」も書き言葉の定番。",
+ "quiz": [
+  {
+   "q": "女の声が伝えた殿様の希望はどれか。",
+   "o": [
+    "これから六日の間、毎晩一度ずつ琵琶を聞かせてほしい",
+    "明日から寺を出て御殿に住んでほしい",
+    "平家の物語を全部一晩で語ってほしい",
+    "今夜のことを住職に話して礼を言ってほしい"
+   ],
+   "x": "「これから後六日の間毎晩一度ずつ殿様の御前で演奏をお聞きに入れるようとの御意」。"
+  },
+  {
+   "q": "芳一が黙っていることについて、住職はどう感じたか。",
+   "o": [
+    "心配したというよりむしろ驚き、何か良くない事があるのではと思った",
+    "芳一が嘘をついていると思って怒った",
+    "芳一には恋人がいるのだと思って安心した",
+    "少しも気にしなかった"
+   ],
+   "x": "「心配したというよりむしろ驚いた。それが不自然な事であり、何かよくない事でもあるのではなかろうかと感じた」。"
+  },
+  {
+   "q": "下男達は芳一をどこで見つけたか。",
+   "o": [
+    "阿彌陀寺の墓地で、安徳天皇の墓の前",
+    "大名の御殿の大広間で",
+    "浜辺の漁師の家で",
+    "町の芳一がいつも行く家で"
+   ],
+   "x": "「雨の中に、安徳天皇の記念の墓の前に独り坐って、琵琶をならし」。"
+  },
+  {
+   "q": "（復習）「跫音」の読みと意味は。",
+   "o": [
+    "あしおと・足音",
+    "きょうおん・大きな音",
+    "くつおと・靴の音",
+    "かげおと・影の動き"
+   ],
+   "x": "耳無芳一の話（一）「裏門から近よって来る跫音が聞えた」。跫音＝足音。"
+  },
+  {
+   "q": "（復習）「鬼神すらも涙をとどめ得なかった」の「得なかった」と同じ意味は。",
+   "o": [
+    "できなかった",
+    "しなければならなかった",
+    "したくなかった",
+    "してはいけなかった"
+   ],
+   "x": "「〜得ない」＝〜することができない（耳無芳一の話（一）の文法）。"
+  },
+  {
+   "q": "（復習）「委細頓着なく」の「頓着」の意味に近いのは。",
+   "o": [
+    "気にかけること",
+    "急ぐこと",
+    "腹を立てること",
+    "手を抜くこと"
+   ],
+   "x": "夢十夜 第六夜。頓着しない＝気にしない。"
+  }
+ ],
+ "voices": [
+  "gongitsune",
+  "ryusei"
+ ]
+}

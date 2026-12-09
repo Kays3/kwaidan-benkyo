@@ -34,25 +34,27 @@ Aozora cards above are known to be available.
 | Day | Date | Part | Paragraphs (Aozora, 0-based) | Approx. chars |
 | --- | --- | --- | --- | --- |
 | 1 | 2026-12-09 | 耳無芳一の話（一） | 0–10 | 2,721 |
-| 2 | next run | 耳無芳一の話（二） | 11–32 (ends with the priest pressing Hōichi to explain) | ~2,800 |
-| 3 | after that | 耳無芳一の話（三） | 33–51 (the sutra, the ears, the ending) | ~2,450 |
+| 2 | 2026-12-10 | 耳無芳一の話（二） | 11–32 (ends with the priest pressing Hōichi to explain) | 2,896 |
+| 3 | next run | 耳無芳一の話（三） | 33–51 (the sutra, the ears, the ending) | ~2,450 |
 
 The story is about 7,970 characters, so it runs across three days.
 
 ## Next start
 
-耳無芳一の話（二）, Aozora paragraph 11: 「芳一は気楽にしているようにと云われ、座蒲団が自分のために備えられているのを知った。」
-It ends after paragraph 32 「…説き明かす事を迫った。」. Build it with the repository pipeline
-(`docs/day-format.md`), not `tools/build_mimi1.py`:
+耳無芳一の話（三）, Aozora paragraph 33: 「芳一は長い間それを語るに躊躇していた。」 It runs to the end of the
+story (the sutra written on Hōichi's body, the ears, the ending). Build it with the repository pipeline:
 
 ```bash
 python3 tools/fetch_aozora.py https://www.aozora.gr.jp/cards/000258/files/42927_15424.html \
-        --start 芳一は気楽にしているようにと云われ --end 芳一は長い間それを語るに躊躇していた -o sources/<date>.txt
+        --start 芳一は長い間それを語るに躊躇していた -o sources/<date>.txt
 ```
 
-Day 3 then starts at 「芳一は長い間それを語るに躊躇していた」 and runs to the end (no `--end`).
-Gaiji in day 2: paragraph 23 「言い[しんにゅう＋官]れる」 (逭, いいのがれる) and paragraph 28 「錚錚[口＋戛][口＋戛]」;
-check that `fetch_aozora.py` turned them into Unicode characters.
+Check that the passage stops at the end of 耳無芳一の話 and does not run into the colophon. Day 2 notes for the
+build: this translation uses 『』 for speech (drop them with `say_fix`); VOICEVOX reads an unruby'd 芳一 as
+ヨシカズ, so `say_fix` 芳一→ほういち; the general 女→おんな fix breaks 老女 and 女中頭 (`say_after` /
+`say_fix`); 壇ノ浦, 安徳天皇 and 寺男 read correctly as kanji in both voices, but 処, 供を, その後を, 国中,
+御帰り/御伝え/御考え/御上り need kana. After the story, confirm the order of 『怪談』 from a source before choosing
+the next story (see Current work).
 
 ## Paused work
 
@@ -123,6 +125,18 @@ check that `fetch_aozora.py` turned them into Unicode characters.
 | 巧者 | こうしゃ | skilful | 2026-12-09 |
 | 見当が付かない | けんとうがつかない | to have no idea | 2026-12-09 |
 | 証拠 | しょうこ | proof | 2026-12-09 |
+| 用向き | ようむき | business, errand | 2026-12-10 |
+| 賞讃（称賛） | しょうさん | praise | 2026-12-10 |
+| 囁く | ささやく | to whisper | 2026-12-10 |
+| 苦悶 | くもん | agony | 2026-12-10 |
+| 由 | よし | (that) it is said | 2026-12-10 |
+| 口外する | こうがいする | to let out a secret | 2026-12-10 |
+| 言い逭れる（言い逃れる） | いいのがれる | to answer evasively | 2026-12-10 |
+| 跟ける | つける | to follow, shadow | 2026-12-10 |
+| 吃驚 | びっくり | surprise | 2026-12-10 |
+| 無気味（不気味） | ぶきみ | eerie | 2026-12-10 |
+| 容赦 | ようしゃ | pardon, leniency | 2026-12-10 |
+| 説き明かす | ときあかす | to explain fully | 2026-12-10 |
 
 Also seen in review questions before 2026-12-05: 無論, 枕元.
 
@@ -140,6 +154,8 @@ Also seen in review questions before 2026-12-05: 無論, 枕元.
 | 〜さえ | 名詞（＋助詞）＋さえ | 2026-12-08 |
 | 〜に外ならない | 名詞＋に外ならない | 2026-12-09 |
 | 〜得る／〜得ない | Vます形＋得る／得ない | 2026-12-09 |
+| 〜に（も）かかわらず（〜に拘らず） | 名詞／普通形＋にもかかわらず | 2026-12-10 |
+| 〜ずにはいられない | Vない形＋ずにはいられない | 2026-12-10 |
 
 Mentioned in N1 lines but not taught as a point: 〜に相違ない (taught as vocab), 〜とさえ, 〜すら, 定めし〜であろう.
 
@@ -147,6 +163,7 @@ Mentioned in N1 lines but not taught as a point: 〜に相違ない (taught as v
 
 | Date | Day | Part | New words | Grammar | Audio |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-10 | 怪談 2 | 耳無芳一の話（二）, paras 11–32 | 12 | 〜にかかわらず, 〜ずにはいられない | yes |
 | 2026-12-09 | 怪談 1 | 耳無芳一の話（一）, paras 0–10 | 12 | 〜に外ならない, 〜得る／得ない | yes (recorded later the same day) |
 | 2026-12-08 | 夢十夜 4 | 第六夜・第七夜 | 12 | 〜までだ, 〜さえ | yes |
 | 2026-12-07 | 夢十夜 3 | 第四夜・第五夜 | 12 | 〜ながら, 〜ずに | yes |
