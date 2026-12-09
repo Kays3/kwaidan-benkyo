@@ -28,13 +28,17 @@ Each lesson is one long passage (about 2,500–3,000 characters), so a whole wor
 
 ## How it works
 
-The page is static: `index.html` reads `days/index.json`, then the chosen `days/<date>.json`. Narration is **one mp3 per voice per day**, hosted on Google Drive; the day file stores a `[start, end]` time for every sentence, vocabulary item and grammar example, and the player seeks inside the file. Nothing is synthesised in the browser.
+The page is static: `index.html` reads `days/index.json`, then the chosen `days/<date>.json`. Narration is **one mp3 per voice per day** in `audio/<date>/<voice>.mp3`, served by GitHub Pages; the day file stores a `[start, end]` time for every sentence, vocabulary item and grammar example. The player plays the file continuously and highlights the sentence that matches the current playback time, so text and voice stay in step. Nothing is synthesised in the browser.
+
+Each day also shows one public-domain artwork (CC0 or public domain, from the Met, the Cleveland Museum of Art or Wikimedia Commons), listed in `art.json` with its credit and source link.
 
 | Path | What it is |
 | --- | --- |
 | `index.html` | The reader. Single file, no build step, no libraries. |
 | `days/` | One JSON file per lesson and `index.json`. Format: [`docs/day-format.md`](docs/day-format.md). |
-| `audio.json` | Google Drive file id of every mp3 ([Drive folder](https://drive.google.com/drive/folders/1G1PKW4hXRrws-gn7vs1hd2YDREdFD3GQ)). See [`docs/audio.md`](docs/audio.md). |
+| `audio/` | The narration: `<date>/<voice>.mp3`. See [`docs/audio.md`](docs/audio.md). |
+| `audio.json` | Google Drive copy of every mp3 ([Drive folder](https://drive.google.com/drive/folders/1G1PKW4hXRrws-gn7vs1hd2YDREdFD3GQ)); used only if a local file fails. |
+| `art.json`, `art/` | One open-access artwork per day: image, title, artist, credit, licence, source link. |
 | `lessons/` | The hand-written part of a lesson: translation, notes, vocabulary, grammar, quiz, reading fixes. |
 | `sources/` | The Aozora files and extracted passages each day was built from. |
 | `tools/` | Fetch a passage, build a day, check readings, record audio, validate the site. |
@@ -58,7 +62,8 @@ python3 tools/build_day.py lessons/2026-12-10.json
 python tools/check_readings.py days/2026-12-10.json
 python tools/gen_audio.py 2026-12-10 gongitsune & python tools/gen_audio.py 2026-12-10 tebukuro & wait
 python tools/attach_audio.py . 2026-12-10
-#    upload audio/2026-12-10/*.mp3 to the Drive folder, add the file ids to audio.json
+#    commit audio/2026-12-10/*.mp3 (optional: also upload to the Drive folder and add the ids to audio.json)
+#    add a picture: art/2026-12-10.jpg plus an entry in art.json (public domain / CC0 only, with credit and link)
 
 # 4. publish
 #    add {"date":"2026-12-10","day":5,"label":"夢十夜 第八夜"} to days/index.json
@@ -71,7 +76,7 @@ To try the page locally: `python3 -m http.server`, then open http://localhost:80
 
 ## Use it yourself
 
-Fork the repository and turn on GitHub Pages (Settings → Pages → Deploy from a branch → `main` / root). Host your own recordings anywhere that serves mp3 files and point `audio.json` at them, or leave `audio.json` out and commit `audio/<date>/<voice>.mp3` next to the page. Corrections to readings, translations or quiz answers are welcome as issues or pull requests.
+Fork the repository and turn on GitHub Pages (Settings → Pages → Deploy from a branch → `main` / root). Commit your recordings as `audio/<date>/<voice>.mp3` next to the page. Corrections to readings, translations or quiz answers are welcome as issues or pull requests.
 
 ## Sources and rights
 
@@ -86,8 +91,7 @@ lessons. The audio was synthesised with [Kokoro-82M](https://huggingface.co/hexg
 
 - Code (`index.html`, `tools/`): MIT, see [LICENSE](LICENSE).
 - Lesson material and audio: CC BY 4.0, see [CONTENT-LICENSE.md](CONTENT-LICENSE.md).
-
-Until 2026-12-09 the mp3s were committed under `site/audio/`; they are still in the git history but are now served from Google Drive.
+- Pictures (`art/`): public domain or CC0, as each museum or Commons states; credits and links in `art.json`.
 
 ---
 

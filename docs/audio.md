@@ -36,28 +36,27 @@ Output: `audio/<date>/<voice>.mp3` (git-ignored; see Hosting below) (mono, 48 kb
 
 Voices available in the model: `jf_alpha`, `jf_gongitsune`, `jf_nezumi`, `jf_tebukuro` (female), `jm_kumo` (male). The page labels them in `VN` near the top of the script in `index.html`.
 
-## Hosting on Google Drive
+## Hosting
 
-The mp3s are not in the repository. They live in a public Google Drive folder:
-https://drive.google.com/drive/folders/1G1PKW4hXRrws-gn7vs1hd2YDREdFD3GQ (shared as "anyone with the link can view").
+The mp3s are committed to the repository as `audio/<date>/<voice>.mp3` and served by GitHub Pages from the same
+site as the page. Pages answers byte-range requests, so the player can jump to any sentence at once, and there are
+no third-party cookies or download interstitials in the way. About 5 MB per voice per day.
 
-`audio.json` in the repository root maps each day and voice to its Drive file id:
+The player plays the file continuously and works out the highlighted sentence from `currentTime`, on every
+`timeupdate` event and every animation frame. `timeupdate` keeps firing in background tabs and with a phone screen
+off, so the text stays in step with the voice.
 
-```json
-{"url": "https://drive.usercontent.google.com/download?export=download&id={id}",
- "view": "https://drive.google.com/file/d/{id}/view",
- "files": {"2026-12-08": {"gongitsune": "1s7s…", "tebukuro": "1tfQ…"}}}
-```
-
-The player streams `url` with the id filled in. If a browser refuses the stream, it shows a link to `view`, Drive's own player. A day with no entry falls back to a local `audio/<date>/<voice>.mp3`, which is handy for testing before upload.
+`audio.json` still lists a Google Drive copy of each file (folder:
+https://drive.google.com/drive/folders/1G1PKW4hXRrws-gn7vs1hd2YDREdFD3GQ). The player tries it only if the local
+file fails to load, and then offers a link to Drive's own player. Browsers usually refuse to stream from
+`drive.usercontent.google.com` inside a page (it worked with curl but not in Chrome in testing on 2026-12-09), which
+is why the site does not depend on it. Adding a Drive id for a new day is optional.
 
 After recording a day:
 
-1. Upload `audio/<date>/gongitsune.mp3` and `tebukuro.mp3` to the Drive folder, named `<date>_<voice>.mp3` (they inherit the folder's link sharing).
-2. Copy each file id (the part after `/d/` in its share link) into `audio.json`.
-3. Run `python3 tools/validate.py`.
-
-Keep the file ids stable: replacing a recording means uploading a new version of the same Drive file (Manage versions), not a new file.
+1. Keep `audio/<date>/gongitsune.mp3` and `tebukuro.mp3` in place and commit them (the `*.times.json` files are ignored).
+2. Optionally upload them to the Drive folder as `<date>_<voice>.mp3` and add the file ids to `audio.json`.
+3. Run `python3 tools/validate.py`. It checks that each mp3 exists and is long enough for its timings.
 
 ## Why one file per day
 

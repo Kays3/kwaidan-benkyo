@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Check every day file against docs/day-format.md and that its audio is listed in audio.json (or on disk). Exit code 1 on any problem.
+"""Check every day file against docs/day-format.md, that its audio is in audio/<date>/<voice>.mp3 and covers every timing,
+and that art.json points at images that exist. Exit code 1 on any problem.
 Usage: python3 tools/validate.py [site_dir]
 """
 import json, os, re, sys
@@ -7,6 +8,8 @@ site = sys.argv[1] if len(sys.argv) > 1 else '.'
 bad = []
 aj = os.path.join(site, 'audio.json')
 DRIVE = json.load(open(aj, encoding='utf-8')).get('files', {}) if os.path.exists(aj) else {}
+arj = os.path.join(site, 'art.json')
+ART = json.load(open(arj, encoding='utf-8')).get('files', {}) if os.path.exists(arj) else {}
 def err(m): bad.append(m)
 idx = json.load(open(os.path.join(site, 'days', 'index.json'), encoding='utf-8'))
 for e in idx:
@@ -28,9 +31,19 @@ for e in idx:
         for v in d['voices']:
             t = d['audio']['t'].get(v, [])
             if len(t) != n: err(f'{e["date"]}: {v} has {len(t)} timings, expected {n}')
-            if not DRIVE.get(e['date'], {}).get(v) and not os.path.exists(os.path.join(site, 'audio', e['date'], v + '.mp3')):
-                err(f'{e["date"]}: no Drive id in audio.json and no audio/{e["date"]}/{v}.mp3')
+            mp3 = os.path.join(site, 'audio', e['date'], v + '.mp3')
+            if not os.path.exists(mp3):
+                err(f'{e["date"]}: audio/{e["date"]}/{v}.mp3 is missing (the page plays this file; a Drive copy is only a fallback)')
+            elif t:
+                secs = os.path.getsize(mp3) * 8 / 48000   # recordings are 48 kbit/s CBR
+                if t[-1][1] > secs + 0.5: err(f'{e["date"]}: {v} timings run to {t[-1][1]:.1f} s but the mp3 is about {secs:.1f} s')
     else:
         print(f'{e["date"]}: text only (no audio)')
+    a = ART.get(e['date'])
+    if not a: print(f'{e["date"]}: no picture in art.json')
+    else:
+        for k in ('src', 'title', 'artist', 'credit', 'license', 'link'):
+            if not a.get(k): err(f'{e["date"]}: art.json entry has no "{k}"')
+        if a.get('src') and not os.path.exists(os.path.join(site, a['src'])): err(f'{e["date"]}: {a["src"]} is missing')
 print('\n'.join(bad) if bad else f'ok: {len(idx)} days')
 sys.exit(1 if bad else 0)

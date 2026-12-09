@@ -1,0 +1,65 @@
+{
+ "_comment": "One public-domain artwork per day (Open Access / CC0 or public domain). The image is stored in art/<date>.jpg; 'link' is the museum or Commons page.",
+ "files": {
+  "2026-12-05": {
+   "title": "Lilies (Yuri), from the series Large Flowers",
+   "artist": "Katsushika Hokusai",
+   "date": "c. 1833",
+   "medium": "Colour woodblock print",
+   "credit": "Art Institute of Chicago; image via Wikimedia Commons",
+   "license": "Public domain",
+   "link": "https://commons.wikimedia.org/wiki/File:Lilies_--_Hokusai.jpg",
+   "alt": "Woodblock print of tall lilies with orange and white blossoms",
+   "why": "第一夜：百年後に咲く白い百合",
+   "src": "art/2026-12-05.jpg"
+  },
+  "2026-12-06": {
+   "title": "Bodhidharma",
+   "artist": "Unkei Eii",
+   "date": "early to mid-1500s",
+   "medium": "hanging scroll; ink on paper",
+   "credit": "The Cleveland Museum of Art, Gift from the Collection of George Gund III",
+   "license": "CC0 1.0",
+   "link": "https://clevelandart.org/art/2015.472",
+   "alt": "Bodhidharma",
+   "why": "第二夜：座禅と悟り",
+   "src": "art/2026-12-06.jpg"
+  },
+  "2026-12-07": {
+   "title": "Rooster, Umbrella, and Morning Glories",
+   "artist": "Utagawa Hiroshige",
+   "date": "ca. 1830",
+   "medium": "Woodblock print; ink and color on paper",
+   "credit": "The Metropolitan Museum of Art, The Howard Mansfield Collection, Purchase, Rogers Fund, 1936",
+   "license": "CC0 1.0",
+   "link": "https://www.metmuseum.org/art/collection/search/56925",
+   "alt": "Rooster, Umbrella, and Morning Glories",
+   "why": "第五夜：鶏の声と夜明け",
+   "src": "art/2026-12-07.jpg"
+  },
+  "2026-12-08": {
+   "title": "Pair of Guardian Kings (Niō)",
+   "artist": "Unknown artist",
+   "date": "1200s",
+   "medium": "Chestnut and cypress wood",
+   "credit": "The Cleveland Museum of Art, Leonard C. Hanna Jr. Fund",
+   "license": "CC0 1.0",
+   "link": "https://clevelandart.org/art/1972.158",
+   "alt": "Pair of Guardian Kings (Niō)",
+   "why": "第六夜：運慶が刻む仁王",
+   "src": "art/2026-12-08.jpg"
+  },
+  "2026-12-09": {
+   "title": "Ghosts of the Taira at Daimotsu Bay",
+   "artist": "Utagawa Kuniyoshi",
+   "date": "1843–47",
+   "medium": "Triptych of woodblock-printed books (nishiki-e); ink and color on paper",
+   "credit": "The Metropolitan Museum of Art, Fletcher Fund, 1929",
+   "license": "CC0 1.0",
+   "link": "https://www.metmuseum.org/art/collection/search/55743",
+   "alt": "Ghosts of the Taira at Daimotsu Bay",
+   "why": "耳無芳一：壇ノ浦に沈んだ平家の亡霊",
+   "src": "art/2026-12-09.jpg"
+  }
+ }
+}

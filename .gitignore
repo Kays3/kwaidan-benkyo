@@ -5,5 +5,5 @@ __pycache__/
 *.pyc
 .DS_Store
 *.wav
-# audio is hosted on Google Drive (see audio.json); local recordings stay out of git
-audio/
+# recordings are committed (audio/<date>/<voice>.mp3); the timing side files are copied into the day file and not kept
+audio/**/*.times.json

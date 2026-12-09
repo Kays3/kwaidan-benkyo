@@ -66,6 +66,7 @@ input[type=range]{width:96px;accent-color:var(--ai)}
 .passage{font-family:var(--display);font-size:20px;line-height:2.3;margin:0}
 .s{border-radius:3px;cursor:pointer;transition:background .2s,box-shadow .2s;padding:1px 0}
 .s:hover{background:var(--ai-soft);box-shadow:0 0 0 2px var(--ai-soft)}
+.noaudio .s{cursor:text}.noaudio .s:hover{background:none;box-shadow:none}
 .s.now{background:var(--mark);box-shadow:0 0 0 3px var(--mark)}
 .s sup{font-family:var(--body);font-size:10px;color:var(--muted);margin-right:2px}
 ruby rt{font-family:var(--body);font-size:.5em;color:var(--muted)}
@@ -132,6 +133,15 @@ summary{cursor:pointer;font-weight:700;min-height:28px}
 .showen .pen{display:block}
 .pen{display:none}
 .prog{font-size:13px;color:var(--muted);margin-left:auto}
+.art{margin:0;background:var(--sheet);border:1px solid var(--line);border-radius:6px;overflow:hidden;display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr)}
+.art a.img{display:flex;align-items:center;justify-content:center;background:#e9e3d6;padding:10px}
+.art img{display:block;max-width:100%;max-height:300px;width:auto;height:auto}
+.art figcaption{padding:14px 16px;font-size:14px;line-height:1.6;display:flex;flex-direction:column;gap:4px}
+.art .why{font-family:var(--display);font-size:16px}
+.art .at{font-weight:700}
+.art .cr{font-size:12px;color:var(--muted)}
+.art .cr a{color:var(--ai)}
+@media (max-width:560px){.art{grid-template-columns:1fr}.art img{max-height:340px}}
 @media (max-width:640px){.shellg{display:none}}
 @media (max-width:520px){.passage{font-size:18px;line-height:2.25}.sheet{padding:16px}select{max-width:150px}}
 @media (prefers-reduced-motion:reduce){.s{transition:none}}
@@ -184,6 +194,8 @@ summary{cursor:pointer;font-weight:700;min-height:28px}
 </div>
 <p class="warn" id="novoice" hidden></p>
 
+<figure class="art" id="art" hidden></figure>
+
 <section class="sheet" aria-labelledby="h-honbun">
   <div class="mondai"><span class="tag" id="h-honbun">本文</span><span class="of" id="meta"></span></div>
   <div class="passage" id="passage"><p class="muted">読み込み中…</p></div>
@@ -222,16 +234,18 @@ const esc = t => String(t).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>'
 /* ruby markup in day files is limited to <ruby>, <rt>; everything else is escaped */
 const rb = t => esc(t).replace(/&lt;(\/?)(ruby|rt)&gt;/g,'<$1$2>');
 const VN = {gongitsune:'語り（やわらか）',tebukuro:'語り（落ち着き）',alpha:'標準',nezumi:'明るめ'};
-let D=null, date='', cur=null, queue=[], playing=false, voice='gongitsune', order=[];
+let D=null, date='', voice='gongitsune', order=[];
 
-/* narration lives on Google Drive: audio.json maps date -> voice -> file id; without an entry the local audio/<date>/<voice>.mp3 is used */
-let AUD=null;
-function audioURL(d,v){const id=AUD&&AUD.files&&AUD.files[d]&&AUD.files[d][v]; return id?AUD.url.replace('{id}',id):'audio/'+d+'/'+v+'.mp3';}
+/* Narration: one mp3 per voice per day. The page plays audio/<date>/<voice>.mp3 from this site (GitHub Pages serves it
+   with byte ranges, so seeking is instant). audio.json may also list a Google Drive copy; it is tried only if the local file fails. */
+let AUD=null, ART=null;
+function audioSrcs(d,v){const id=AUD&&AUD.files&&AUD.files[d]&&AUD.files[d][v]; const l=['audio/'+d+'/'+v+'.mp3']; if(id&&AUD.url) l.push(AUD.url.replace('{id}',id)); return l;}
 function audioView(d,v){const id=AUD&&AUD.files&&AUD.files[d]&&AUD.files[d][v]; return id&&AUD.view?AUD.view.replace('{id}',id):'';}
 async function getJSON(u){const r=await fetch(u,{cache:'no-cache'}); if(!r.ok) throw new Error(u+' '+r.status); return r.json();}
 async function init(){
   let idx=[];
   try{AUD=await getJSON('audio.json');}catch(e){AUD=null;}
+  try{ART=await getJSON('art.json');}catch(e){ART=null;}
   try{idx=await getJSON('days/index.json');}catch(e){$('passage').innerHTML='<p class="warn">The lesson list could not be loaded.</p>';return;}
   const want=(location.hash||'').slice(1);
   const pick=idx.find(d=>'d'+d.date.replace(/-/g,'')===want)||idx[idx.length-1];
@@ -247,98 +261,141 @@ async function load(d){
   const cb=document.querySelector('.dayb[aria-current="true"]'); if(cb) cb.scrollIntoView({inline:'center',block:'nearest'});
   render();
 }
+const hasAudio=()=>!!(D&&D.audio&&D.audio.v===2&&D.voices&&D.voices.length&&D.audio.t&&D.audio.t[voice]);
+function renderArt(){
+  const a=ART&&ART.files&&ART.files[date], f=$('art');
+  if(!a){f.hidden=true;f.innerHTML='';return;}
+  f.hidden=false;
+  f.innerHTML='<a class="img" href="'+esc(a.link)+'" target="_blank" rel="noopener"><img src="'+esc(a.src)+'" alt="'+esc(a.alt||a.title)+'" loading="lazy"></a>'+
+    '<figcaption><span class="muted small">今日の絵</span>'+(a.why?'<span class="why">'+esc(a.why)+'</span>':'')+
+    '<span><span class="at">'+esc(a.artist)+'</span>, <i>'+esc(a.title)+'</i>'+(a.date?', '+esc(a.date):'')+'</span>'+
+    (a.medium?'<span class="small muted">'+esc(a.medium)+'</span>':'')+
+    '<span class="cr">'+esc(a.credit)+' · '+esc(a.license)+' · <a href="'+esc(a.link)+'" target="_blank" rel="noopener">source</a></span></figcaption>';
+}
 function render(){
   $('ey').textContent=D.work+' · '+D.part+' · '+D.date;
   $('ttl').textContent=D.title;
   $('meta').textContent='約'+D.chars+'字 · 青空文庫より';
   order=[];
-  $('passage').innerHTML=D.paras.map((p,i)=>'<p class="para'+(/^[「（]/.test(p.s[0].h)?' q0':'')+'">'+p.s.map((s,j)=>{order.push([i,j]);return '<span class="s" data-k="'+i+'_'+j+'" tabindex="0" role="button">'+rb(s.h)+'</span>';}).join('')+'</p><p class="pen">'+esc(p.en)+'</p>').join('');
+  $('passage').innerHTML=D.paras.map((p,i)=>'<p class="para'+(/^[「（]/.test(p.s[0].h)?' q0':'')+'">'+p.s.map((s,j)=>{order.push([i,j]);return '<span class="s" data-n="'+(order.length-1)+'" tabindex="0" role="button">'+rb(s.h)+'</span>';}).join('')+'</p><p class="pen">'+esc(p.en)+'</p>').join('');
   $('notes').innerHTML='<b>表記メモ</b>'+D.notes.map(n=>'<span>'+esc(n)+'</span>').join('');
   $('vn').textContent=D.vocab.length+'語';
   $('vocab').innerHTML=D.vocab.map((v,i)=>'<div class="voc"><button class="say" data-a="w'+i+'" aria-label="'+esc(v[0])+'を聞く">▶</button><div><span class="w">'+esc(v[0])+'</span><span class="r">'+esc(v[1])+'</span><div class="m">'+esc(v[2])+'</div><div class="mod">today: '+esc(v[3])+'</div></div></div>').join('');
   $('gram').innerHTML=D.grammar.map((g,i)=>'<div class="lz"><span class="lt">'+esc(g.t)+'</span><span class="lf">'+esc(g.f)+'</span><span>'+esc(g.n)+'</span><div class="ex"><button class="say" data-a="g'+i+'" aria-label="例文を聞く">▶</button><span class="jp">'+esc(g.ex[0])+'<span class="en">'+esc(g.ex[1])+'</span></span></div></div>').join('');
   $('n1').hidden=!D.n1; $('n1').textContent=D.n1||'';
   $('luck').hidden=!D.luck; $('luck').textContent=D.luck||'';
-  $('src').innerHTML='Text: <a href="'+esc(D.source)+'">青空文庫 '+esc(D.work)+'</a> (public domain). Rubies on the original are kept; a few extra readings are study aids. Audio: Kokoro-82M female voices, readings set by hand. Next: '+esc(D.next);
+  $('src').innerHTML='Text: <a href="'+esc(D.source)+'">青空文庫 '+esc(D.work)+'</a> (public domain). Rubies on the original are kept; a few extra readings are study aids. Audio: Kokoro-82M female voices, readings set by hand. Art: public-domain / CC0 museum images (see the caption). Next: '+esc(D.next);
   let sv=null; try{sv=localStorage.getItem('yume-v2');}catch(e){}
-  voice=D.voices.includes(sv)?sv:D.voices[0];
-  $('voice').innerHTML=D.voices.map(v=>'<option value="'+esc(v)+'">'+esc(VN[v]||v)+'</option>').join('');
+  const vs=D.voices||[];
+  voice=vs.includes(sv)?sv:(vs[0]||'');
+  $('voice').innerHTML=vs.map(v=>'<option value="'+esc(v)+'">'+esc(VN[v]||v)+'</option>').join('');
   $('voice').value=voice;
   $('prog').textContent='';
+  const ok=hasAudio();
+  $('play').disabled=!ok; $('voice').disabled=!ok;
+  document.querySelectorAll('.say').forEach(b=>b.hidden=!ok);
+  $('passage').classList.toggle('noaudio',!ok);
+  $('sub').textContent=ok?'Tap any sentence to hear it read aloud':'Text only for now: the narration for this day has not been recorded yet';
+  const w=$('novoice'); w.hidden=ok; w.textContent=ok?'':'この日の朗読はまだありません（テキストのみ）。The narration for this day has not been recorded yet.';
+  renderArt();
+  if(ok) getAudio();   // start loading the file now so the first tap plays at once
   quiz();
 }
-$('voice').addEventListener('change',e=>{voice=e.target.value;try{localStorage.setItem('yume-v2',voice);}catch(err){}});
+$('voice').addEventListener('change',e=>{
+  const j=job; voice=e.target.value; try{localStorage.setItem('yume-v2',voice);}catch(err){}
+  if(j){const k=j.hl?j.k:j.from, to=j.to; stopAll(); startJob(k,to,j.hl);} else if(hasAudio()) getAudio();
+});
 $('rate').addEventListener('input',e=>{$('rateV').textContent=(+e.target.value).toFixed(2); if(cur) cur.playbackRate=+e.target.value;});
 $('ruby').addEventListener('change',e=>$('passage').classList.toggle('noruby',!e.target.checked));
 $('en').addEventListener('change',e=>$('passage').classList.toggle('showen',e.target.checked));
 
-function mark(k){document.querySelectorAll('.s').forEach(el=>el.classList.toggle('now',el.dataset.k===k)); const n=document.querySelector('.s.now'); if(n&&playing&&queue.length>=0) n.scrollIntoView({block:'center',behavior:'smooth'});}
-/* audio v2: one mp3 per voice per day (audio/<date>/<voice>.mp3); D.audio.t[voice] = [[start,end],…] for every sentence in reading order, then vocab, then grammar */
-let tick=0, curWatch=null, paused=false, resumeHook=null;
+/* ---- player ----
+   D.audio.t[voice] = [[start,end],…]: every sentence in reading order, then every vocab item, then every grammar example.
+   A job plays the file continuously from segment `from` to the end of segment `to`; the highlighted sentence is worked out
+   from currentTime on every timeupdate (which keeps firing in background tabs and with the screen off) and every animation frame. */
+let cur=null, job=null, paused=false, tick=0, slowTimer=0;
+const segs=()=>D.audio.t[voice];
+function getAudio(){
+  const key=date+'|'+voice;
+  if(cur&&cur._key===key) return cur;
+  if(cur){cur.pause();cur.removeAttribute('src');cur.load();}
+  const a=new Audio(); a._key=key; a._srcs=audioSrcs(date,voice); a._i=0; a._pending=null;
+  a.preload='auto'; a.preservesPitch=true; a.src=a._srcs[0];
+  a.addEventListener('loadedmetadata',()=>{if(a._pending!=null){const t=a._pending;a._pending=null;a.currentTime=t;}});
+  a.addEventListener('seeked',()=>{a.muted=false;});
+  a.addEventListener('timeupdate',()=>{if(a===cur) step();});
+  a.addEventListener('ended',()=>{if(a===cur&&job) stopAll();});
+  a.addEventListener('error',()=>{
+    if(a!==cur) return;
+    if(a._i+1<a._srcs.length){            // local file missing: fall back to the Drive copy
+      const t=a._pending!=null?a._pending:(job?segs()[job.hl?job.k:job.from][0]:0);
+      a._i++; a.src=a._srcs[a._i]; a._pending=t; a.muted=true; a.load();
+      if(job&&!paused) playNow(a);
+    } else audioErr();
+  });
+  cur=a; return a;
+}
+function seekTo(a,t){ if(a.readyState>=1&&a._pending==null){a.currentTime=t;} else {a._pending=t; a.muted=true;} }
+function playNow(a){
+  a.playbackRate=+$('rate').value;
+  const pr=a.play();
+  if(pr&&pr.catch) pr.catch(e=>{ if(a===cur&&job&&e&&e.name==='NotAllowedError'){setPause(true);} });
+}
+function audioErr(){const w=$('novoice'),v=audioView(date,voice);stopAll();w.hidden=false;w.innerHTML='The audio could not be loaded. Check your connection and reload the page.'+(v?' Or <a href="'+esc(v)+'" target="_blank" rel="noopener">listen to this day on Google Drive</a>.':'');}
 function setPause(p){paused=p;$('pause').textContent=p?'▶ 再開':'❚❚ 一時停止';$('pause').setAttribute('aria-pressed',String(p));}
-function pauseAll(){if(paused||!cur) return; setPause(true); cancelAnimationFrame(tick); cur.pause();}
-function resumeAll(){
-  if(!paused) return; setPause(false);
-  if(resumeHook){const h=resumeHook;resumeHook=null;h();return;}
-  const pr=cur.play(); if(pr&&pr.catch) pr.catch(()=>{});
-  if(curWatch) tick=requestAnimationFrame(curWatch);
+function markN(n,scroll){
+  document.querySelectorAll('.s.now').forEach(el=>el.classList.remove('now'));
+  if(n<0) return;
+  const el=document.querySelector('.s[data-n="'+n+'"]'); if(!el) return;
+  el.classList.add('now');
+  if(scroll) el.scrollIntoView({block:'center',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});
+  $('prog').textContent=(n+1)+' / '+order.length;
+}
+/* hl: the segments are passage sentences, so highlight them */
+function startJob(from,to,hl){
+  if(!hasAudio()) return;
+  clearTimeout(slowTimer); cancelAnimationFrame(tick);
+  const T=segs(); if(!T[from]||!T[to]){audioErr();return;}
+  $('novoice').hidden=true;
+  const a=getAudio();
+  job={from,to,hl,k:from};
+  setPause(false); $('pause').disabled=false; $('stop').disabled=false;
+  if(hl){ markN(from,true); $('play').textContent='▶ 最初から'; } else markN(-1);
+  seekTo(a,T[from][0]); playNow(a); loop();
+}
+function loop(){cancelAnimationFrame(tick); const f=()=>{step(); if(job&&!paused) tick=requestAnimationFrame(f);}; tick=requestAnimationFrame(f);}
+function step(){
+  if(!job||!cur||paused||cur._pending!=null||cur.seeking) return;
+  const T=segs(), now=cur.currentTime;
+  if(now>=T[job.to][1]-0.03){stopAll();return;}
+  if(!job.hl) return;
+  let k=job.k;
+  while(k<job.to&&now>=T[k+1][0]) k++;
+  while(k>job.from&&now<T[k][0]) k--;
+  if(k===job.k) return;
+  if($('slow').checked&&k>job.k){        // stop after each sentence, then go on
+    cur.pause(); cur.currentTime=T[job.k+1][0]; job.k++; markN(job.k,true);
+    clearTimeout(slowTimer); slowTimer=setTimeout(()=>{if(job&&!paused) playNow(cur);},1400);
+    return;
+  }
+  job.k=k; markN(k,true);
+}
+function pauseAll(){if(!job||paused) return; setPause(true); clearTimeout(slowTimer); cancelAnimationFrame(tick); cur.pause();}
+function resumeAll(){if(!job||!paused) return; setPause(false); playNow(cur); loop();}
+function stopAll(){
+  job=null; clearTimeout(slowTimer); cancelAnimationFrame(tick);
+  if(cur) cur.pause();
+  markN(-1); setPause(false);
+  $('pause').disabled=true; $('stop').disabled=true; $('play').textContent='▶ 全文を聞く'; $('prog').textContent='';
 }
 $('pause').addEventListener('click',()=>paused?resumeAll():pauseAll());
-function segOf(name){
-  const T=D.audio.t[voice]; if(!T) return null;
-  let k;
-  if(name[0]==='w') k=order.length+(+name.slice(1));
-  else if(name[0]==='g') k=order.length+D.vocab.length+(+name.slice(1));
-  else k=order.findIndex(o=>o[0]+'_'+o[1]===name);
-  return T[k]||null;
-}
-function audioErr(onend){const w=$('novoice'),v=audioView(date,voice);w.hidden=false;w.innerHTML='The audio could not be loaded. Try reloading the page.'+(v?' Or <a href="'+esc(v)+'" target="_blank" rel="noopener">listen to this day on Google Drive</a>.':'');onend&&onend();}
-function playSeg(name,onend){
-  cancelAnimationFrame(tick);
-  if(cur){cur.onended=null;cur.pause();}
-  const src=audioURL(date,voice), sg=segOf(name);
-  if(!sg){audioErr(onend);return;}
-  if(!cur||cur._src!==src){cur=new Audio(src);cur._src=src;cur.preload='auto';}
-  const a=cur, end=sg[1];
-  a.preservesPitch=true; a.playbackRate=+$('rate').value;
-  a.onerror=()=>audioErr(onend);
-  const fin=()=>{cancelAnimationFrame(tick);a.onended=null;a.pause();onend&&onend();};
-  a.onended=fin;
-  const watch=()=>{if(a.currentTime>=end-0.02){fin();return;} tick=requestAnimationFrame(watch);};
-  curWatch=watch;
-  const go=()=>{a.currentTime=sg[0]; const pr=a.play(); if(pr&&pr.catch) pr.catch(()=>{}); tick=requestAnimationFrame(watch);};
-  if(a.readyState>=1) go(); else a.addEventListener('loadedmetadata',go,{once:true});
-}
-function playFile(name,onend0){
-  setPause(false); resumeHook=null; $('pause').disabled=false;
-  const onend=()=>{ if(!playing){$('pause').disabled=true;setPause(false);} onend0&&onend0(); };
-  if(D.audio&&D.audio.v===2){playSeg(name,onend);return;}
-  curWatch=null;
-  cancelAnimationFrame(tick);
-  if(cur){cur.onended=null;cur.pause();}
-  cur=new Audio('audio/'+date+'/'+voice+'_'+name+'.mp3');
-  cur.preservesPitch=true; cur.playbackRate=+$('rate').value;
-  cur.onended=onend; cur.onerror=()=>{$('novoice').hidden=false;$('novoice').textContent='An audio file could not be loaded. Try reloading the page.';onend&&onend();};
-  const pr=cur.play(); if(pr&&pr.catch) pr.catch(()=>{});
-}
-function stopAll(){queue=[];playing=false;cancelAnimationFrame(tick);if(cur){cur.onended=null;cur.pause();}mark('');setPause(false);resumeHook=null;$('pause').disabled=true;$('stop').disabled=true;$('play').textContent='▶ 全文を聞く';$('prog').textContent='';}
-function next(){
-  if(!queue.length){stopAll();return;}
-  const k=queue.shift(); playing=true; mark(k);
-  const n=order.length-queue.length; $('prog').textContent=n+' / '+order.length;
-  playFile(k,()=>{
-    if(!playing) return;
-    const go=()=>{ if(!playing) return; if(paused){resumeHook=next;return;} next(); };
-    if($('slow').checked&&queue.length) setTimeout(go,1400); else go();
-  });
-}
-function playFrom(start,all){queue=all?order.slice(start).map(o=>o[0]+'_'+o[1]):[order[start][0]+'_'+order[start][1]];playing=true;$('stop').disabled=false;$('play').textContent='▶ 最初から';next();}
-$('play').addEventListener('click',()=>playFrom(0,true));
+$('play').addEventListener('click',()=>startJob(0,order.length-1,true));
 $('stop').addEventListener('click',stopAll);
-function tapS(el){const i=order.findIndex(o=>o[0]+'_'+o[1]===el.dataset.k); playFrom(i,playing);}
+/* tapping a sentence: while the whole passage is playing, jump there and keep going; otherwise read just that sentence */
+function tapS(el){const n=+el.dataset.n; const all=!!(job&&job.hl&&job.to===order.length-1&&job.from!==job.to); startJob(n,all?order.length-1:n,true);}
 $('passage').addEventListener('click',e=>{const s=e.target.closest('.s'); if(s) tapS(s);});
 $('passage').addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.classList.contains('s')){e.preventDefault();tapS(e.target);}});
-document.addEventListener('click',e=>{const b=e.target.closest('.say'); if(!b) return; queue=[];playing=false;mark('');$('stop').disabled=true;playFile(b.dataset.a,null);});
+document.addEventListener('click',e=>{const b=e.target.closest('.say'); if(!b) return; const n=b.dataset.a[0]==='w'?order.length+(+b.dataset.a.slice(1)):order.length+D.vocab.length+(+b.dataset.a.slice(1)); startJob(n,n,false);});
 document.addEventListener('keydown',e=>{if(e.key==='k'&&!e.target.closest('input,select,textarea')&&!$('pause').disabled){e.preventDefault();paused?resumeAll():pauseAll();}});
 
 /* quiz: first option is correct; shuffled for display */
