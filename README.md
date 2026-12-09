@@ -37,7 +37,7 @@ Each day also shows one public-domain artwork (CC0 or public domain, from the Me
 | `index.html` | The reader. Single file, no build step, no libraries. |
 | `days/` | One JSON file per lesson and `index.json`. Format: [`docs/day-format.md`](docs/day-format.md). |
 | `audio/` | The narration: `<date>/<voice>.mp3`. See [`docs/audio.md`](docs/audio.md). |
-| `audio.json` | Google Drive copy of every mp3 ([Drive folder](https://drive.google.com/drive/folders/1G1PKW4hXRrws-gn7vs1hd2YDREdFD3GQ)); used only if a local file fails. |
+| `audio.json` | Google Drive copies of some mp3s (the `gongitsune` files for 2026-12-05 to 12-08, [Drive folder](https://drive.google.com/drive/folders/1G1PKW4hXRrws-gn7vs1hd2YDREdFD3GQ)); tried only if a local file fails. |
 | `art.json`, `art/` | One open-access artwork per day: image, title, artist, credit, licence, source link. |
 | `lessons/` | The hand-written part of a lesson: translation, notes, vocabulary, grammar, quiz, reading fixes. |
 | `sources/` | The Aozora files and extracted passages each day was built from. |
@@ -60,10 +60,12 @@ python3 tools/build_day.py lessons/2026-12-10.json
 # 3. audio (once: ./tools/setup_tts.sh)
 . .venv/bin/activate
 python tools/check_readings.py days/2026-12-10.json
-python tools/gen_audio.py 2026-12-10 gongitsune &
-~/opt/voicevox/engine/run --host 127.0.0.1 &          # VOICEVOX engine, see docs/audio.md
-python tools/gen_audio_voicevox.py 2026-12-10 ryusei & wait
-python tools/attach_audio.py . 2026-12-10
+~/opt/voicevox/engine/run --host 127.0.0.1 > /tmp/voicevox.log 2>&1 & ENGINE=$!   # see docs/audio.md
+until curl -s 127.0.0.1:50021/version >/dev/null; do sleep 2; done
+python tools/gen_audio.py 2026-12-10 gongitsune & A=$!
+python tools/gen_audio_voicevox.py 2026-12-10 ryusei & B=$!
+wait $A $B; kill $ENGINE                               # a bare `wait` would also wait for the engine
+python tools/attach_audio.py . 2026-12-10               # attaches the voices listed in the day file
 #    commit audio/2026-12-10/*.mp3 (optional: also upload to the Drive folder and add the ids to audio.json)
 #    add a picture: art/2026-12-10.jpg plus an entry in art.json (public domain / CC0 only, with credit and link)
 

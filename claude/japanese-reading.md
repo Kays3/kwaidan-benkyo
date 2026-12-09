@@ -8,8 +8,9 @@ least 無論 and 枕元 were taught then. Add them back if the old log turns up.
 ## Goal
 
 Read modern classics first published before 1929, aiming at JLPT N1-level reading. Short stories
-first. One new day per run, published to the reading page with recorded audio when the TTS setup
-works.
+first. One new day per run, published on https://kays3.github.io/kwaidan-benkyo/ (GitHub Pages from
+`main`) with two recorded voices. The daily steps are in `PROMPT.md`; this file holds what the docs
+can't: the plan, the next start, the banks and the log.
 
 ## Current work
 
@@ -33,7 +34,7 @@ Aozora cards above are known to be available.
 | Day | Date | Part | Paragraphs (Aozora, 0-based) | Approx. chars |
 | --- | --- | --- | --- | --- |
 | 1 | 2026-12-09 | 耳無芳一の話（一） | 0–10 | 2,721 |
-| 2 | next run | 耳無芳一の話（二） | 11–32 (ends as the servants drag Hōichi home) | ~2,800 |
+| 2 | next run | 耳無芳一の話（二） | 11–32 (ends with the priest pressing Hōichi to explain) | ~2,800 |
 | 3 | after that | 耳無芳一の話（三） | 33–51 (the sutra, the ears, the ending) | ~2,450 |
 
 The story is about 7,970 characters, so it runs across three days.
@@ -41,8 +42,17 @@ The story is about 7,970 characters, so it runs across three days.
 ## Next start
 
 耳無芳一の話（二）, Aozora paragraph 11: 「芳一は気楽にしているようにと云われ、座蒲団が自分のために備えられているのを知った。」
-Gaiji in this part: paragraph 23 「言い[しんにゅう＋官]れる」 (= 逭れる, いいのがれる), paragraph 28 「錚錚
-[口＋戛][口＋戛]」. Map them in tools/build_mimi1.py's GAIJI table (copy it to build_mimi2.py).
+It ends after paragraph 32 「…説き明かす事を迫った。」. Build it with the repository pipeline
+(`docs/day-format.md`), not `tools/build_mimi1.py`:
+
+```bash
+python3 tools/fetch_aozora.py https://www.aozora.gr.jp/cards/000258/files/42927_15424.html \
+        --start 芳一は気楽にしているようにと云われ --end 芳一は長い間それを語るに躊躇していた -o sources/<date>.txt
+```
+
+Day 3 then starts at 「芳一は長い間それを語るに躊躇していた」 and runs to the end (no `--end`).
+Gaiji in day 2: paragraph 23 「言い[しんにゅう＋官]れる」 (逭, いいのがれる) and paragraph 28 「錚錚[口＋戛][口＋戛]」;
+check that `fetch_aozora.py` turned them into Unicode characters.
 
 ## Paused work
 
@@ -137,13 +147,13 @@ Mentioned in N1 lines but not taught as a point: 〜に相違ない (taught as v
 
 | Date | Day | Part | New words | Grammar | Audio |
 | --- | --- | --- | --- | --- | --- |
-| 2026-12-09 | 怪談 1 | 耳無芳一の話（一）, paras 0–10 | 12 | 〜に外ならない, 〜得る／得ない | no (scripts missing) |
+| 2026-12-09 | 怪談 1 | 耳無芳一の話（一）, paras 0–10 | 12 | 〜に外ならない, 〜得る／得ない | yes (recorded later the same day) |
 | 2026-12-08 | 夢十夜 4 | 第六夜・第七夜 | 12 | 〜までだ, 〜さえ | yes |
 | 2026-12-07 | 夢十夜 3 | 第四夜・第五夜 | 12 | 〜ながら, 〜ずに | yes |
 | 2026-12-06 | 夢十夜 2 | 第二夜・第三夜 | 11 | 〜はずはない, 〜や否や | yes |
 | 2026-12-05 | 夢十夜 1 | 第一夜 | 10 | とうてい〜ない, 〜うちに | yes |
 
-2026-12-09 run notes: the build host's SSH alias was missing and was added. The original docs and
-gen_day2.py / attach_audio.py were not found, so
-the day went out without audio. The page title is now 「怪談 — 朗読と読解」; the publish service
-wrapped index.html in an extra document skeleton (outer doctype and a default style block).
+2026-12-09 notes: the day was first published text-only on an earlier claude.ai reading page, because
+the audio tools were not found. The site then moved to this repository and GitHub Pages. Later that
+day it was recorded (13 reading fixes, see `claude/japanese-reading-audio.md`), and the second voice
+became VOICEVOX:青山龍星 (`ryusei`) for all five days. Every day now has a picture in `art.json`.
