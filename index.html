@@ -63,6 +63,11 @@ a{color:var(--ai)}
 
 /* lessons: cards like the Education page */
 .lab{font-family:var(--serif);font-size:20px;margin:0 0 8px}
+.works{display:grid;gap:14px}
+.wgrp{border-top:1px solid var(--line);padding-top:10px}
+.wh{margin:0 0 8px;font-size:15px;font-weight:600;font-family:var(--jpui);display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px}
+.wh .e{font-family:var(--sans);font-size:12px;font-weight:400;color:var(--muted)}
+.wh .c{margin-left:auto;font-family:var(--sans);font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
 .days{display:flex;gap:10px;overflow-x:auto;padding:2px 2px 10px;scroll-snap-type:x mandatory}
 .dayb{flex:none;scroll-snap-align:start;text-align:left;background:var(--sheet);border:1px solid var(--line);border-bottom:3px solid var(--line);border-radius:2px;padding:8px 14px;min-height:56px;font-size:14px;line-height:1.35;font-family:var(--jpui)}
 .dayb small{display:block;font-family:var(--sans);font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
@@ -235,12 +240,12 @@ ruby rt{font-family:var(--jpui);font-size:.5em;color:var(--muted)}
 <div class="pagehead">
   <div class="ey" id="ey"></div>
   <h1 id="ttl">朗読と読解</h1>
-  <p id="sub">Daily readings from Japanese classics. Tap any sentence to hear it read aloud from there.</p>
+  <p id="sub">Readings from Japanese classics, arranged by work and part. Tap any sentence to hear it read aloud from there.</p>
 </div>
 
 <div class="col">
 <h2 class="lab">Lessons</h2>
-<nav class="days" id="days" aria-label="Lessons"></nav>
+<nav class="works" id="days" aria-label="Lessons by work"></nav>
 
 <ul class="steps" aria-label="Steps">
   <li><a href="#h-hajime"><span class="num">0</span>はじめに · Before you read</a></li>
@@ -313,7 +318,7 @@ const esc = t => String(t).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>'
 /* ruby markup in day files is limited to <ruby>, <rt>; everything else is escaped */
 const rb = t => esc(t).replace(/&lt;(\/?)(ruby|rt)&gt;/g,'<$1$2>');
 const VN = {gongitsune:'語り（やわらか・女声）',ryusei:'語り（男声・青山龍星）',tebukuro:'語り（落ち着き）',alpha:'標準',nezumi:'明るめ'};
-let D=null, date='', voice='gongitsune', order=[];
+let D=null, date='', voice='gongitsune', order=[], LES={};
 
 /* Narration: one mp3 per voice per day. The page plays audio/<date>/<voice>.mp3 from this site (GitHub Pages serves it
    with byte ranges, so seeking is instant). audio.json may also list a Google Drive copy; it is tried only if the local file fails. */
@@ -327,16 +332,35 @@ async function init(){
   try{ART=await getJSON('art.json');}catch(e){ART=null;}
   try{WK=await getJSON('works.json');}catch(e){WK=null;}
   try{idx=await getJSON('days/index.json');}catch(e){$('passage').innerHTML='<p class="warn">The lesson list could not be loaded.</p>';return;}
+  /* Lessons are grouped by work (in works.json order) and, inside a work, ordered by the parts they cover.
+     The date is only the file name; links use #<work>-<n>. Old #dYYYYMMDD links still open the same lesson. */
+  const wk=e=>(WK&&WK.days&&WK.days[e.date])||{work:'',parts:[]};
+  const wkeys=WK&&WK.works?Object.keys(WK.works):[];
+  const groups=[];
+  idx.forEach(e=>{const k=wk(e).work||'?'; let g=groups.find(x=>x.k===k); if(!g) groups.push(g={k,list:[]}); g.list.push(e);});
+  const rank=k=>{const i=wkeys.indexOf(k); return i<0?1e9:i;};
+  groups.sort((a,b)=>rank(a.k)-rank(b.k));
+  groups.forEach(g=>{
+    const first=e=>Math.min(...(wk(e).parts.length?wk(e).parts:[1e9]));
+    g.list.sort((a,b)=>first(a)-first(b)||(a.date<b.date?-1:1));
+    g.list.forEach((e,i)=>{LES[e.date]={id:g.k+'-'+(i+1),n:i+1,work:g.k};});
+  });
   const want=(location.hash||'').slice(1);
-  const pick=idx.find(d=>'d'+d.date.replace(/-/g,'')===want)||idx[idx.length-1];
-  $('days').innerHTML=idx.map(d=>'<button class="dayb" data-d="'+esc(d.date)+'"><small>Day '+esc(d.day)+' · '+esc(d.date.slice(5).replace('-','/'))+'</small>'+esc(d.label)+'</button>').join('');
-  $('days').addEventListener('click',e=>{const b=e.target.closest('.dayb'); if(b) load(b.dataset.d);});
+  const pick=idx.find(d=>LES[d.date].id===want||'d'+d.date.replace(/-/g,'')===want)||idx[idx.length-1];
+  $('days').innerHTML=groups.map(g=>{
+    const w=WK&&WK.works&&WK.works[g.k];
+    const total=w&&w.parts?w.parts.length:0, read=new Set(); g.list.forEach(e=>wk(e).parts.forEach(i=>read.add(i)));
+    const head=w?'<span class="t">'+esc(w.title)+'</span><span class="e">'+esc(w.author)+' · '+esc(w.en)+'</span>'+(total?'<span class="c">'+read.size+' / '+total+' read</span>':''):'<span class="t">'+esc(g.k)+'</span>';
+    return '<section class="wgrp" aria-label="'+esc(w?w.title:g.k)+'"><h3 class="wh">'+head+'</h3><div class="days">'+
+      g.list.map(e=>{const lab=w&&e.label.indexOf(w.title)===0?e.label.slice(w.title.length).trim():e.label;
+        return '<button class="dayb" data-d="'+esc(e.date)+'"><small>Lesson '+LES[e.date].n+'</small>'+esc(lab)+'</button>';}).join('')+'</div></section>';
+  }).join('');
   load(pick.date);
 }
 async function load(d){
   stopAll();
   try{D=await getJSON('days/'+d+'.json');}catch(e){$('passage').innerHTML='<p class="warn">This day could not be loaded.</p>';return;}
-  date=d; try{history.replaceState(null,'','#d'+d.replace(/-/g,''));}catch(e){}
+  date=d; try{history.replaceState(null,'','#'+(LES[d]?LES[d].id:'d'+d.replace(/-/g,'')));}catch(e){}
   document.querySelectorAll('.dayb').forEach(b=>b.setAttribute('aria-current',String(b.dataset.d===d)));
   const cb=document.querySelector('.dayb[aria-current="true"]'); if(cb) cb.scrollIntoView({inline:'center',block:'nearest'});
   render();
@@ -386,7 +410,7 @@ function renderIntro(){
 function syncFold(){let f=false;try{f=localStorage.getItem('intro-folded')==='1';}catch(e){} $('intro').classList.toggle('folded',f); $('fold').textContent=f?'Show all':'Fold'; $('fold').setAttribute('aria-expanded',String(!f));}
 $('fold').addEventListener('click',()=>{const f=!$('intro').classList.contains('folded');try{localStorage.setItem('intro-folded',f?'1':'0');}catch(e){} syncFold();});
 function render(){
-  $('ey').textContent=D.work+' · Day '+D.day+' · '+D.date;
+  $('ey').textContent=D.work+(LES[date]?' · Lesson '+LES[date].n:'');
   $('ttl').textContent=D.part;
   document.title=D.part+' · '+D.work+' · 朗読と読解';
   $('meta').textContent='約'+D.chars+'字 · 青空文庫より';

@@ -2,13 +2,17 @@
 
 ## days/index.json
 
-An array, oldest first. `day` counts days within the current work.
+An array, oldest first. `day` counts days within the current work. Start `label` with the work's `title` from
+`works.json` (夢十夜, 怪談): the lesson list shows it once as the group heading and the rest on the button.
 
 ```json
 [{"date": "2026-12-05", "day": 1, "label": "夢十夜 第一夜"}]
 ```
 
-The page opens the newest day unless the URL has `#dYYYYMMDD`.
+The page groups the lessons by work, in the order of `works` in `works.json`, using each date's `work` in
+`works.json` → `days`. Inside a work, lessons are ordered by the first part they cover (`parts`), then by date, and
+numbered from 1. A lesson's link is `#<work>-<n>`, for example `#kwaidan-2`. The page opens the newest lesson unless
+the URL has such a link; old `#dYYYYMMDD` links still open the same lesson.
 
 ## days/&lt;date&gt;.json
 

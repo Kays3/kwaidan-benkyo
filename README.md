@@ -18,14 +18,23 @@ Each lesson is one long passage (about 2,500–3,000 characters), so a whole wor
 
 ## Lessons so far
 
-| Date | Work | Part | Audio |
+Grouped by work, in reading order. The date is when the lesson was added; it is also the file name under `days/`.
+
+### 夏目漱石『夢十夜』 · 7 of 10 nights read
+
+| Lesson | Part | Audio | Added |
 | --- | --- | --- | --- |
-| 2026-12-05 | 夏目漱石『夢十夜』 | 第一夜 | ✓ |
-| 2026-12-06 | 夏目漱石『夢十夜』 | 第二夜・第三夜 | ✓ |
-| 2026-12-07 | 夏目漱石『夢十夜』 | 第四夜・第五夜 | ✓ |
-| 2026-12-08 | 夏目漱石『夢十夜』 | 第六夜・第七夜 | ✓ |
-| 2026-12-09 | 小泉八雲『怪談』戸川明三訳 | 耳無芳一の話（一） | ✓ |
-| 2026-12-10 | 小泉八雲『怪談』戸川明三訳 | 耳無芳一の話（二） | ✓ |
+| [1](https://kays3.github.io/kwaidan-benkyo/#yume-1) | 第一夜 | ✓ | 2026-12-05 |
+| [2](https://kays3.github.io/kwaidan-benkyo/#yume-2) | 第二夜・第三夜 | ✓ | 2026-12-06 |
+| [3](https://kays3.github.io/kwaidan-benkyo/#yume-3) | 第四夜・第五夜 | ✓ | 2026-12-07 |
+| [4](https://kays3.github.io/kwaidan-benkyo/#yume-4) | 第六夜・第七夜 | ✓ | 2026-12-08 |
+
+### 小泉八雲『怪談』戸川明三訳 · 耳無芳一の話 in progress, 1 of 17 stories
+
+| Lesson | Part | Audio | Added |
+| --- | --- | --- | --- |
+| [1](https://kays3.github.io/kwaidan-benkyo/#kwaidan-1) | 耳無芳一の話（一） | ✓ | 2026-12-09 |
+| [2](https://kays3.github.io/kwaidan-benkyo/#kwaidan-2) | 耳無芳一の話（二） | ✓ | 2026-12-10 |
 
 ## How it works
 
