@@ -390,13 +390,15 @@ function renderIntro(){
   const now=new Set(dd.parts||[]);
   const strip='<ol class="strip">'+w.parts.map((p,i)=>'<li class="'+(now.has(i)?'now':done.has(i)?'done':'')+'">'+esc(p)+'</li>').join('')+'</ol>';
   // two-sided timeline: Sōseki on the left, Hearn on the right
-  let tl='<div class="tl" role="list" aria-label="Timeline"><div class="hd l">夏目漱石 · 夢十夜</div><div></div><div class="hd">小泉八雲 · 怪談</div>', prev=null;
-  WK.timeline.forEach(e=>{
+  const pair=dd.work==='yume'||dd.work==='kwaidan';
+  let tl='<div class="tl" role="list" aria-label="Timeline">'+(pair?'<div class="hd l">夏目漱石 · 夢十夜</div><div></div><div class="hd">小泉八雲 · 怪談</div>':'<div class="hd l"></div><div></div><div class="hd">'+esc(w.author)+' · '+esc(w.title)+'</div>'), prev=null;
+  // other works: one column, only that work's events and the era markers
+  WK.timeline.filter(e=>pair?['','yume','kwaidan','both'].includes(e.w||''):(!e.w||e.w===dd.work)).forEach(e=>{
     if(prev&&e.y-prev>200) tl+='<div class="gap"><span>… '+(Math.round((e.y-prev)/100)*100)+' years …</span></div>';
     prev=e.y;
     if(!e.w){tl+='<div class="era" role="listitem"><span>'+e.y+' · '+esc(e.jp)+' · '+esc(e.t)+'</span></div>';return;}
     const on=e.w===dd.work||e.w==='both', txt='<span class="jp">'+esc(e.jp)+'</span>'+esc(e.t);
-    const L=e.w==='yume'||e.w==='both', R=e.w==='kwaidan'||e.w==='both';
+    const L=pair&&(e.w==='yume'||e.w==='both'), R=!pair||e.w==='kwaidan'||e.w==='both';
     tl+='<div class="ev l'+(on?' on':'')+'" role="listitem">'+(L?txt:'')+'</div><div class="yr'+(e.w==='both'?' both':on?' on':'')+'">'+e.y+'</div><div class="ev'+(on?' on':'')+'">'+(R&&e.w!=='both'?txt:'')+'</div>';
   });
   tl+='</div>';
@@ -411,7 +413,7 @@ function renderIntro(){
     '</div>'+
     '<div class="info">'+
       '<div><h3>Where today’s reading sits · '+esc(w.parts_label)+'</h3>'+strip+'<p class="legend">Filled: today · dashed: earlier lessons</p></div>'+
-      '<div><h3>Two writers, one timeline</h3>'+tl+'<p class="legend">Their careers crossed in 1903, when Sōseki took over Hearn’s English literature lectures at Tokyo Imperial University.</p></div>'+
+      (pair?'<div><h3>Two writers, one timeline</h3>'+tl+'<p class="legend">Their careers crossed in 1903, when Sōseki took over Hearn’s English literature lectures at Tokyo Imperial University.</p></div>':'<div><h3>Timeline</h3>'+tl+'</div>')+
     '</div>';
 }
 function syncFold(){let f=false;try{f=localStorage.getItem('intro-folded')==='1';}catch(e){} $('intro').classList.toggle('folded',f); $('fold').textContent=f?'Show all':'Fold'; $('fold').setAttribute('aria-expanded',String(!f));}

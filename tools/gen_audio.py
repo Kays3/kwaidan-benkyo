@@ -63,7 +63,7 @@ for p in day['paras']:
         add(clip(s['say'], 0.88, 0.3))
         print(a.voice, 'sentence', len(times), '/', n, flush=True)
 for w in day['vocab']:
-    add(clip(w[1].split('／')[0], 0.9, 0.1), 0.3)
+    add(clip(w[4] if len(w) > 4 else w[1].split('／')[0], 0.9, 0.1), 0.3)
 for g in day['grammar']:
     add(clip(g['ex'][0], 0.9, 0.1), 0.3)
 mp3 = os.path.join(outdir, a.voice + '.mp3')

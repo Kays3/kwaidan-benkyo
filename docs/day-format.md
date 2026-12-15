@@ -30,7 +30,7 @@ the URL has such a link; old `#dYYYYMMDD` links still open the same lesson.
 | `say` | the text the voice reads (see the rules below) |
 | `en` | English translation of the whole paragraph |
 | `notes` | old spellings, 旧仮名, 当て字, dialect, historical words |
-| `vocab` | `[[word, reading, meaning, modern everyday equivalent]]`; alternative readings split by `／` (the first one is recorded) |
+| `vocab` | `[[word, reading, meaning, modern everyday equivalent]]`; alternative readings split by `／` (the first one is recorded). An optional 5th item is the text to record instead of the reading, for a reading the voices get wrong in kana (`["略称", "りゃくしょう", …, "略称"]`: misaki reads the kana *ryakushi yo u*) |
 | `grammar` | `[{"t": title, "f": form, "n": note quoting the passage, "ex": [modern example, English]}]` |
 | `n1` | optional line linking the day's grammar to JLPT N1 question patterns |
 | `quiz` | `[{"q": question, "o": [correct, wrong, wrong, wrong], "x": explanation}]`; the page shuffles the options |
@@ -71,7 +71,7 @@ Check every line with `tools/check_readings.py` before recording. Typical proble
 Step 0 of the reader comes from `works.json`, not from the day file:
 
 - `works.<id>`: title, reading, English title, author, a facts table, and three short paragraphs: `about`, `author_note`, `context`. `parts` lists the work's chapters for the "where today's reading sits" strip.
-- `timeline`: the shared timeline. `w` is `yume`, `kwaidan`, `both`, or empty for an era marker.
+- `timeline`: the shared timeline. `w` is a work id, `both` (Sōseki and Hearn), or empty for an era marker. 夢十夜 and 怪談 share a two-column timeline; any other work gets one column with only its own events and the era markers.
 - `days.<date>`: `work` (an id above), `parts` (indexes into that work's `parts`), `cue`, one short line (under about 60 characters) naming the passage's main images, shown on the lesson card, and `today`, a two- or three-sentence summary of the day's passage.
 
 Add a `days` entry for every new day. If it is missing, the reader hides step 0 for that day.
