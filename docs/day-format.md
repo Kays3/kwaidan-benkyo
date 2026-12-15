@@ -39,7 +39,7 @@ the URL has such a link; old `#dYYYYMMDD` links still open the same lesson.
 | `luck` | optional closing line |
 
 A day without `audio` is shown as text only; the player says the audio is missing. Each day also has a picture:
-`art/<date>.jpg` and an entry in `art.json` (`src`, `title`, `artist`, `credit`, `license`, `link` are required;
+`art/<date>.jpg`, a 240 px copy in `art/thumb/<date>.jpg` for the lesson card (`sips -Z 240 art/<date>.jpg --out art/thumb/<date>.jpg`), and an entry in `art.json` (`src`, `title`, `artist`, `credit`, `license`, `link` are required;
 every day so far also has `date`, `medium`, `alt` and `why`), public domain or CC0 only. `tools/validate.py` checks the entry and the file.
 
 ## From Aozora text to `h`
@@ -72,6 +72,6 @@ Step 0 of the reader comes from `works.json`, not from the day file:
 
 - `works.<id>`: title, reading, English title, author, a facts table, and three short paragraphs: `about`, `author_note`, `context`. `parts` lists the work's chapters for the "where today's reading sits" strip.
 - `timeline`: the shared timeline. `w` is `yume`, `kwaidan`, `both`, or empty for an era marker.
-- `days.<date>`: `work` (an id above), `parts` (indexes into that work's `parts`), and `today`, a two- or three-sentence summary of the day's passage.
+- `days.<date>`: `work` (an id above), `parts` (indexes into that work's `parts`), `cue`, one short line (under about 60 characters) naming the passage's main images, shown on the lesson card, and `today`, a two- or three-sentence summary of the day's passage.
 
 Add a `days` entry for every new day. If it is missing, the reader hides step 0 for that day.

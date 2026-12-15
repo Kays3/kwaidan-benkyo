@@ -70,6 +70,10 @@ a{color:var(--ai)}
 .wh .c{margin-left:auto;font-family:var(--sans);font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
 .days{display:flex;gap:10px;overflow-x:auto;padding:2px 2px 10px;scroll-snap-type:x mandatory}
 .dayb{flex:none;scroll-snap-align:start;text-align:left;background:var(--sheet);border:1px solid var(--line);border-bottom:3px solid var(--line);border-radius:2px;padding:8px 14px;min-height:56px;font-size:14px;line-height:1.35;font-family:var(--jpui)}
+.dayb.has-cue{display:grid;grid-template-columns:56px 1fr;gap:4px 12px;align-items:center;max-width:300px;padding:8px 14px 8px 8px}
+.dayb .th{grid-row:1/4;width:56px;height:56px;object-fit:cover;border-radius:2px;background:var(--line);filter:sepia(.15)}
+.dayb .pt{display:block}
+.dayb .cue{display:block;font-family:var(--sans);font-size:12px;line-height:1.35;color:var(--muted)}
 .dayb small{display:block;font-family:var(--sans);font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
 .dayb:hover{border-bottom-color:var(--ai)}
 .dayb[aria-current="true"]{border-color:var(--ai);border-bottom-color:var(--ai);background:var(--ai-soft)}
@@ -353,8 +357,11 @@ async function init(){
     const head=w?'<span class="t">'+esc(w.title)+'</span><span class="e">'+esc(w.author)+' · '+esc(w.en)+'</span>'+(total?'<span class="c">'+read.size+' / '+total+' read</span>':''):'<span class="t">'+esc(g.k)+'</span>';
     return '<section class="wgrp" aria-label="'+esc(w?w.title:g.k)+'"><h3 class="wh">'+head+'</h3><div class="days">'+
       g.list.map(e=>{const lab=w&&e.label.indexOf(w.title)===0?e.label.slice(w.title.length).trim():e.label;
-        return '<button class="dayb" data-d="'+esc(e.date)+'"><small>Lesson '+LES[e.date].n+'</small>'+esc(lab)+'</button>';}).join('')+'</div></section>';
+        const cue=wk(e).cue||'', pic=ART&&ART.files&&ART.files[e.date]?'art/thumb/'+e.date+'.jpg':'';
+        return '<button class="dayb'+(cue||pic?' has-cue':'')+'" data-d="'+esc(e.date)+'">'+(pic?'<img class="th" src="'+esc(pic)+'" alt="" loading="lazy" width="56" height="56">':'')+
+          '<small>Lesson '+LES[e.date].n+'</small><span class="pt">'+esc(lab)+'</span>'+(cue?'<span class="cue">'+esc(cue)+'</span>':'')+'</button>';}).join('')+'</div></section>';
   }).join('');
+  $('days').addEventListener('click',e=>{const b=e.target.closest('.dayb'); if(b) load(b.dataset.d);});
   load(pick.date);
 }
 async function load(d){

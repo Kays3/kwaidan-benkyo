@@ -10,6 +10,7 @@ aj = os.path.join(site, 'audio.json')
 DRIVE = json.load(open(aj, encoding='utf-8')).get('files', {}) if os.path.exists(aj) else {}
 arj = os.path.join(site, 'art.json')
 ART = json.load(open(arj, encoding='utf-8')).get('files', {}) if os.path.exists(arj) else {}
+wj = os.path.join(site, 'works.json'); WK = json.load(open(wj, encoding='utf-8')) if os.path.exists(wj) else {}
 def err(m): bad.append(m)
 idx = json.load(open(os.path.join(site, 'days', 'index.json'), encoding='utf-8'))
 for e in idx:
@@ -45,5 +46,10 @@ for e in idx:
         for k in ('src', 'title', 'artist', 'credit', 'license', 'link'):
             if not a.get(k): err(f'{e["date"]}: art.json entry has no "{k}"')
         if a.get('src') and not os.path.exists(os.path.join(site, a['src'])): err(f'{e["date"]}: {a["src"]} is missing')
+        th = os.path.join('art', 'thumb', e['date'] + '.jpg')
+        if not os.path.exists(os.path.join(site, th)): err(f'{e["date"]}: {th} is missing (the lesson list shows it; make it from the picture, 240 px)')
+    wd = (WK.get('days') or {}).get(e['date'])
+    if not wd: err(f'{e["date"]}: no entry in works.json "days"')
+    elif not wd.get('cue'): err(f'{e["date"]}: works.json day has no "cue" (one short line for the lesson list)')
 print('\n'.join(bad) if bad else f'ok: {len(idx)} days')
 sys.exit(1 if bad else 0)
