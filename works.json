@@ -40,6 +40,27 @@
       "context": "The first story looks back to 1185, when the Heike (Taira) clan was destroyed by the Genji (Minamoto) in the sea battle of Dan-no-ura, at the Straits of Shimonoseki; the child emperor Antoku drowned with them. For centuries blind biwa players (琵琶法師) recited this war as 『平家物語』. Hōichi is one of them, living at Amidaji temple in Akamagaseki; Akama Shrine stands on that site today.",
       "parts_label": "怪談の十七話",
       "parts": ["耳無芳一の話", "おしどり", "お貞の話", "乳母桜", "策略", "鏡と鐘", "食人鬼", "むじな", "ろくろ首", "葬られたる秘密", "雪女", "青柳の話", "十六桜", "安芸之介の夢", "力ばか", "日まわり", "蓬莱"]
+    },
+    "hawaii": {
+      "title": "百日物語",
+      "yomi": "ひゃくにちものがたり",
+      "en": "A Hundred Days' Tales: three pieces on Hawaii",
+      "author": "中谷宇吉郎",
+      "author_yomi": "なかや うきちろう",
+      "author_en": "Nakaya Ukichirō (1900–1962)",
+      "facts": [
+        ["書いた人", "中谷宇吉郎 · physicist, Hokkaido Imperial University; studied snow crystals"],
+        ["発表", "西日本新聞, September 1955; collected in 『百日物語』, 文藝春秋新社, May 1956"],
+        ["形", "three short essays: ハワイの色, ハワイの雪, ホノルル (about 1,050 characters each)"],
+        ["時代", "昭和30年, ten years after the war; Hawaii was a US territory, not yet a state (1959)"],
+        ["ここの本文", "青空文庫; ハワイの色・ハワイの雪 in modern spelling, ホノルル in old-form kanji"],
+        ["著作権", "public domain in Japan (author died 1962); probably still in copyright in the US"]
+      ],
+      "about": "In 1955 Nakaya wrote a short piece a day for the Nishinippon Shimbun, and the next year they were collected as 『百日物語』. Three of them are about Hawaii, where he stopped on his way to and from the United States. They are not stories but essays: a scientist notices the red soil of the pineapple fields, the snow on Mauna Kea and Mauna Loa, and the postwar growth of Honolulu, and each time asks what lies behind what he sees.",
+      "author_note": "Nakaya was born in 1900 in Katayamazu, Ishikawa, studied physics at Tokyo Imperial University under Terada Torahiko, and from 1930 taught at Hokkaido Imperial University in Sapporo. In 1936 he grew the first artificial snow crystals in a cold room there, and he classified natural snow crystals by the temperature and humidity in which they form. He wrote many essays for general readers; his best-known line is 「雪は天から送られた手紙である」. In the 1950s he also worked on snow and ice for US research bodies, including in Greenland. He died in 1962.",
+      "context": "In the 1950s cloud physics was a young field: how a raindrop or a snowflake starts from a speck of dust or salt in the air (a condensation nucleus) was being measured for the first time, and Hawaii, far from any continent, was a natural place to measure clean air. In 1956, a year after these essays, the US Weather Bureau opened an observatory on Mauna Loa; from 1958 Charles Keeling's carbon dioxide record has been kept there.",
+      "parts_label": "ハワイの三篇",
+      "parts": ["ハワイの色", "ハワイの雪", "ホノルル"]
     }
   },
   "timeline": [
@@ -50,11 +71,17 @@
     {"y": 1868, "t": "Meiji era begins", "jp": "明治元年", "w": ""},
     {"y": 1890, "t": "Hearn arrives in Japan", "jp": "ハーン 来日", "w": "kwaidan"},
     {"y": 1900, "t": "Sōseki to London", "jp": "漱石 ロンドンへ", "w": "yume"},
+    {"y": 1900, "t": "Nakaya born, Ishikawa", "jp": "中谷宇吉郎 誕生", "w": "hawaii"},
     {"y": 1903, "t": "Sōseki takes over Hearn's lectures", "jp": "東大で八雲の後任に", "w": "both"},
     {"y": 1904, "t": "Kwaidan published; Hearn dies", "jp": "『怪談』刊行・八雲 没", "w": "kwaidan"},
     {"y": 1908, "t": "Ten Nights of Dreams serialised", "jp": "『夢十夜』連載", "w": "yume"},
     {"y": 1916, "t": "Sōseki dies, 9 December", "jp": "漱石 没", "w": "yume"},
-    {"y": 1937, "t": "Togawa translation, edition used here", "jp": "戸川訳 全集版", "w": "kwaidan"}
+    {"y": 1936, "t": "First artificial snow crystal, Sapporo", "jp": "人工雪 成功", "w": "hawaii"},
+    {"y": 1937, "t": "Togawa translation, edition used here", "jp": "戸川訳 全集版", "w": "kwaidan"},
+    {"y": 1941, "t": "Attack on Pearl Harbor", "jp": "真珠湾攻撃", "w": "hawaii"},
+    {"y": 1955, "t": "Hawaii essays in the Nishinippon Shimbun", "jp": "ハワイの随筆 連載", "w": "hawaii"},
+    {"y": 1956, "t": "Mauna Loa Observatory opens", "jp": "マウナ・ロア観測所", "w": "hawaii"},
+    {"y": 1962, "t": "Nakaya dies", "jp": "中谷宇吉郎 没", "w": "hawaii"}
   ],
   "days": {
     "2026-12-05": {"work": "yume", "parts": [0], "cue": "A pearl shell, a fallen star, a hundred years", "today": "The whole First Night. A woman says calmly that she is about to die and asks the dreamer to bury her with a pearl shell, mark the grave with a fallen star, and wait a hundred years. Watch how time is counted: by red suns rising and setting."},
@@ -62,6 +89,7 @@
     "2026-12-07": {"work": "yume", "parts": [3, 4], "cue": "A towel that will turn into a snake; a cock crows too early", "today": "Fourth Night: a strange old man at a teahouse promises children that his towel will turn into a snake, and walks into the river. Fifth Night: in the age of the gods, a captured warrior waits for his lover to ride to him before the cock crows."},
     "2026-12-08": {"work": "yume", "parts": [5, 6], "cue": "Unkei carves guardian kings; a ship with no harbour", "today": "Sixth Night: Unkei carves guardian kings at a temple gate in Meiji Tokyo while onlookers chatter, and the dreamer learns what carving is. Seventh Night: a steamship heads west with no known destination, and the bored dreamer jumps."},
     "2026-12-09": {"work": "kwaidan", "parts": [0], "cue": "A blind biwa player is summoned at night", "today": "The opening of 'Mimi-nashi-Hōichi'. Hearn sets the scene at Dan-no-ura and introduces Hōichi, a blind biwa player famed for reciting the Heike war. One summer night, alone at the temple, he is summoned by a samurai voice to perform for a lord of high rank."},
-    "2026-12-10": {"work": "kwaidan", "parts": [0], "cue": "The unseen court weeps; Hōichi is followed in the rain", "today": "Hōichi recites the battle of Dan-no-ura for the unseen court, which weeps aloud, and is asked to come back every night for six nights and tell no one. The priest notices his absences and has the servants follow him. On a rainy night they find him alone in the Amidaji cemetery, playing before Emperor Antoku's tomb among ghost fires, and carry him home."}
+    "2026-12-10": {"work": "kwaidan", "parts": [0], "cue": "The unseen court weeps; Hōichi is followed in the rain", "today": "Hōichi recites the battle of Dan-no-ura for the unseen court, which weeps aloud, and is asked to come back every night for six nights and tell no one. The priest notices his absences and has the servants follow him. On a rainy night they find him alone in the Amidaji cemetery, playing before Emperor Antoku's tomb among ghost fires, and carry him home."},
+    "2026-12-16": {"work": "hawaii", "parts": [0, 1], "cue": "Red soil, crimson flowers, snow without steam", "today": "Two short essays from 1955. In the first, Nakaya is struck by the red soil of the pineapple fields and the glowing crimson flowers, and wonders whether Hawaii's very clean air has something to do with their colour. In the second, he explains why it snows on the summits of Mauna Kea and Mauna Loa, why boiling water there gives no visible steam until someone strikes a match, and what the snow that falls in such clean air might look like."}
   }
 }

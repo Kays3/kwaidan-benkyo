@@ -36,6 +36,14 @@ Grouped by work, in reading order. The date is when the lesson was added; it is 
 | [1](https://kays3.github.io/kwaidan-benkyo/#kwaidan-1) | 耳無芳一の話（一） | ✓ | 2026-12-09 |
 | [2](https://kays3.github.io/kwaidan-benkyo/#kwaidan-2) | 耳無芳一の話（二） | ✓ | 2026-12-10 |
 
+### 中谷宇吉郎『百日物語』より · ハワイの三篇, 2 of 3 read
+
+Public domain in Japan only; see [`CONTENT-LICENSE.md`](CONTENT-LICENSE.md).
+
+| Lesson | Part | Audio | Added |
+| --- | --- | --- | --- |
+| [1](https://kays3.github.io/kwaidan-benkyo/#hawaii-1) | ハワイの色・ハワイの雪 | ✓ | 2026-12-16 |
+
 ## How it works
 
 The page is static: `index.html` reads `days/index.json`, then the chosen `days/<date>.json`. Narration is **one mp3 per voice per day** in `audio/<date>/<voice>.mp3`, served by GitHub Pages; the day file stores a `[start, end]` time for every sentence, vocabulary item and grammar example. The player plays the file continuously and highlights the sentence that matches the current playback time, so text and voice stay in step. Nothing is synthesised in the browser.
