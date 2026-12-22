@@ -1,0 +1,719 @@
+{
+ "meta": {
+  "date": "2026-12-24",
+  "day": 1,
+  "work": "坂口安吾『真珠』より (1942)",
+  "part": "ハワイ奇襲の日（抜粋）",
+  "title": "翌日、七時すぎて、目を覚したがその気配に、ガランドウのおかみさんが上つてきて…",
+  "source": "https://www.aozora.gr.jp/cards/001095/files/45872_30602.html",
+  "next": "抜粋はここまで。全文は青空文庫で読める"
+ },
+ "text": "sources/2026-12-24.txt",
+ "fix_base": [],
+ "study": [
+  [
+   "独り合点",
+   "｜独（ひと）り｜合点（がてん）"
+  ],
+  [
+   "明神岳",
+   "｜明神岳（みょうじんがたけ）"
+  ],
+  [
+   "出不精",
+   "｜出不精（でぶしょう）"
+  ],
+  [
+   "靄",
+   "｜靄（もや）"
+  ],
+  [
+   "奉読",
+   "｜奉読（ほうどく）"
+  ],
+  [
+   "謹話",
+   "｜謹話（きんわ）"
+  ],
+  [
+   "親爺",
+   "｜親爺（おやじ）"
+  ],
+  [
+   "躊躇",
+   "｜躊躇（ちゅうちょ）"
+  ],
+  [
+   "鮪",
+   "｜鮪（まぐろ）"
+  ],
+  [
+   "葱",
+   "｜葱（ねぎ）"
+  ],
+  [
+   "焼酒",
+   "｜焼酒（しょうちゅう）"
+  ],
+  [
+   "敢行",
+   "｜敢行（かんこう）"
+  ],
+  [
+   "火焔",
+   "｜火焔（かえん）"
+  ],
+  [
+   "灼熱",
+   "｜灼熱（しゃくねつ）"
+  ],
+  [
+   "盲滅法",
+   "｜盲滅法（めくらめっぽう）"
+  ],
+  [
+   "途絶",
+   "｜途絶（とぜつ）"
+  ],
+  [
+   "撃沈",
+   "｜撃沈（げきちん）"
+  ],
+  [
+   "絶叫",
+   "｜絶叫（ぜっきょう）"
+  ],
+  [
+   "誤認",
+   "｜誤認（ごにん）"
+  ],
+  [
+   "編隊",
+   "｜編隊（へんたい）"
+  ],
+  [
+   "筈",
+   "｜筈（はず）"
+  ],
+  [
+   "生来",
+   "｜生来（せいらい）"
+  ],
+  [
+   "陰影",
+   "｜陰影（いんえい）"
+  ],
+  [
+   "空箱",
+   "｜空箱（あきばこ）"
+  ]
+ ],
+ "keep": [
+  "合点",
+  "出不精",
+  "奉読",
+  "大詔",
+  "謹話",
+  "敢行",
+  "火焔",
+  "灼熱",
+  "途絶",
+  "撃沈",
+  "絶叫",
+  "誤認",
+  "編隊",
+  "生来",
+  "陰影"
+ ],
+ "say_fix": [
+  [
+   "かんすいろう",
+   "カンスイロウ"
+  ],
+  [
+   "ガランドウ",
+   "ガランドー"
+  ],
+  [
+   "国境で",
+   "国境で、"
+  ],
+  [
+   "空気に",
+   "空気に、"
+  ],
+  [
+   "めぬき",
+   "目抜き"
+  ],
+  [
+   "考へ",
+   "考え"
+  ],
+  [
+   "独り合点",
+   "ひとり合点"
+  ],
+  [
+   "午後四時",
+   "午後、よじ、"
+  ],
+  [
+   "七時すぎて",
+   "しちじすぎて"
+  ],
+  [
+   "夜に入り",
+   "夜にいり"
+  ],
+  [
+   "時間月の出",
+   "時間、月の出"
+  ],
+  [
+   "目を覚したが",
+   "目をさましたが、"
+  ],
+  [
+   "上つてきて",
+   "あがってきて"
+  ],
+  [
+   "オヤヂ",
+   "オヤジ"
+  ],
+  [
+   "用足し",
+   "ようたし"
+  ],
+  [
+   "出掛けて行つたよ",
+   "でかけて行ったよ"
+  ],
+  [
+   "出掛けた",
+   "でかけた"
+  ],
+  [
+   "戻つて",
+   "戻って"
+  ],
+  [
+   "それから二の宮",
+   "それから、二宮"
+  ],
+  [
+   "そろそろ二の宮",
+   "そろそろ、二宮"
+  ],
+  [
+   "二の宮",
+   "二宮"
+  ],
+  [
+   "行くさうだから、と言ふが",
+   "行くそうだから、と言うが、"
+  ],
+  [
+   "気取つて",
+   "気取って"
+  ],
+  [
+   "さうかい",
+   "そうかい"
+  ],
+  [
+   "始つたなんて言つてる",
+   "始まったなんて言ってる"
+  ],
+  [
+   "止つてしまふから。……",
+   "止まってしまうから。"
+  ],
+  [
+   "止つてしまふ",
+   "止まってしまう"
+  ],
+  [
+   "有り得なかつた",
+   "ありえなかった"
+  ],
+  [
+   "然し",
+   "しかし"
+  ],
+  [
+   "ラヂオ",
+   "ラジオ"
+  ],
+  [
+   "きこえなかつた",
+   "きこえなかった"
+  ],
+  [
+   "何の物音",
+   "なんの物音"
+  ],
+  [
+   "あつたぐらゐの所だらうと",
+   "あったぐらいのところだろうと、"
+  ],
+  [
+   "三時間余り",
+   "さんじかんあまり"
+  ],
+  [
+   "有り合せ",
+   "ありあわせ"
+  ],
+  [
+   "くつきり",
+   "くっきり"
+  ],
+  [
+   "だつたら",
+   "だったら"
+  ],
+  [
+   "一風呂",
+   "ひとふろ"
+  ],
+  [
+   "であつた",
+   "であった"
+  ],
+  [
+   "少い",
+   "少ない"
+  ],
+  [
+   "行き違ふ",
+   "行きちがう"
+  ],
+  [
+   "剃つて",
+   "そって"
+  ],
+  [
+   "落さうと",
+   "落とそうと"
+  ],
+  [
+   "思つた",
+   "思った"
+  ],
+  [
+   "十分前",
+   "じゅっぷん前"
+  ],
+  [
+   "少なかつた",
+   "少なかった"
+  ],
+  [
+   "いつぱい",
+   "いっぱい"
+  ],
+  [
+   "之も風に",
+   "これも、かぜに、"
+  ],
+  [
+   "はた／＼",
+   "はたはた"
+  ],
+  [
+   "者は僕",
+   "ものは、ぼく"
+  ],
+  [
+   "有る",
+   "ある"
+  ],
+  [
+   "つゞいて",
+   "つづいて"
+  ],
+  [
+   "あつた",
+   "あった"
+  ],
+  [
+   "三十間ばかり向ふ",
+   "さんじゅっけんばかり向こう"
+  ],
+  [
+   "据ゑ",
+   "すえ"
+  ],
+  [
+   "やうに",
+   "ように"
+  ],
+  [
+   "あたつて",
+   "あたって"
+  ],
+  [
+   "あつて",
+   "あって"
+  ],
+  [
+   "始まつて",
+   "始まって"
+  ],
+  [
+   "落ちきつた",
+   "落ちきった"
+  ],
+  [
+   "待つて",
+   "待って"
+  ],
+  [
+   "大威張り",
+   "おおいばり"
+  ],
+  [
+   "オイデ／＼",
+   "おいでおいで"
+  ],
+  [
+   "行つて",
+   "行って"
+  ],
+  [
+   "始めて聞いた",
+   "はじめて聞いた"
+  ],
+  [
+   "主力艦二隻",
+   "主力艦、二隻"
+  ],
+  [
+   "又何隻だか",
+   "また、何隻だか"
+  ],
+  [
+   "言ふ",
+   "言う"
+  ],
+  [
+   "就て",
+   "ついて"
+  ],
+  [
+   "なかつた",
+   "なかった"
+  ],
+  [
+   "いさゝか",
+   "いささか"
+  ],
+  [
+   "言つた",
+   "言った"
+  ],
+  [
+   "持つてゐる",
+   "持っている"
+  ],
+  [
+   "引込んで",
+   "ひっこんで"
+  ],
+  [
+   "敵機",
+   "てっき"
+  ],
+  [
+   "果して",
+   "はたして"
+  ],
+  [
+   "噛りながら",
+   "かじりながら"
+  ],
+  [
+   "街燈",
+   "街灯"
+  ],
+  [
+   "一束",
+   "ひとたば"
+  ],
+  [
+   "持つてきて",
+   "持ってきて"
+  ],
+  [
+   "残つた奴",
+   "残ったやつ"
+  ],
+  [
+   "いゝだ",
+   "いいだ"
+  ],
+  [
+   "酔つて",
+   "よって"
+  ],
+  [
+   "月の出二分",
+   "つきの出、にふん"
+  ],
+  [
+   "九時一分",
+   "九時いっぷん"
+  ],
+  [
+   "三十一分",
+   "さんじゅういっぷん"
+  ],
+  [
+   "十一分",
+   "じゅういっぷん"
+  ],
+  [
+   "十四分",
+   "じゅうよんぷん"
+  ],
+  [
+   "幾たりか",
+   "いくたりか"
+  ],
+  [
+   "起し",
+   "おこし"
+  ],
+  [
+   "認めた",
+   "みとめた"
+  ],
+  [
+   "遂に",
+   "ついに"
+  ],
+  [
+   "一艇",
+   "いってい"
+  ],
+  [
+   "やうな",
+   "ような"
+  ],
+  [
+   "であらう",
+   "であろう"
+  ],
+  [
+   "ゐ",
+   "い"
+  ],
+  [
+   "僕",
+   "ぼく"
+  ],
+  [
+   "（中略）",
+   "中略。"
+  ]
+ ],
+ "say_after": [
+  [
+   "はこ根",
+   "箱根"
+  ]
+ ],
+ "en": [
+  "The next morning I woke after seven, and Garandō's wife, hearing me stir, came upstairs. The old man had gone off early on an errand to the Kansuirō inn in Hakone, she said, but he'd be back by noon. After that he was going to Ninomiya. \"He went off in your suit, putting on airs.\" Did he, now. \"They're saying a war's started or something, but our radio goes dead in the daytime…\"",
+  "In the streets of Tokyo such a strange thing could not have happened. But in Odawara, where many radios go dead in the daytime, not a sound reached the upstairs room behind Garandō's workshop. His wife had reported it quite flatly, and judging from the news of the past few days I jumped to the conclusion that it was probably some skirmish on the Thai border, and went on reading whatever book was at hand for more than three hours. There was a slightly cold wind, but the sky was clear. From the west window Mount Myōjin stood out sharply. If Garandō was going to the Kansuirō, I thought, I should have gone along and had a bath. I know someone there, too. I am a stay-at-home by nature, but on a fine day in Odawara I find myself wanting to walk towards the hills. Probably there is little haze in the air around here. Light and shade are extremely sharp: the roads shine, and the shadows are vividly black.",
+  "I did not want to miss Garandō, so I gave up the bath in Hakone, but I thought I would at least get a shave and rid myself of the traveller's gloom. It was ten minutes to noon when I went out. This was Odawara's main shopping street, yet few people were about. National flags fluttered from every house. On a utility pole at the corner a newspaper bulletin had been pasted up; in the full bright sunshine it too flapped in the wind. WAR DECLARED ON AMERICA AND BRITAIN — there was no one around, and I was the only one reading it.",
+  "I looked for a barber's with a radio. There would be news before long. I was the only customer. While my whiskers were being shaved, the Imperial Rescript was read out, followed by an address from Prime Minister Tōjō. Tears ran down my face. A time had come that needed no words. If necessary, my life too must be offered up. Not one enemy soldier must be allowed onto our soil.",
+  "When I got back to Garandō's shop, there was a big man some fifty metres down the road, sitting on an empty sweets box as grandly as if the street were his own garden. It was Garandō. He was beckoning to me. I went over, and the sweet shop had a radio, and the war news was just beginning. That was when I first heard of the surprise attack on Hawaii. The news at the time said that two capital ships had been sunk and some number of others badly damaged, but about you there was as yet no report at all. I felt a little hampered by the Japanese temperament, which cannot shout banzai without hesitation at such a moment. Garandō, though he had gone out of his way to beckon me over, looked as unconcerned as if he had not even heard the news. He made some joke to the sweet-shop man and then said, well, shall we be off to Ninomiya, I've phoned the fishmonger.",
+  "(Passage omitted)",
+  "I was sure there would be an air raid. The enemy is a country that builds large aircraft it can boast of to the world. It has bases on every side. Having been hit in Hawaii, it would hardly sit still. Probably a formation of enemy planes was flying over the Pacific at this moment. Would I really be able to get back to Tokyo? At which railway bridge would the train be stopped? In that case I would simply walk, gnawing on my tuna, I thought. A boy worker in blue overalls was removing the bulbs from the street lamps. Garandō brought a bundle of leeks from somewhere and told me to make a leek-and-tuna hotpot of whatever was left over from the sashimi. Just as night had fully fallen, I parted from Garandō on the platform at Ninomiya. I was drunk on shōchū.",
+  "The eighth of December, 4:31 p.m. When I was drinking shōchū at the fishmonger's in Ninomiya, it was exactly 9:01 p.m. in Hawaii, two minutes after moonrise. Some of you had hidden in the harbour through the daylight hours, calmly waiting for sunset. At last night fell, and the moon rose. You carried out your final attack. A battleship of the Arizona class blew up; flames shot into the sky and red-hot pieces of steel flew high in the air, but in a moment the flames were gone, and at the same time the enemy, mistaking it for an air raid, began firing wildly into the sky. Our own forces, far outside the harbour, saw this.",
+  "At 6:11 p.m. Japan time, some of you were still alive. At that hour a wireless message came from one of your boats, saying that the attack had succeeded. At 7:14 p.m. transmission ceased. In the end not one of your boats came back. There had never been any question of coming back."
+ ],
+ "notes": [
+  "この日の文章は小説「真珠」（『文芸』1942年6月号）からの抜粋。前半は12月8日の朝、小田原でハワイ奇襲のニュースを聞くまで。（中略）のあと、その夜の真珠湾に移る。「あなた方」は、真珠湾に入った特殊潜航艇（二人乗りの小さな潜水艦）の乗組員。",
+  "史実との違い①：参加したのは五隻・十人。九人が死に、酒巻和男少尉はオアフ島の浜で捕虜になった。日本ではその名前が伏せられ、九人だけが「九軍神」として発表されたので、この小説も「九人」と書いている。",
+  "史実との違い②：戦艦アリゾナは、朝の空襲で飛行機の爆弾を受けて爆発した。特殊潜航艇が夜に戦艦を沈めたという話は当時の日本側の発表で、潜航艇の戦果は確認されていない。攻撃によるアメリカ側の死者は、市民68人を含む2,403人。",
+  "戦争中に雑誌に載った文章で、「命も捧げねばならぬ」「敵」などの言い方は当時の空気をそのまま伝えている。その一方で、「戦争が始つたなんて言つてるけど」というおかみさんや、ニュースを聞いても平然としているガランドウなど、ふだんどおりの人々も書かれている。",
+  "旧仮名遣い：ゐ→い（ゐる＝いる）、ふ→う（言ふ＝言う）、つた→った（言つた＝言った）、やう→よう、さう→そう、だらう→だろう、ラヂオ→ラジオ、オヤヂ→オヤジ、据ゑ→据え。音声は今の読み方で読む。",
+  "くり返しの記号：つゞいて＝つづいて、いさゝか＝いささか、いゝ＝いい。「／＼」は縦書きの長い「く」の字の記号で、前の言葉をくり返す（はた／＼＝はたはた、オイデ／＼＝おいでおいで）。",
+  "大詔（たいしょう）＝天皇のことば。ここでは宣戦の詔書。謹話＝つつしんで述べる話。三十間は約55 m。焼酒＝焼酎（しょうちゅう）。目貫＝目抜き（通りの中心）。ナッパ服＝青い作業服。ネギマ＝ねぎとまぐろの鍋。",
+  "時差：当時のハワイは日本より19時間30分おくれていた。日本の12月8日午後4時31分は、ハワイの12月7日午後9時1分。盲滅法（めくらめっぽう）＝めちゃくちゃに。「盲」は差別的とされ、今は「やみくもに」などと言う。"
+ ],
+ "vocab": [
+  [
+   "小競り合い（小競合）",
+   "こぜりあい",
+   "skirmish, minor clash",
+   "小さい争い"
+  ],
+  [
+   "独り合点",
+   "ひとりがてん",
+   "jumping to a conclusion on one's own",
+   "勝手な思い込み",
+   "ひとり合点"
+  ],
+  [
+   "出不精",
+   "でぶしょう",
+   "disinclined to go out, stay-at-home",
+   "外出が嫌いなこと",
+   "出不精"
+  ],
+  [
+   "陰影",
+   "いんえい",
+   "shading, light and shadow",
+   "影・明暗",
+   "陰影"
+  ],
+  [
+   "奇襲",
+   "きしゅう",
+   "surprise attack",
+   "不意打ち",
+   "奇襲"
+  ],
+  [
+   "撃沈する",
+   "げきちんする",
+   "to sink (a ship) by attack",
+   "船を攻撃して沈める",
+   "撃沈する"
+  ],
+  [
+   "絶叫する",
+   "ぜっきょうする",
+   "to scream, to shout at the top of one's voice",
+   "大声で叫ぶ",
+   "絶叫する"
+  ],
+  [
+   "平然",
+   "へいぜん",
+   "calm, unconcerned",
+   "平気な様子",
+   "平然"
+  ],
+  [
+   "編隊",
+   "へんたい",
+   "formation (of aircraft)",
+   "並んで飛ぶ飛行機のグループ",
+   "編隊"
+  ],
+  [
+   "敢行する",
+   "かんこうする",
+   "to carry out boldly, despite danger",
+   "思い切って行う"
+  ],
+  [
+   "誤認する",
+   "ごにんする",
+   "to mistake (A for B)",
+   "間違えて思い込む"
+  ],
+  [
+   "途絶",
+   "とぜつ",
+   "being cut off, ceasing (of contact)",
+   "途切れること",
+   "途絶"
+  ]
+ ],
+ "grammar": [
+  {
+   "t": "〜たりとも",
+   "f": "一＋助数詞＋たりとも、〜ない",
+   "n": "本文「一兵たりとも、敵をわが国土に入れてはならぬ」— 'not even a single'. 最小の数「一」を出して、「まったく〜ない」と強く否定する。演説や決意の文に多い硬い言い方で、会話では「一人も」「一秒も」と言う。",
+   "ex": [
+    "試験が終わるまで、一分たりとも無駄にはできない。",
+    "Until the exam is over, I can't waste even a single minute."
+   ]
+  },
+  {
+   "t": "〜くせに",
+   "f": "普通形（ナ形容詞な／名詞の）＋くせに",
+   "n": "本文「わざわざ僕を呼び寄せたくせに、当の本人はニュースなど聞きもしなかつたやうな平然たる様子である」— 'even though, and yet'. 「〜のに」と似ているが、その人への非難やからかいの気持ちが入る。前と後ろの主語は同じ人。",
+   "ex": [
+    "彼は知っているくせに、何も教えてくれない。",
+    "He knows perfectly well, and yet he won't tell me anything."
+   ]
+  }
+ ],
+ "n1": "N1 では「〜たりとも」のほか、「〜べき（帰るべき筈がなかつた）」「〜ねばならぬ（＝なければならない）」「〜にして（須臾にして＝たちまち）」が読解の硬い文章でよく出る。「〜くせに」は「〜のに」「〜にもかかわらず」との気持ちの違いが問われる。",
+ "quiz": [
+  {
+   "q": "おかみさんの話を聞いて、「僕」は最初、何が起きたと思ったか。",
+   "o": [
+    "タイの国境で小さな争いがあったのだろう",
+    "アメリカとの戦争が始まったのだろう",
+    "小田原が空襲を受けたのだろう",
+    "ラジオがこわれたのだろう"
+   ],
+   "x": "「多分タイ国の国境で小競合があつたぐらゐの所だらうと独り合点をし」。それで三時間余り本を読んでいた。"
+  },
+  {
+   "q": "「僕」がハワイ奇襲作戦のことを初めて聞いたのは、どこか。",
+   "o": [
+    "菓子屋のラジオの前",
+    "床屋のいす",
+    "ガランドウの二階",
+    "二の宮の駅"
+   ],
+   "x": "床屋で聞いたのは大詔と東条首相の話。ハワイの戦況ニュースは、そのあと菓子屋のラジオで聞いた。"
+  },
+  {
+   "q": "敵の軍が対空射撃を始めたのは、なぜだと書かれているか。",
+   "o": [
+    "爆発を空襲だと間違えたから",
+    "月の光で潜水艦が見えたから",
+    "日本の飛行機がまた来たから",
+    "無線の連絡を受けたから"
+   ],
+   "x": "「敵は空襲と誤認して盲滅法の対空射撃を始めてゐた」。誤認＝間違えて思い込むこと。"
+  },
+  {
+   "q": "「そのときは、鮪を噛りながら歩くまでだ」の「〜までだ」の意味は？",
+   "o": [
+    "ほかに方法がなければ、そうするだけだ",
+    "そこに着くまで続ける",
+    "もう歩けない",
+    "歩いてはいけない"
+   ],
+   "x": "〜までだ（第六夜・第七夜の日に既習）。汽車が止まったら歩けばいい、という覚悟。"
+  },
+  {
+   "q": "「爆音」の読みと意味は？",
+   "o": [
+    "ばくおん — 爆発やエンジンの大きな音",
+    "ぼうおん — 音を防ぐこと",
+    "ばくおと — 小さな音",
+    "はつおん — 言葉の音"
+   ],
+   "x": "前回の「ホノルル」で既習。友人が自宅で聞いた「あの爆音」が、この日の攻撃の音。"
+  },
+  {
+   "q": "「冬は家にこもりがちになる」の「〜がち」に最も近いものは？",
+   "o": [
+    "〜することが多い",
+    "〜しなければならない",
+    "〜したことがない",
+    "〜するつもりだ"
+   ],
+   "x": "〜がち（「ホノルル」で既習）＝そうなりやすい、そうすることが多い。"
+  }
+ ],
+ "voices": [
+  "gongitsune",
+  "ryusei"
+ ]
+}

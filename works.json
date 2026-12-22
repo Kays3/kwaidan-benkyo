@@ -62,6 +62,27 @@
       "parts_label": "ハワイの三篇",
       "parts": ["ハワイの色", "ハワイの雪", "ホノルル"]
     },
+    "shinju": {
+      "title": "真珠",
+      "yomi": "しんじゅ",
+      "en": "Pearl: the day of the attack on Pearl Harbor",
+      "author": "坂口安吾",
+      "author_yomi": "さかぐち あんご",
+      "author_en": "Sakaguchi Ango (1906–1955)",
+      "facts": [
+        ["書いた人", "坂口安吾 · novelist and essayist"],
+        ["発表", "『文芸』, June 1942, six months after the attack"],
+        ["形", "a short story addressed to the submarine crews as 「あなた方」; two passages of it are read here"],
+        ["舞台", "Odawara and Ninomiya, near Tokyo, and Pearl Harbor, 8 December 1941 (Japan time)"],
+        ["ここの本文", "青空文庫, old kana spelling (言ふ, ゐる, やうな)"],
+        ["著作権", "public domain in Japan (author died 1955); probably still in copyright in the US"]
+      ],
+      "about": "The narrator spends 8 December 1941 on an ordinary errand: he has gone to Odawara to fetch a padded coat and ends up looking for fish with his friend Garandō, a sign painter. Before and after that day the story speaks to 'you', the crews of the midget submarines that tried to enter Pearl Harbor and did not come back. This lesson takes the morning, when the news reaches Odawara, and the night inside the harbour. The title is the 真珠 of 真珠湾.",
+      "author_note": "Ango was born in Niigata in 1906 and studied Indian philosophy at Tōyō University. He became widely known after the war: the essay 「堕落論」 and the story 「白痴」, both of 1946, made him one of the best-known writers of the occupation years. He also wrote detective stories, historical essays and the tale 「桜の森の満開の下」. He died suddenly in February 1955, aged 48.",
+      "context": "Read this as a wartime text, not as a record. Japanese carrier aircraft attacked Pearl Harbor on the morning of Sunday 7 December 1941, Hawaii time, and 2,403 Americans were killed. Five two-man midget submarines also took part. Nine of the ten men died; the tenth, Sakamaki Kazuo, was captured, and in Japan this was kept secret while the other nine were honoured as war heroes. The story follows the Japanese account of the time, in which a submarine blew up an Arizona-class battleship at night. In fact USS Arizona was destroyed by bombs from aircraft that morning, and no success by the submarines has been confirmed.",
+      "parts_label": "「真珠」の流れ",
+      "parts": ["あなた方へ（死と戦争）", "十二月八日・小田原の朝", "二の宮の墓地と魚屋", "空襲を待つ夕方・真珠湾の夜", "遠足の帰り"]
+    },
     "yabu": {
       "title": "藪の中",
       "yomi": "やぶのなか",
@@ -97,6 +118,7 @@
     {"y": 1900, "t": "Nakaya born, Ishikawa", "jp": "中谷宇吉郎 誕生", "w": "hawaii"},
     {"y": 1903, "t": "Sōseki takes over Hearn's lectures", "jp": "東大で八雲の後任に", "w": "both"},
     {"y": 1904, "t": "Kwaidan published; Hearn dies", "jp": "『怪談』刊行・八雲 没", "w": "kwaidan"},
+    {"y": 1906, "t": "Ango born, Niigata", "jp": "坂口安吾 誕生", "w": "shinju"},
     {"y": 1908, "t": "Ten Nights of Dreams serialised", "jp": "『夢十夜』連載", "w": "yume"},
     {"y": 1916, "t": "Sōseki dies, 9 December", "jp": "漱石 没", "w": "yume"},
     {"y": 1916, "t": "Sōseki praises 「鼻」", "jp": "漱石が「鼻」をほめる", "w": "yabu"},
@@ -105,7 +127,11 @@
     {"y": 1936, "t": "First artificial snow crystal, Sapporo", "jp": "人工雪 成功", "w": "hawaii"},
     {"y": 1937, "t": "Togawa translation, edition used here", "jp": "戸川訳 全集版", "w": "kwaidan"},
     {"y": 1941, "t": "Attack on Pearl Harbor", "jp": "真珠湾攻撃", "w": "hawaii"},
+    {"y": 1941, "t": "Attack on Pearl Harbor", "jp": "真珠湾攻撃", "w": "shinju"},
+    {"y": 1942, "t": "Shinju published in Bungei", "jp": "「真珠」発表", "w": "shinju"},
+    {"y": 1946, "t": "Darakuron and Hakuchi", "jp": "「堕落論」「白痴」", "w": "shinju"},
     {"y": 1950, "t": "Kurosawa's film Rashōmon", "jp": "映画『羅生門』", "w": "yabu"},
+    {"y": 1955, "t": "Ango dies", "jp": "坂口安吾 没", "w": "shinju"},
     {"y": 1955, "t": "Hawaii essays in the Nishinippon Shimbun", "jp": "ハワイの随筆 連載", "w": "hawaii"},
     {"y": 1956, "t": "Mauna Loa Observatory opens", "jp": "マウナ・ロア観測所", "w": "hawaii"},
     {"y": 1962, "t": "Nakaya dies", "jp": "中谷宇吉郎 没", "w": "hawaii"}
@@ -119,6 +145,7 @@
     "2026-12-10": {"work": "kwaidan", "parts": [0], "cue": "The unseen court weeps; Hōichi is followed in the rain", "today": "Hōichi recites the battle of Dan-no-ura for the unseen court, which weeps aloud, and is asked to come back every night for six nights and tell no one. The priest notices his absences and has the servants follow him. On a rainy night they find him alone in the Amidaji cemetery, playing before Emperor Antoku's tomb among ghost fires, and carry him home."},
     "2026-12-16": {"work": "hawaii", "parts": [0, 1], "cue": "Red soil, crimson flowers, snow without steam", "today": "Two short essays from 1955. In the first, Nakaya is struck by the red soil of the pineapple fields and the glowing crimson flowers, and wonders whether Hawaii's very clean air has something to do with their colour. In the second, he explains why it snows on the summits of Mauna Kea and Mauna Loa, why boiling water there gives no visible steam until someone strikes a match, and what the snow that falls in such clean air might look like."},
     "2026-12-22": {"work": "yabu", "parts": [0, 1, 2, 3], "cue": "A body in the grove; a rope, a comb, a missing wife", "today": "Four people answer the police commissioner. A woodcutter found the body in the grove, a priest saw the couple on the road the day before, a constable has caught the robber Tajōmaru with the dead man's bow and horse, and the wife's mother asks where her daughter is. Watch what each person saw and what each only supposes: 〜に違いございません comes back again and again."},
-    "2026-12-23": {"work": "hawaii", "parts": [2], "cue": "Honolulu twenty-five years on, and a quiet Pearl Harbor", "today": "The third essay. On his way home Nakaya stops in Honolulu, which he had last seen twenty-five years before, and finds it transformed by wartime spending and postwar tourism: houses climbing the hills, luxury hotels at Waikiki, yet every beach open to the public. A friend drives him to Pearl Harbor, which looks like a calm lagoon, and the essay ends with the friend's memory of the morning of the attack. The text keeps its old-form kanji (歸, 學, 發, 眞…), so this lesson is also practice in reading them."}
+    "2026-12-23": {"work": "hawaii", "parts": [2], "cue": "Honolulu twenty-five years on, and a quiet Pearl Harbor", "today": "The third essay. On his way home Nakaya stops in Honolulu, which he had last seen twenty-five years before, and finds it transformed by wartime spending and postwar tourism: houses climbing the hills, luxury hotels at Waikiki, yet every beach open to the public. A friend drives him to Pearl Harbor, which looks like a calm lagoon, and the essay ends with the friend's memory of the morning of the attack. The text keeps its old-form kanji (歸, 學, 發, 眞…), so this lesson is also practice in reading them."},
+    "2026-12-24": {"work": "shinju", "parts": [1, 3], "cue": "War news at a barber's; a wireless message, then silence", "today": "Two passages from the story. In the morning the narrator, staying in Odawara, hears that a war has started, thinks it is a border skirmish, and learns the truth from a poster, a barber's radio and a sweet shop. After the cut he waits for an air raid that does not come, while in Pearl Harbor the midget submarines wait for the moon and make their attack. The old kana spelling (ゐる, 言ふ, やうな) is kept on the page; the voices read it in modern pronunciation."}
   }
 }

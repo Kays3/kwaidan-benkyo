@@ -45,6 +45,14 @@ Public domain in Japan only; see [`CONTENT-LICENSE.md`](CONTENT-LICENSE.md).
 | [1](https://kays3.github.io/kwaidan-benkyo/#hawaii-1) | ハワイの色・ハワイの雪 | ✓ | 2026-12-16 |
 | [2](https://kays3.github.io/kwaidan-benkyo/#hawaii-2) | ホノルル | ✓ | 2026-12-23 |
 
+### 坂口安吾『真珠』より · ハワイ奇襲の日, two passages
+
+Public domain in Japan only; see [`CONTENT-LICENSE.md`](CONTENT-LICENSE.md).
+
+| Lesson | Part | Audio | Added |
+| --- | --- | --- | --- |
+| [1](https://kays3.github.io/kwaidan-benkyo/#shinju-1) | ハワイ奇襲の日（抜粋） | ✓ | 2026-12-24 |
+
 ### 芥川龍之介『藪の中』 · 4 of 7 testimonies read
 
 | Lesson | Part | Audio | Added |

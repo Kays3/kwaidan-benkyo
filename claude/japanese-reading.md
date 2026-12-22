@@ -19,6 +19,8 @@ about one death; the first four (木樵り, 旅法師, 放免, 媼) are done. It
 
 中谷宇吉郎『百日物語』より, ハワイの三篇 (ハワイの色, ハワイの雪, ホノルル) is finished: 2026-12-16 and 2026-12-23.
 
+坂口安吾「真珠」 (1942, card 45872): one lesson of two extracts on the Pearl Harbor attack, 2026-12-24, finished as planned.
+
 小泉八雲『怪談』 and 夏目漱石『夢十夜』 are paused part-way; see Paused work.
 
 ## Plan
@@ -30,6 +32,7 @@ about one death; the first four (木樵り, 旅法師, 放免, 媼) are done. It
 | 藪の中 | 3 | after that | 女の懺悔・死霊の物語 | ~3,300 |
 | 百日物語 | 1 | 2026-12-16 | ハワイの色・ハワイの雪 | 2,124 |
 | 百日物語 | 2 | 2026-12-23 | ホノルル (finished) | 1,054 |
+| 真珠 | 1 | 2026-12-24 | ハワイ奇襲の日（two extracts, finished） | 1,838 |
 | 怪談 | 1 | 2026-12-09 | 耳無芳一の話（一）, Aozora paragraphs 0–10 | 2,721 |
 | 怪談 | 2 | 2026-12-10 | 耳無芳一の話（二）, paragraphs 11–32 | 2,896 |
 | 怪談 | 3 | paused | 耳無芳一の話（三）, paragraphs 33–51 (the sutra, the ears, the ending) | ~2,450 |
@@ -191,6 +194,18 @@ the next story (see "Story order" above).
 | いわば | いわば | so to speak, as it were | 2026-12-23 |
 | 潟 | かた | lagoon | 2026-12-23 |
 | 爆音 | ばくおん | roar of an explosion or engine | 2026-12-23 |
+| 小競り合い（小競合） | こぜりあい | skirmish, minor clash | 2026-12-24 |
+| 独り合点 | ひとりがてん | jumping to a conclusion on one's own | 2026-12-24 |
+| 出不精 | でぶしょう | disinclined to go out, stay-at-home | 2026-12-24 |
+| 陰影 | いんえい | shading, light and shadow | 2026-12-24 |
+| 奇襲 | きしゅう | surprise attack | 2026-12-24 |
+| 撃沈する | げきちんする | to sink (a ship) by attack | 2026-12-24 |
+| 絶叫する | ぜっきょうする | to scream, to shout at the top of one's voice | 2026-12-24 |
+| 平然 | へいぜん | calm, unconcerned | 2026-12-24 |
+| 編隊 | へんたい | formation (of aircraft) | 2026-12-24 |
+| 敢行する | かんこうする | to carry out boldly, despite danger | 2026-12-24 |
+| 誤認する | ごにんする | to mistake (A for B) | 2026-12-24 |
+| 途絶 | とぜつ | being cut off, ceasing (of contact) | 2026-12-24 |
 
 Also seen in review questions before 2026-12-05: 無論, 枕元.
 
@@ -216,6 +231,8 @@ Also seen in review questions before 2026-12-05: 無論, 枕元.
 | 〜ばかりか（〜まで／も） | 名詞／普通形（ナ形容詞は「な」）＋ばかりか、〜まで・も | 2026-12-22 |
 | 〜がち（〜勝ち） | Vます形／名詞＋がち | 2026-12-23 |
 | 〜わけである（〜わけだ） | 普通形＋わけだ | 2026-12-23 |
+| 〜たりとも | 一＋助数詞＋たりとも、〜ない | 2026-12-24 |
+| 〜くせに | 普通形（ナ形容詞な／名詞の）＋くせに | 2026-12-24 |
 
 Mentioned in N1 lines but not taught as a point: 〜に相違ない (taught as vocab), 〜とさえ, 〜すら, 定めし〜であろう.
 
@@ -223,6 +240,7 @@ Mentioned in N1 lines but not taught as a point: 〜に相違ない (taught as v
 
 | Date | Day | Part | New words | Grammar | Audio |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-24 | 真珠 1 | ハワイ奇襲の日（抜粋）: 小田原の朝, 真珠湾の夜 | 12 | 〜たりとも, 〜くせに | yes |
 | 2026-12-23 | 百日物語 2 | ホノルル (third Hawaii essay; work finished) | 12 | 〜がち, 〜わけである | yes |
 | 2026-12-22 | 藪の中 1 | 四人の証言（木樵り・旅法師・放免・媼） | 12 | 〜に違いない, 〜ばかりか | yes |
 | 2026-12-16 | 百日物語 1 | ハワイの色・ハワイの雪 | 12 | 〜というよりも, いくら〜ても／でも | yes |
@@ -245,3 +263,7 @@ and a second recording were added later the same day on the Mac. Picture: Waikik
 essay's date than the 1941 Pearl Harbor view first proposed. Both voices were re-recorded after a check of the engine
 readings: 十二月八日 in kana was split as じゅうにが・つようか, so it stays kanji; 陽光の下 is のもと (VOICEVOX read
 した); その後の is そのごの (Kokoro read そのあと); 政廳, 單色, 占有, 隔世, 米本土, 全海岸線 and 紙屑 stay kanji.
+
+2026-12-24 notes: the first text in old kana spelling. `say_fix` turns it into modern spelling; つた/つて, ゐ, やう and the ／＼
+repeat mark each need an entry. The cut between the extracts is a line （中略） in the source file. The notes and
+works.json say where the story follows the wartime account and not the facts.

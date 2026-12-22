@@ -73,7 +73,11 @@ def split_sents(t):
             out.append(buf); buf = ''
     if buf.strip():
         out.append(buf)
-    return [s.strip('　 ') for s in out if s.strip('　 ')]
+    out = [s.strip('　 ') for s in out if s.strip('　 ')]
+    for i in range(len(out) - 1, 0, -1):                    # a trailing …… or ―― belongs to the sentence before it
+        if re.fullmatch(r'[…―—]+', out[i]):
+            out[i - 1] += out.pop(i)
+    return out
 
 def build(L, root):
     lines = [l for l in open(os.path.join(root, L['text']), encoding='utf-8').read().split('\n') if l.strip()]
