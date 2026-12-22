@@ -14,6 +14,36 @@ can't: the plan, the next start, the banks and the log.
 
 ## Current work
 
+芥川龍之介『藪の中』(1922), Aozora card 179 (file 179_15255.html, saved in `sources/aozora/`). Seven statements
+about one death; the first four (木樵り, 旅法師, 放免, 媼) are done. It continues with 多襄丸の白状.
+
+中谷宇吉郎『百日物語』より, ハワイの三篇 (ハワイの色, ハワイの雪, ホノルル) is finished: 2026-12-16 and 2026-12-23.
+
+小泉八雲『怪談』 and 夏目漱石『夢十夜』 are paused part-way; see Paused work.
+
+## Plan
+
+| Work | Day | Date | Part | Approx. chars |
+| --- | --- | --- | --- | --- |
+| 藪の中 | 1 | 2026-12-22 | 四人の証言 | 1,998 |
+| 藪の中 | 2 | next run | 多襄丸の白状 | ~3,100 |
+| 藪の中 | 3 | after that | 女の懺悔・死霊の物語 | ~3,300 |
+| 百日物語 | 1 | 2026-12-16 | ハワイの色・ハワイの雪 | 2,124 |
+| 百日物語 | 2 | 2026-12-23 | ホノルル (finished) | 1,054 |
+| 怪談 | 1 | 2026-12-09 | 耳無芳一の話（一）, Aozora paragraphs 0–10 | 2,721 |
+| 怪談 | 2 | 2026-12-10 | 耳無芳一の話（二）, paragraphs 11–32 | 2,896 |
+| 怪談 | 3 | paused | 耳無芳一の話（三）, paragraphs 33–51 (the sutra, the ears, the ending) | ~2,450 |
+
+## Next start
+
+藪の中, 多襄丸の白状: 「あの男を殺したのはわたしです。」 It runs to 「…どうか極刑に遇わせて下さい。（昂然たる態度）」,
+before the heading 清水寺に来れる女の懺悔 (leave out the × separator line). Both voices need 多襄丸 spelled
+タジョーマル in `say_fix`; see `lessons/2026-12-22.json` for the other fixes.
+
+## Paused work
+
+### 小泉八雲『怪談』
+
 小泉八雲『怪談』, Japanese translation on Aozora Bunko (author page: person258).
 
 - 耳無芳一の話, translated by 戸川明三 (card 42927). Aozora 底本: 小泉八雲全集第八卷 家庭版,
@@ -29,19 +59,7 @@ Story order: the 2026-12-09 run did not fetch the book's table of contents. Befo
 story, confirm the order of 『怪談』 from a source (not from memory) and record it here. Only the eight
 Aozora cards above are known to be available.
 
-## Plan
-
-| Day | Date | Part | Paragraphs (Aozora, 0-based) | Approx. chars |
-| --- | --- | --- | --- | --- |
-| 1 | 2026-12-09 | 耳無芳一の話（一） | 0–10 | 2,721 |
-| 2 | 2026-12-10 | 耳無芳一の話（二） | 11–32 (ends with the priest pressing Hōichi to explain) | 2,896 |
-| 3 | next run | 耳無芳一の話（三） | 33–51 (the sutra, the ears, the ending) | ~2,450 |
-
-The story is about 7,970 characters, so it runs across three days.
-
-## Next start
-
-耳無芳一の話（三）, Aozora paragraph 33: 「芳一は長い間それを語るに躊躇していた。」 It runs to the end of the
+Next start: 耳無芳一の話（三）, Aozora paragraph 33: 「芳一は長い間それを語るに躊躇していた。」 It runs to the end of the
 story (the sutra written on Hōichi's body, the ears, the ending). Build it with the repository pipeline:
 
 ```bash
@@ -54,9 +72,9 @@ build: this translation uses 『』 for speech (drop them with `say_fix`); VOICE
 ヨシカズ, so `say_fix` 芳一→ほういち; the general 女→おんな fix breaks 老女 and 女中頭 (`say_after` /
 `say_fix`); 壇ノ浦, 安徳天皇 and 寺男 read correctly as kanji in both voices, but 処, 供を, その後を, 国中,
 御帰り/御伝え/御考え/御上り need kana. After the story, confirm the order of 『怪談』 from a source before choosing
-the next story (see Current work).
+the next story (see "Story order" above).
 
-## Paused work
+### Other
 
 - 夏目漱石『夢十夜』: 第一夜 to 第七夜 are done (2026-12-05 to 2026-12-08). Resume at 第八夜
   「床屋の敷居を跨いだら、白い着物を着てかたまっていた三四人が…」. (An older note said "paused at
@@ -137,6 +155,30 @@ the next story (see Current work).
 | 無気味（不気味） | ぶきみ | eerie | 2026-12-10 |
 | 容赦 | ようしゃ | pardon, leniency | 2026-12-10 |
 | 説き明かす | ときあかす | to explain fully | 2026-12-10 |
+| 常夏 | とこなつ | everlasting summer | 2026-12-16 |
+| 現出する | げんしゅつする | to bring into being, to produce (a scene) | 2026-12-16 |
+| 対照 | たいしょう | contrast | 2026-12-16 |
+| 享楽する | きょうらくする | to enjoy, to take pleasure in | 2026-12-16 |
+| 著しい | いちじるしい | striking, marked, remarkable | 2026-12-16 |
+| 凝結核 | ぎょうけつかく | condensation nucleus | 2026-12-16 |
+| 清浄 | せいじょう | clean, pure | 2026-12-16 |
+| 汚染 | おせん | pollution, contamination | 2026-12-16 |
+| 略称 | りゃくしょう | abbreviated name | 2026-12-16 |
+| 熔岩 | ようがん | lava | 2026-12-16 |
+| 凝縮する | ぎょうしゅくする | to condense | 2026-12-16 |
+| 道楽 | どうらく | hobby, indulgence, pastime | 2026-12-16 |
+| 死骸 | しがい | dead body, corpse | 2026-12-22 |
+| 隔たる | へだたる | to be distant, to be separated | 2026-12-22 |
+| 人気 | ひとけ | sign of people about (not にんき 'popularity') | 2026-12-22 |
+| 携える | たずさえる | to carry with one | 2026-12-22 |
+| 盗人 | ぬすびと | thief, robber | 2026-12-22 |
+| 因縁 | いんねん | fate, karmic connection | 2026-12-22 |
+| 徘徊する | はいかいする | to prowl, to wander about | 2026-12-22 |
+| 仕業 | しわざ | (someone's) doing, usually something bad | 2026-12-22 |
+| 差出がましい | さしでがましい | forward, presumptuous | 2026-12-22 |
+| 遺恨 | いこん | grudge, lasting resentment | 2026-12-22 |
+| 勝気 | かちき | strong-minded, unyielding | 2026-12-22 |
+| 行方 | ゆくえ | whereabouts | 2026-12-22 |
 | 帰途（歸途） | きと | the way home, return journey | 2026-12-23 |
 | 隔世の感 | かくせいのかん | the feeling of a different age, of how much has changed | 2026-12-23 |
 | 繁昌する | はんじょうする | to flourish, prosper (also 繁盛) | 2026-12-23 |
@@ -168,6 +210,10 @@ Also seen in review questions before 2026-12-05: 無論, 枕元.
 | 〜得る／〜得ない | Vます形＋得る／得ない | 2026-12-09 |
 | 〜に（も）かかわらず（〜に拘らず） | 名詞／普通形＋にもかかわらず | 2026-12-10 |
 | 〜ずにはいられない | Vない形＋ずにはいられない | 2026-12-10 |
+| 〜というよりも（〜というより） | 名詞／普通形＋というより（も） | 2026-12-16 |
+| いくら〜ても／でも | いくら＋動詞・形容詞のて形＋も／名詞・ナ形容詞＋でも | 2026-12-16 |
+| 〜に違いない（〜に違いございません） | 普通形（名詞・ナ形容詞は「だ」なし）＋に違いない | 2026-12-22 |
+| 〜ばかりか（〜まで／も） | 名詞／普通形（ナ形容詞は「な」）＋ばかりか、〜まで・も | 2026-12-22 |
 | 〜がち（〜勝ち） | Vます形／名詞＋がち | 2026-12-23 |
 | 〜わけである（〜わけだ） | 普通形＋わけだ | 2026-12-23 |
 
@@ -178,6 +224,8 @@ Mentioned in N1 lines but not taught as a point: 〜に相違ない (taught as v
 | Date | Day | Part | New words | Grammar | Audio |
 | --- | --- | --- | --- | --- | --- |
 | 2026-12-23 | 百日物語 2 | ホノルル (third Hawaii essay; work finished) | 12 | 〜がち, 〜わけである | yes |
+| 2026-12-22 | 藪の中 1 | 四人の証言（木樵り・旅法師・放免・媼） | 12 | 〜に違いない, 〜ばかりか | yes |
+| 2026-12-16 | 百日物語 1 | ハワイの色・ハワイの雪 | 12 | 〜というよりも, いくら〜ても／でも | yes |
 | 2026-12-10 | 怪談 2 | 耳無芳一の話（二）, paras 11–32 | 12 | 〜にかかわらず, 〜ずにはいられない | yes |
 | 2026-12-09 | 怪談 1 | 耳無芳一の話（一）, paras 0–10 | 12 | 〜に外ならない, 〜得る／得ない | yes (recorded later the same day) |
 | 2026-12-08 | 夢十夜 4 | 第六夜・第七夜 | 12 | 〜までだ, 〜さえ | yes |
@@ -192,5 +240,8 @@ became VOICEVOX:青山龍星 (`ryusei`) for all five days. Every day now has a p
 
 2026-12-23 notes: built in a cloud session on request ("expand Hawaii"). The text keeps Aozora's old-form kanji;
 `say` maps them to modern forms through `say_fix`. Reading fixes needed for one voice only: 丘陵地 and 點在 kept as
-kanji (Kokoro), うんと、かねを and へい地 (VOICEVOX read 金 as キン and 平地 as ヒラチ). No picture: Wikimedia was not
-reachable from the build machine. The 2026-12-16 and 2026-12-22 lessons are not yet in the banks or log above.
+kanji (Kokoro), うんと、かねを and へい地 (VOICEVOX read 金 as キン and 平地 as ヒラチ). The picture
+and a second recording were added later the same day on the Mac. Picture: Waikiki, c. 1956 (U.S. Navy), closer to the
+essay's date than the 1941 Pearl Harbor view first proposed. Both voices were re-recorded after a check of the engine
+readings: 十二月八日 in kana was split as じゅうにが・つようか, so it stays kanji; 陽光の下 is のもと (VOICEVOX read
+した); その後の is そのごの (Kokoro read そのあと); 政廳, 單色, 占有, 隔世, 米本土, 全海岸線 and 紙屑 stay kanji.
