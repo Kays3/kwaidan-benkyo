@@ -1,0 +1,437 @@
+{
+ "meta": {
+  "date": "2026-12-23",
+  "day": 2,
+  "work": "中谷宇吉郎『百日物語』より (1956)",
+  "part": "ホノルル",
+  "title": "歸途、ハワイ大學に一寸用事があったので、ホノルルに立ち寄った…",
+  "source": "https://www.aozora.gr.jp/cards/001569/files/61517_78838.html",
+  "next": "ハワイの三篇はここまで（完）"
+ },
+ "text": "sources/2026-12-23.txt",
+ "fix_base": [],
+ "study": [
+  [
+   "歸途",
+   "｜歸途（きと）"
+  ],
+  [
+   "一寸",
+   "｜一寸（ちょっと）"
+  ],
+  [
+   "隔世",
+   "｜隔世（かくせい）"
+  ],
+  [
+   "繁昌",
+   "｜繁昌（はんじょう）"
+  ],
+  [
+   "丘陵地",
+   "｜丘陵地（きゅうりょうち）"
+  ],
+  [
+   "淡黄",
+   "｜淡黄（たんこう）"
+  ],
+  [
+   "單色",
+   "｜單色（たんしょく）"
+  ],
+  [
+   "點在",
+   "｜點在（てんざい）"
+  ],
+  [
+   "面影",
+   "｜面影（おもかげ）"
+  ],
+  [
+   "豪華",
+   "｜豪華（ごうか）"
+  ],
+  [
+   "政廳",
+   "｜政廳（せいちょう）"
+  ],
+  [
+   "占有",
+   "｜占有（せんゆう）"
+  ],
+  [
+   "因縁",
+   "｜因縁（いんねん）"
+  ],
+  [
+   "眞珠灣",
+   "｜眞珠灣（しんじゅわん）"
+  ],
+  [
+   "潟",
+   "｜潟（かた）"
+  ],
+  [
+   "陽光",
+   "｜陽光（ようこう）"
+  ],
+  [
+   "爆音",
+   "｜爆音（ばくおん）"
+  ],
+  [
+   "一隻",
+   "｜一隻（いっせき）"
+  ],
+  [
+   "渚",
+   "｜渚（なぎさ）"
+  ]
+ ],
+ "keep": [
+  "丘陵地",
+  "點在"
+ ],
+ "say_fix": [
+  [
+   "うんと金を",
+   "うんと、かねを"
+  ],
+  [
+   "平地",
+   "へい地"
+  ],
+  [
+   "何處",
+   "どこ"
+  ],
+  [
+   "十二月八日",
+   "じゅうにがつようか"
+  ],
+  [
+   "二十五年前",
+   "にじゅうごねんまえ"
+  ],
+  [
+   "半日",
+   "はんにち"
+  ],
+  [
+   "はんにち島",
+   "はんにち、島"
+  ],
+  [
+   "大ホテル",
+   "だいホテル"
+  ],
+  [
+   "全海岸線",
+   "ぜんかいがんせん"
+  ],
+  [
+   "大産業",
+   "だいさんぎょう"
+  ],
+  [
+   "米本土",
+   "べいほんど"
+  ],
+  [
+   "金持客",
+   "かねもちきゃく"
+  ],
+  [
+   "紙屑",
+   "かみくず"
+  ],
+  [
+   "さうである",
+   "そうである"
+  ],
+  [
+   "立木",
+   "たちき"
+  ],
+  [
+   "見られ勝ち",
+   "見られがち"
+  ],
+  [
+   "日曜日",
+   "にちようび"
+  ],
+  [
+   "一部",
+   "いちぶ"
+  ],
+  [
+   "「湖面」",
+   "湖面"
+  ],
+  [
+   "僕",
+   "ぼく"
+  ],
+  [
+   "來",
+   "来"
+  ],
+  [
+   "單",
+   "単"
+  ],
+  [
+   "圍",
+   "囲"
+  ],
+  [
+   "學",
+   "学"
+  ],
+  [
+   "寢",
+   "寝"
+  ],
+  [
+   "屬",
+   "属"
+  ],
+  [
+   "廳",
+   "庁"
+  ],
+  [
+   "戰",
+   "戦"
+  ],
+  [
+   "歸",
+   "帰"
+  ],
+  [
+   "氣",
+   "気"
+  ],
+  [
+   "濱",
+   "浜"
+  ],
+  [
+   "灣",
+   "湾"
+  ],
+  [
+   "爭",
+   "争"
+  ],
+  [
+   "發",
+   "発"
+  ],
+  [
+   "眞",
+   "真"
+  ],
+  [
+   "處",
+   "処"
+  ],
+  [
+   "觀",
+   "観"
+  ],
+  [
+   "賣",
+   "売"
+  ],
+  [
+   "點",
+   "点"
+  ]
+ ],
+ "say_after": [],
+ "en": [
+  "Honolulu",
+  "On my way home I had a small errand at the University of Hawaii, so I stopped off in Honolulu.",
+  "I had visited Honolulu twenty-five years ago, but it has grown so remarkably since then that it feels like another age. During the war the government poured money into it as a military base, and since the war it has gone on flourishing as a tourist resort, so its growth has been tremendous.",
+  "It is a small island, and the mountains come close to the sea, so housing land is badly short. The hillsides have been cut into terraces, and houses are packed in all the way up the mountains. But every garden has plenty of trees, and the houses themselves are painted in single colours such as white, pale yellow and brown, many with beautifully coloured roofs too. Since such houses are dotted among the bright green trees, the feeling is less that they spoil the scenery than that a fine hand has improved it.",
+  "Waikiki Beach, too, is lined with splendid hotels and has kept nothing of its old look. Shops selling nothing but luxury goods, apparently aimed at rich American customers, stand in a row all along the seafront. What is pleasant is that the shore is extremely clean: none of the wastepaper or fruit peel you tend to see at bathing beaches is lying about at all.",
+  "I was told that the whole shoreline around this island belongs to the territorial government of Hawaii. So even when a big hotel is built near the shore, the beach right in front of it cannot be the hotel's private property. Anyone can go onto any beach. In other words, the entire coastline is a park. Since one of the great industries now is tourism, the government also puts a great deal of effort into keeping the town clean. The roads, too, are excellent — if anything, better than roads on the American mainland.",
+  "My errand was finished early, so a friend from the University of Hawaii took me for a half-day drive around part of the island. A little way west of the city of Honolulu lies Pearl Harbor, a place so bound up with our past. The entrance to this bay is very narrow, shaped like a canal, so although it is called a bay, it looks just like a lake. There are no waves at all. The mirror-like water and the low, flat grassland beyond it are, however you look at them, a lagoon of the kind often seen on the Hokuriku coast.",
+  "The flat land facing the bay is mostly lawn, and children were playing ball under the brilliant sunshine of everlasting summer. Everything was such a peaceful scene that it was hard even to imagine great warships floating on this \"lake.\" From the road not a single vessel that looked like a warship could be seen.",
+  "On the morning of December 8th, this friend said, he heard that roar of the bombing at his home in Honolulu. \"It was a Sunday morning, so I was asleep,\" he told me."
+ ],
+ "notes": [
+  "1955年9月に「西日本新聞」に載った三篇の三つ目。青空文庫のこの本文は旧字体（舊字）のままで、仮名づかいは新仮名。前の二篇（新字新仮名）と同じ人の文章なので、旧字体に慣れる練習になる。",
+  "旧字体→新字体：歸→帰、學→学、發→発、戰→戦、爭→争、觀→観、點→点、濱→浜、賣→売、氣→気、處→処、來→来、眞→真、灣→湾、廳→庁、單→単、圍→囲、屬→属、寢→寝。N1の読解に旧字体は出ないが、古い本や看板（「學」「濱」など）では今もよく見る。",
+  "一寸（ちょっと）：漢字で書くと「一寸」。「いっすん」（約3センチ）とは読みも意味も違う。何處（どこ）＝何処。出來る＝出来る。ドライヴ＝ドライブ（昔の表記）。",
+  "さうである：この文だけ旧仮名の「さう」（＝そう）。青空文庫は［＃「さうである」はママ］と注記して、底本どおりであることを示している。",
+  "ハワイ政廳（せいちょう）：当時のハワイ準州（Territory of Hawaii）の政府。ハワイが州になるのは1959年。",
+  "十二月八日：真珠湾攻撃は日本時間で1941年12月8日、ハワイ時間では12月7日（日曜日）の朝。友人は「日曜日の朝」と言っているので、ハワイでの体験を日本の日付で書いている。",
+  "因縁の深い眞珠灣：戦争の始まりとなった場所なので「因縁が深い」。潟（かた）は海の一部が砂州などで仕切られた浅い湖。筆者の故郷は北陸（石川県）なので、北陸の潟にたとえている。",
+  "さんさんたる＝燦々（さんさん）たる。日の光が明るく降り注ぐ様子。「〜たる」は「堂々たる」「確固たる」と同じ、書き言葉の形容。"
+ ],
+ "vocab": [
+  [
+   "帰途（歸途）",
+   "きと",
+   "the way home, return journey",
+   "帰り道"
+  ],
+  [
+   "隔世の感",
+   "かくせいのかん",
+   "the feeling of a different age, of how much has changed",
+   "すっかり変わったという感じ"
+  ],
+  [
+   "繁昌する",
+   "はんじょうする",
+   "to flourish, prosper (also 繁盛)",
+   "にぎわう"
+  ],
+  [
+   "丘陵",
+   "きゅうりょう",
+   "hills, rolling hills",
+   "丘"
+  ],
+  [
+   "点在する（點在）",
+   "てんざいする",
+   "to be dotted about",
+   "あちこちにある",
+   "点在する"
+  ],
+  [
+   "面影",
+   "おもかげ",
+   "trace, vestige; look (of the past)",
+   "昔の様子"
+  ],
+  [
+   "豪華",
+   "ごうか",
+   "luxurious, gorgeous",
+   "ぜいたくな"
+  ],
+  [
+   "渚",
+   "なぎさ",
+   "water's edge, beach",
+   "波打ち際"
+  ],
+  [
+   "占有する",
+   "せんゆうする",
+   "to occupy, have exclusive possession of",
+   "ひとりじめする"
+  ],
+  [
+   "いわば",
+   "いわば",
+   "so to speak, as it were",
+   "言ってみれば"
+  ],
+  [
+   "潟",
+   "かた",
+   "lagoon",
+   "海とつながる浅い湖"
+  ],
+  [
+   "爆音",
+   "ばくおん",
+   "roar of an explosion or engine",
+   "大きな爆発の音"
+  ]
+ ],
+ "grammar": [
+  {
+   "t": "〜がち（〜勝ち）",
+   "f": "動詞ます形／名詞＋がち（だ・な・の）",
+   "n": "本文「海水浴場に見られ勝ちな、紙屑や果物の皮など」— 'tend to, be apt to'. よくないことが起こりやすい、そういう傾向がある、という意味。漱石の時代から「勝ち」と漢字で書くこともある。",
+   "ex": [
+    "冬は家にこもりがちになる。",
+    "In winter we tend to stay indoors."
+   ]
+  },
+  {
+   "t": "〜わけである（〜わけだ）",
+   "f": "普通形（ナ形容詞な／名詞の）＋わけだ",
+   "n": "本文「いわば全海岸線は公園になっているわけである」— 'so it follows that, that means'. 前に述べた事実から当然そうなる、と結論を言う。「いわば」「つまり」とよく一緒に使う。",
+   "ex": [
+    "十年住んでいたなら、町に詳しいわけだ。",
+    "If you lived there for ten years, no wonder you know the town well."
+   ]
+  }
+ ],
+ "n1": "N1 では「〜がち」と「〜気味（ぎみ）」「〜っぽい」の違い（がち＝くり返し起こりやすい、気味＝少しその様子がある）がよく問われる。「〜わけだ」は「〜わけではない」「〜わけにはいかない」との区別も定番。本文の「隔世の感がある」「さんさんたる」は読解でそのまま出る書き言葉。",
+ "quiz": [
+  {
+   "q": "ホノルルの家々について、筆者はどう感じたか。",
+   "o": [
+    "風景をこわすより、むしろ美しく手が入ったと感じた",
+    "山の上まで家が建て込んで、風景がこわれたと感じた",
+    "どの家も同じ色で、つまらないと感じた",
+    "二十五年前と少しも変わっていないと感じた"
+   ],
+   "x": "「風景をこわすというよりも、むしろ美しく手がはいったという感じである」。前回の「〜というよりも」がまた出てくる。"
+  },
+  {
+   "q": "大ホテルの前の渚でも、だれでも入れるのはなぜか。",
+   "o": [
+    "島の周りの渚は全部ハワイ政庁のもので、ホテルが占有できないから",
+    "ホテルが客以外にも渚を開いているから",
+    "渚にはホテルを建ててはいけないから",
+    "米本土の法律で、海岸はすべて国立公園だから"
+   ],
+   "x": "「この島の周圍全部の渚は、ハワイ政廳の所屬になっている…ホテルの占有に出來ない」。"
+  },
+  {
+   "q": "筆者が真珠湾を見て「潟」にたとえたのはなぜか。",
+   "o": [
+    "入口が細くて波がなく、湖のように見えたから",
+    "軍艦がたくさん浮かんでいたから",
+    "北陸の海のように波が荒かったから",
+    "芝生で子供たちが遊んでいたから"
+   ],
+   "x": "「入口が非常に細く運河のような形になっているので…まるで湖である。波は全然ない」。"
+  },
+  {
+   "q": "「常夏」の読みと意味は？",
+   "o": [
+    "とこなつ — 一年中夏であること",
+    "じょうか — 夏の盛り",
+    "とこしえ — いつまでも",
+    "つねなつ — 毎年の夏"
+   ],
+   "x": "常夏（とこなつ）。前回「ハワイの色」で既習。今回も「さんさんたる常夏の陽光」と出てくる。"
+  },
+  {
+   "q": "「彼は先生というより、友だちのような人だ」の意味に近いものは？",
+   "o": [
+    "先生と呼ぶより、友だちと呼ぶほうが合っている",
+    "先生でもあり、友だちでもない",
+    "先生なので、友だちにはなれない",
+    "先生と友だちのどちらか分からない"
+   ],
+   "x": "〜というより＝前の言い方より後の言い方のほうが正確だ、という言い直し（前回の文法）。"
+  },
+  {
+   "q": "「犯人はあの男に違いない」の「〜に違いない」に最も近いものは？",
+   "o": [
+    "きっと〜だ",
+    "〜かもしれない",
+    "〜はずがない",
+    "〜とは限らない"
+   ],
+   "x": "〜に違いない＝強く確信している（「藪の中」で既習）。"
+  }
+ ],
+ "voices": [
+  "gongitsune",
+  "ryusei"
+ ]
+}

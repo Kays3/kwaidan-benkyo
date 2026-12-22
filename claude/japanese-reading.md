@@ -137,6 +137,18 @@ the next story (see Current work).
 | 無気味（不気味） | ぶきみ | eerie | 2026-12-10 |
 | 容赦 | ようしゃ | pardon, leniency | 2026-12-10 |
 | 説き明かす | ときあかす | to explain fully | 2026-12-10 |
+| 帰途（歸途） | きと | the way home, return journey | 2026-12-23 |
+| 隔世の感 | かくせいのかん | the feeling of a different age, of how much has changed | 2026-12-23 |
+| 繁昌する | はんじょうする | to flourish, prosper (also 繁盛) | 2026-12-23 |
+| 丘陵 | きゅうりょう | hills, rolling hills | 2026-12-23 |
+| 点在する（點在） | てんざいする | to be dotted about | 2026-12-23 |
+| 面影 | おもかげ | trace, vestige; look (of the past) | 2026-12-23 |
+| 豪華 | ごうか | luxurious, gorgeous | 2026-12-23 |
+| 渚 | なぎさ | water's edge, beach | 2026-12-23 |
+| 占有する | せんゆうする | to occupy, have exclusive possession of | 2026-12-23 |
+| いわば | いわば | so to speak, as it were | 2026-12-23 |
+| 潟 | かた | lagoon | 2026-12-23 |
+| 爆音 | ばくおん | roar of an explosion or engine | 2026-12-23 |
 
 Also seen in review questions before 2026-12-05: 無論, 枕元.
 
@@ -156,6 +168,8 @@ Also seen in review questions before 2026-12-05: 無論, 枕元.
 | 〜得る／〜得ない | Vます形＋得る／得ない | 2026-12-09 |
 | 〜に（も）かかわらず（〜に拘らず） | 名詞／普通形＋にもかかわらず | 2026-12-10 |
 | 〜ずにはいられない | Vない形＋ずにはいられない | 2026-12-10 |
+| 〜がち（〜勝ち） | Vます形／名詞＋がち | 2026-12-23 |
+| 〜わけである（〜わけだ） | 普通形＋わけだ | 2026-12-23 |
 
 Mentioned in N1 lines but not taught as a point: 〜に相違ない (taught as vocab), 〜とさえ, 〜すら, 定めし〜であろう.
 
@@ -163,6 +177,7 @@ Mentioned in N1 lines but not taught as a point: 〜に相違ない (taught as v
 
 | Date | Day | Part | New words | Grammar | Audio |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-23 | 百日物語 2 | ホノルル (third Hawaii essay; work finished) | 12 | 〜がち, 〜わけである | yes |
 | 2026-12-10 | 怪談 2 | 耳無芳一の話（二）, paras 11–32 | 12 | 〜にかかわらず, 〜ずにはいられない | yes |
 | 2026-12-09 | 怪談 1 | 耳無芳一の話（一）, paras 0–10 | 12 | 〜に外ならない, 〜得る／得ない | yes (recorded later the same day) |
 | 2026-12-08 | 夢十夜 4 | 第六夜・第七夜 | 12 | 〜までだ, 〜さえ | yes |
@@ -174,3 +189,8 @@ Mentioned in N1 lines but not taught as a point: 〜に相違ない (taught as v
 the audio tools were not found. The site then moved to this repository and GitHub Pages. Later that
 day it was recorded (13 reading fixes, see `claude/japanese-reading-audio.md`), and the second voice
 became VOICEVOX:青山龍星 (`ryusei`) for all five days. Every day now has a picture in `art.json`.
+
+2026-12-23 notes: built in a cloud session on request ("expand Hawaii"). The text keeps Aozora's old-form kanji;
+`say` maps them to modern forms through `say_fix`. Reading fixes needed for one voice only: 丘陵地 and 點在 kept as
+kanji (Kokoro), うんと、かねを and へい地 (VOICEVOX read 金 as キン and 平地 as ヒラチ). No picture: Wikimedia was not
+reachable from the build machine. The 2026-12-16 and 2026-12-22 lessons are not yet in the banks or log above.

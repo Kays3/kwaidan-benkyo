@@ -36,13 +36,14 @@ Grouped by work, in reading order. The date is when the lesson was added; it is 
 | [1](https://kays3.github.io/kwaidan-benkyo/#kwaidan-1) | 耳無芳一の話（一） | ✓ | 2026-12-09 |
 | [2](https://kays3.github.io/kwaidan-benkyo/#kwaidan-2) | 耳無芳一の話（二） | ✓ | 2026-12-10 |
 
-### 中谷宇吉郎『百日物語』より · ハワイの三篇, 2 of 3 read
+### 中谷宇吉郎『百日物語』より · ハワイの三篇, 3 of 3 read
 
 Public domain in Japan only; see [`CONTENT-LICENSE.md`](CONTENT-LICENSE.md).
 
 | Lesson | Part | Audio | Added |
 | --- | --- | --- | --- |
 | [1](https://kays3.github.io/kwaidan-benkyo/#hawaii-1) | ハワイの色・ハワイの雪 | ✓ | 2026-12-16 |
+| [2](https://kays3.github.io/kwaidan-benkyo/#hawaii-2) | ホノルル | ✓ | 2026-12-23 |
 
 ### 芥川龍之介『藪の中』 · 4 of 7 testimonies read
 
