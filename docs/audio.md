@@ -51,6 +51,19 @@ Terms: audio made with 青山龍星 may be used free, commercially or not, with 
 If a company is involved, ask ななはぴ first (https://v.seventhh.com/contact/). The page shows the credit under the
 lesson. Other male voices tried: 玄野武宏 (11), 白上虎太郎 (12), 剣崎雌雄 (21).
 
+## Words in the female voice
+
+Kokoro reads isolated words badly: bare kana gets split in odd places, stray vowels appear at the ends, and it takes no
+pitch accent. Since 2026-12-23 the vocabulary clips of the `gongitsune` track are therefore spoken by VOICEVOX:四国めたん
+(ノーマル, id 2), with each word's accent written by hand in `lessons/accents.json`. The passage and the grammar examples
+stay Kokoro. `tools/gen_words.py <date>` makes the swap without re-encoding the passage; run it after
+`attach_audio.py`, with the engine still running. The notation is described at the top of the script. Check doubtful
+accents in a dictionary (NHK or 大辞林); the engine's own guess for bare kana is sometimes wrong.
+
+四国めたん was the clearest to speech recognition of the four female voices compared (also 九州そら, 東北ずん子, 東北イタコ).
+Terms (https://zunko.jp/con_ongen_kiyaku.html): free, commercially or not, with the credit 「VOICEVOX:四国めたん」,
+which the page shows under the lesson.
+
 ## Recording a day
 
 ```bash
@@ -64,9 +77,10 @@ until curl -s 127.0.0.1:50021/version >/dev/null; do sleep 2; done   # the engin
 python tools/gen_audio.py 2026-12-10 gongitsune & A=$!
 python tools/gen_audio_voicevox.py 2026-12-10 ryusei & B=$!
 wait $A $B                                               # not a bare `wait`: it would also wait for the engine
-kill $ENGINE
 
 python tools/attach_audio.py . 2026-12-10
+python tools/gen_words.py 2026-12-10                     # female voice: words with set accents (lessons/accents.json)
+kill $ENGINE
 python3 tools/validate.py
 ```
 

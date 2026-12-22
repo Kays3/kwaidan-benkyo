@@ -11,6 +11,7 @@ DRIVE = json.load(open(aj, encoding='utf-8')).get('files', {}) if os.path.exists
 arj = os.path.join(site, 'art.json')
 ART = json.load(open(arj, encoding='utf-8')).get('files', {}) if os.path.exists(arj) else {}
 wj = os.path.join(site, 'works.json'); WK = json.load(open(wj, encoding='utf-8')) if os.path.exists(wj) else {}
+acj = os.path.join(site, 'lessons', 'accents.json'); ACC = json.load(open(acj, encoding='utf-8')) if os.path.exists(acj) else {}
 def err(m): bad.append(m)
 idx = json.load(open(os.path.join(site, 'days', 'index.json'), encoding='utf-8'))
 for e in idx:
@@ -28,6 +29,11 @@ for e in idx:
     for q in d.get('quiz', []):
         if len(q['o']) != 4: err(f'{e["date"]}: quiz "{q["q"][:12]}" does not have 4 options')
     n = sum(len(x['s']) for x in d.get('paras', [])) + len(d.get('vocab', [])) + len(d.get('grammar', []))
+    acc = ACC.get(e['date'])
+    if 'gongitsune' in d.get('voices', []):
+        if not acc: err(f'{e["date"]}: no entry in lessons/accents.json (needed by tools/gen_words.py)')
+        elif len(acc) != len(d['vocab']): err(f'{e["date"]}: lessons/accents.json has {len(acc)} words, the day has {len(d["vocab"])}')
+        elif 'gongitsune' not in d.get('audio', {}).get('rev', {}): err(f'{e["date"]}: the word clips of gongitsune are still Kokoro; run tools/gen_words.py')
     if 'audio' in d:
         for v in d['voices']:
             t = d['audio']['t'].get(v, [])
@@ -46,6 +52,12 @@ for e in idx:
         for k in ('src', 'title', 'artist', 'credit', 'license', 'link'):
             if not a.get(k): err(f'{e["date"]}: art.json entry has no "{k}"')
         if a.get('src') and not os.path.exists(os.path.join(site, a['src'])): err(f'{e["date"]}: {a["src"]} is missing')
+        for i, m in enumerate(a.get('more', [])):
+            for k in ('src', 'title', 'artist', 'credit', 'license', 'link', 'jp', 'why', 'alt', 'w', 'h'):
+                if not m.get(k): err(f'{e["date"]}: extra picture {i + 1} has no "{k}"')
+            if not re.match(r'(Public domain|CC0)', m.get('license', '')): err(f'{e["date"]}: extra picture {i + 1} is not public domain or CC0')
+            if not os.path.exists(os.path.join(site, m.get('src', '-'))): err(f'{e["date"]}: {m.get("src")} is missing')
+            if not 0 <= m.get('at', -1) < len(d['paras']): err(f'{e["date"]}: extra picture {i + 1}: "at" is not a paragraph of the text')
         th = os.path.join('art', 'thumb', e['date'] + '.jpg')
         if not os.path.exists(os.path.join(site, th)): err(f'{e["date"]}: {th} is missing (the lesson list shows it; make it from the picture, 240 px)')
     wd = (WK.get('days') or {}).get(e['date'])

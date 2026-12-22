@@ -42,6 +42,13 @@ A day without `audio` is shown as text only; the player says the audio is missin
 `art/<date>.jpg`, a 240 px copy in `art/thumb/<date>.jpg` for the lesson card (`sips -Z 240 art/<date>.jpg --out art/thumb/<date>.jpg`), and an entry in `art.json` (`src`, `title`, `artist`, `credit`, `license`, `link` are required;
 every day so far also has `date`, `medium`, `alt` and `why`), public domain or CC0 only. `tools/validate.py` checks the entry and the file.
 
+`more` in the same entry lists three or four extra pictures (`art/more/<date>-<n>.jpg`, at most 900 px, under 170 KB), each with
+the same fields plus `w`, `h`, `alt`, `jp` (the Japanese label), `why` (a short caption) and `at`, the number of
+the first paragraph it belongs to (from 0; give the first one 0). They are shown in a row before the text and again beside their
+paragraphs. Only public domain or CC0.
+
+`lessons/accents.json` needs one entry per vocab item for the date (see `docs/audio.md`, "Words in the female voice").
+
 ## From Aozora text to `h`
 
 `tools/fetch_aozora.py` writes one Aozora line per line, ruby as `漢字（よみ）`, gaiji (characters Aozora shows as images) as their Unicode character (e.g. 戢 for 第3水準1-84-66).

@@ -63,7 +63,7 @@ Public domain in Japan only; see [`CONTENT-LICENSE.md`](CONTENT-LICENSE.md).
 
 The page is static: `index.html` reads `days/index.json`, then the chosen `days/<date>.json`. Narration is **one mp3 per voice per day** in `audio/<date>/<voice>.mp3`, served by GitHub Pages; the day file stores a `[start, end]` time for every sentence, vocabulary item and grammar example. The player plays the file continuously and highlights the sentence that matches the current playback time, so text and voice stay in step. Nothing is synthesised in the browser.
 
-Each day also shows one public-domain artwork (CC0 or public domain, from the Met, the Cleveland Museum of Art or Wikimedia Commons), listed in `art.json` with its credit and source link.
+Each day also shows one public-domain artwork (CC0 or public domain, from the Met, the Cleveland Museum of Art or Wikimedia Commons), listed in `art.json` with its credit and source link. Three or four more pictures (`more` in `art.json`, files in `art/more/`) appear in a row before the text and again beside the paragraphs they illustrate.
 
 | Path | What it is |
 | --- | --- |

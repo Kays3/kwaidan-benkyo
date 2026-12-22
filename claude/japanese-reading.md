@@ -267,3 +267,7 @@ readings: 十二月八日 in kana was split as じゅうにが・つようか, s
 2026-12-24 notes: the first text in old kana spelling. `say_fix` turns it into modern spelling; つた/つて, ゐ, やう and the ／＼
 repeat mark each need an entry. The cut between the extracts is a line （中略） in the source file. The notes and
 works.json say where the story follows the wartime account and not the facts.
+
+2026-12-23 site change: the vocabulary clips in the female voice are now VOICEVOX:四国めたん with accents set by hand
+(`lessons/accents.json`, `tools/gen_words.py`), because Kokoro garbled single words. Every lesson has three or four extra
+pictures (`more` in `art.json`), shown before the text and beside it. New lessons need both.

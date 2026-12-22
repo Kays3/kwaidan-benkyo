@@ -1,5 +1,5 @@
 {
- "_comment": "One public-domain artwork per day (Open Access / CC0 or public domain). The image is stored in art/<date>.jpg; 'link' is the museum or Commons page.",
+ "_comment": "One main public-domain artwork per day (Open Access / CC0 or public domain) in art/<date>.jpg, plus 'more': pictures shown in a row before the text and again beside paragraph 'at' (0-based) and those after it. 'jp' is the word in the text, 'why' the caption. 'link' is the museum or Commons page.",
  "files": {
   "2026-12-05": {
    "title": "Lilies (Yuri), from the series Large Flowers",
@@ -11,7 +11,57 @@
    "link": "https://commons.wikimedia.org/wiki/File:Lilies_--_Hokusai.jpg",
    "alt": "Woodblock print of tall lilies with orange and white blossoms",
    "why": "第一夜：百年後に咲く白い百合",
-   "src": "art/2026-12-05.jpg"
+   "src": "art/2026-12-05.jpg",
+   "more": [
+    {
+     "src": "art/more/2026-12-05-1.jpg",
+     "w": 688,
+     "h": 900,
+     "at": 0,
+     "jp": "長い髪",
+     "why": "her long hair spread on the pillow",
+     "alt": "Woodblock print of a woman combing her long black hair",
+     "title": "Combing Hair (Kamisuki)",
+     "artist": "Hashiguchi Goyō",
+     "date": "1920",
+     "medium": "Woodblock print",
+     "credit": "Honolulu Museum of Art; image via Wikimedia Commons",
+     "license": "Public domain",
+     "link": "https://commons.wikimedia.org/wiki/File:Hashiguchi_Goyo_(1880-1921),_Combing_Hair,_Japan,_1920,_Woodblock_print;HMA.jpg"
+    },
+    {
+     "src": "art/more/2026-12-05-2.jpg",
+     "w": 800,
+     "h": 849,
+     "at": 12,
+     "jp": "真珠貝",
+     "why": "the large, smooth shell he digs the grave with",
+     "alt": "Inside of a large black-lipped pearl oyster shell, silvery and iridescent",
+     "title": "Black-lipped pearl oyster shell, Robert Wan Pearl Museum",
+     "artist": "Wmpearl (photograph)",
+     "date": "2018",
+     "medium": "Photograph",
+     "credit": "Wikimedia Commons",
+     "license": "CC0 1.0",
+     "link": "https://commons.wikimedia.org/wiki/File:Black_lipped_oyster_with_natural_pearl,_Robert_Wan_Pearl_Museum.JPG"
+    },
+    {
+     "src": "art/more/2026-12-05-3.jpg",
+     "w": 599,
+     "h": 900,
+     "at": 14,
+     "jp": "赤い日",
+     "why": "one red sun after another, from the east",
+     "alt": "Woodblock print of rocks in the sea under a red horizon, with Mount Fuji far off",
+     "title": "Futami Bay in Ise Province",
+     "artist": "Utagawa Hiroshige",
+     "date": "1858",
+     "medium": "Colour woodblock print",
+     "credit": "Library of Congress; image via Wikimedia Commons",
+     "license": "Public domain",
+     "link": "https://commons.wikimedia.org/wiki/File:Hiroshige,_Futamigaura_in_Ise_Province,_1858.jpg"
+    }
+   ]
   },
   "2026-12-06": {
    "title": "Bodhidharma",
@@ -23,7 +73,73 @@
    "link": "https://clevelandart.org/art/2015.472",
    "alt": "Bodhidharma",
    "why": "第二夜：座禅と悟り",
-   "src": "art/2026-12-06.jpg"
+   "src": "art/2026-12-06.jpg",
+   "more": [
+    {
+     "src": "art/more/2026-12-06-1.jpg",
+     "w": 329,
+     "h": 900,
+     "at": 0,
+     "jp": "蕪村の画",
+     "why": "the dreamer’s room has a painting by Buson; this is another of his",
+     "alt": "Hanging scroll of a farmer walking home under tall autumn trees",
+     "title": "Farmer Returning Home in Autumn",
+     "artist": "Yosa Buson",
+     "date": "1781",
+     "medium": "Hanging scroll; ink and light color on silk",
+     "credit": "The Cleveland Museum of Art, John L. Severance Fund",
+     "license": "CC0 1.0",
+     "link": "https://clevelandart.org/art/1970.77"
+    },
+    {
+     "src": "art/more/2026-12-06-2.jpg",
+     "w": 800,
+     "h": 164,
+     "at": 7,
+     "jp": "短刀",
+     "why": "a short sword (the one in the story has a red scabbard)",
+     "alt": "Short sword in a dark lacquered scabbard with gold wisteria",
+     "title": "Dagger with Wisteria and Puppies",
+     "artist": "Tsunahiro (blade)",
+     "date": "blade c. 1590, scabbard 19th century",
+     "medium": "Steel, lacquer, metal fittings",
+     "credit": "The Walters Art Museum; image via Wikimedia Commons",
+     "license": "Public domain",
+     "link": "https://commons.wikimedia.org/wiki/File:Tsunahiro_-_Dagger_with_Wisteria_and_Puppies_-_Walters_511213.jpg"
+    },
+    {
+     "src": "art/more/2026-12-06-3.jpg",
+     "w": 319,
+     "h": 900,
+     "at": 16,
+     "jp": "鷺",
+     "why": "the heron whose cry the blind child knows in advance",
+     "alt": "Woodblock print of a white heron among blue reeds",
+     "title": "White Heron Standing among Reeds",
+     "artist": "Utagawa Hiroshige",
+     "date": "c. 1835",
+     "medium": "Colour woodblock print",
+     "credit": "The Metropolitan Museum of Art; image via Wikimedia Commons",
+     "license": "CC0 1.0",
+     "link": "https://commons.wikimedia.org/wiki/File:%E6%AD%8C%E5%B7%9D%E5%BA%83%E9%87%8D%E7%94%BB_%E8%8A%A6%E3%81%AB%E9%B7%BA-White_Heron_Standing_among_Reeds_MET_DP121482.jpg"
+    },
+    {
+     "src": "art/more/2026-12-06-4.jpg",
+     "w": 800,
+     "h": 517,
+     "at": 42,
+     "jp": "雨の夜道",
+     "why": "rain, a dark path and a wood",
+     "alt": "Woodblock print of heavy night rain over a path, trees and water",
+     "title": "Night Rain at the Azuma Shrine, from Eight Views of the Environs of Edo",
+     "artist": "Utagawa Hiroshige",
+     "date": "mid-1830s",
+     "medium": "color woodblock print",
+     "credit": "The Cleveland Museum of Art, Gift of Mrs. Henry S. Upson",
+     "license": "CC0 1.0",
+     "link": "https://clevelandart.org/art/1942.145"
+    }
+   ]
   },
   "2026-12-07": {
    "title": "Rooster, Umbrella, and Morning Glories",
@@ -35,7 +151,73 @@
    "link": "https://www.metmuseum.org/art/collection/search/56925",
    "alt": "Rooster, Umbrella, and Morning Glories",
    "why": "第五夜：鶏の声と夜明け",
-   "src": "art/2026-12-07.jpg"
+   "src": "art/2026-12-07.jpg",
+   "more": [
+    {
+     "src": "art/more/2026-12-07-1.jpg",
+     "w": 623,
+     "h": 893,
+     "at": 0,
+     "jp": "柳の下",
+     "why": "under the willow, where the children wait",
+     "alt": "Woodblock print of women and a girl under willow branches at night",
+     "title": "Catching Fireflies Beneath a Willow Tree (centre sheet)",
+     "artist": "Kitagawa Utamaro",
+     "date": "c. 1796–97",
+     "medium": "Triptych: color woodblock print",
+     "credit": "The Cleveland Museum of Art, Gift of Jeptha H. Wade in honor of Emily V. Wade",
+     "license": "CC0 1.0",
+     "link": "https://clevelandart.org/art/1975.98.b"
+    },
+    {
+     "src": "art/more/2026-12-07-2.jpg",
+     "w": 705,
+     "h": 900,
+     "at": 12,
+     "jp": "蛇",
+     "why": "“it will turn into a snake” — does it?",
+     "alt": "Ink drawing of two looped snakes",
+     "title": "Snake Heads",
+     "artist": "Katsushika Hokusai",
+     "date": "18th–19th century",
+     "medium": "Drawing, ink on paper",
+     "credit": "The Metropolitan Museum of Art; image via Wikimedia Commons",
+     "license": "CC0 1.0",
+     "link": "https://commons.wikimedia.org/wiki/File:MET_56_121_37_162327.jpg"
+    },
+    {
+     "src": "art/more/2026-12-07-3.jpg",
+     "w": 675,
+     "h": 900,
+     "at": 19,
+     "jp": "神代に近い昔",
+     "why": "a warrior from an age close to the gods",
+     "alt": "Clay head and shoulders of a helmeted warrior",
+     "title": "Haniwa (Hollow Clay Sculpture) of a Warrior",
+     "artist": "Japan, Kofun period",
+     "date": "5th–early 6th century",
+     "medium": "Earthenware",
+     "credit": "The Metropolitan Museum of Art; image via Wikimedia Commons",
+     "license": "CC0 1.0",
+     "link": "https://commons.wikimedia.org/wiki/File:%E5%9F%B4%E8%BC%AA%E6%AD%A6%E8%A3%85%E7%94%B7%E5%AD%90%E5%83%8F-Haniwa_(Hollow_Clay_Sculpture)_of_a_Warrior_MET_DT222.jpg"
+    },
+    {
+     "src": "art/more/2026-12-07-4.jpg",
+     "w": 776,
+     "h": 900,
+     "at": 29,
+     "jp": "裸馬",
+     "why": "the horse she rides to him (hers has no saddle)",
+     "alt": "Clay horse with saddle and bridle",
+     "title": "Haniwa Horse",
+     "artist": "Japan, Kofun period",
+     "date": "400s–500s CE",
+     "medium": "earthenware with traces of pigment",
+     "credit": "The Cleveland Museum of Art, The Norweb Collection",
+     "license": "CC0 1.0",
+     "link": "https://clevelandart.org/art/1957.27"
+    }
+   ]
   },
   "2026-12-08": {
    "title": "Pair of Guardian Kings (Niō)",
@@ -47,7 +229,73 @@
    "link": "https://clevelandart.org/art/1972.158",
    "alt": "Pair of Guardian Kings (Niō)",
    "why": "第六夜：運慶が刻む仁王",
-   "src": "art/2026-12-08.jpg"
+   "src": "art/2026-12-08.jpg",
+   "more": [
+    {
+     "src": "art/more/2026-12-08-1.jpg",
+     "w": 506,
+     "h": 900,
+     "at": 0,
+     "jp": "仁王",
+     "why": "a gate guardian from the workshop of Unkei and Kaikei, at Tōdai-ji in Nara",
+     "alt": "Huge muscular wooden guardian figure behind a wire screen in a temple gate",
+     "title": "Kongō Rikishi (Niō), Ungyō, at the Great South Gate of Tōdai-ji",
+     "artist": "Unkei, Kaikei and workshop; photograph by bijutsushitan",
+     "date": "1203; photographed 2025",
+     "medium": "Wood",
+     "credit": "Wikimedia Commons",
+     "license": "Public domain",
+     "link": "https://commons.wikimedia.org/wiki/File:%E3%80%8A%E9%87%91%E5%89%9B%E5%8A%9B%E5%A3%AB%E7%AB%8B%E5%83%8F_%E5%90%BD%E5%BD%A2%E3%80%8B%E6%9D%B1%E5%A4%A7%E5%AF%BA%E5%8D%97%E5%A4%A7%E9%96%80%E6%89%80%E5%9C%A8.jpg"
+    },
+    {
+     "src": "art/more/2026-12-08-2.jpg",
+     "w": 715,
+     "h": 900,
+     "at": 8,
+     "jp": "運慶",
+     "why": "the sculptor, who died in 1223, seven centuries before the dream",
+     "alt": "Line drawing of a seated monk with prayer beads",
+     "title": "Unkei, from 集古十種 (Shūko jisshu)",
+     "artist": "Unknown illustrator",
+     "date": "c. 1800",
+     "medium": "Woodblock-printed book",
+     "credit": "Wikimedia Commons",
+     "license": "Public domain",
+     "link": "https://commons.wikimedia.org/wiki/File:%E9%81%8B%E6%85%B6.jpg"
+    },
+    {
+     "src": "art/more/2026-12-08-3.jpg",
+     "w": 800,
+     "h": 422,
+     "at": 20,
+     "jp": "大きな船",
+     "why": "black smoke and a tremendous noise",
+     "alt": "Woodblock triptych of a paddle steamer in high waves",
+     "title": "Complete Picture of a Steamship off Kanazawa",
+     "artist": "Utagawa Sadahide",
+     "date": "19th century",
+     "medium": "Triptych of woodblock prints",
+     "credit": "The Metropolitan Museum of Art; image via Wikimedia Commons",
+     "license": "CC0 1.0",
+     "link": "https://commons.wikimedia.org/wiki/File:J%C5%8Dkisen_zenzu-Complete_Picture_of_a_Steamship_off_Kanazawa_MET_DP148153.jpg"
+    },
+    {
+     "src": "art/more/2026-12-08-4.jpg",
+     "w": 800,
+     "h": 398,
+     "at": 31,
+     "jp": "乗合",
+     "why": "the passengers, most of them foreigners",
+     "alt": "Woodblock triptych showing foreigners in the cabins of a steamship",
+     "title": "Interior of an American Steamship",
+     "artist": "Utagawa Yoshikazu",
+     "date": "1861",
+     "medium": "Triptych of woodblock prints",
+     "credit": "The Metropolitan Museum of Art; image via Wikimedia Commons",
+     "license": "CC0 1.0",
+     "link": "https://commons.wikimedia.org/wiki/File:Amerika_koku_j%C5%8Dkisen_naka_no_zu-Interior_of_an_American_Steamship_MET_DP148025.jpg"
+    }
+   ]
   },
   "2026-12-09": {
    "title": "Ghosts of the Taira at Daimotsu Bay",
@@ -59,7 +307,57 @@
    "link": "https://www.metmuseum.org/art/collection/search/55743",
    "alt": "Ghosts of the Taira at Daimotsu Bay",
    "why": "耳無芳一：壇ノ浦に沈んだ平家の亡霊",
-   "src": "art/2026-12-09.jpg"
+   "src": "art/2026-12-09.jpg",
+   "more": [
+    {
+     "src": "art/more/2026-12-09-1.jpg",
+     "w": 800,
+     "h": 373,
+     "at": 0,
+     "jp": "壇ノ浦",
+     "why": "the last battle of the Heike, 1185",
+     "alt": "Woodblock triptych of warriors crowded on a great ship in battle",
+     "title": "The Great Battle at Dan-no-ura",
+     "artist": "Utagawa Yoshitsuya",
+     "date": "1859",
+     "medium": "Triptych of woodblock prints",
+     "credit": "Museum of Fine Arts, Boston; image via Wikimedia Commons",
+     "license": "Public domain",
+     "link": "https://commons.wikimedia.org/wiki/File:The_Great_Battle_at_Dan-no-ura.jpg"
+    },
+    {
+     "src": "art/more/2026-12-09-2.jpg",
+     "w": 538,
+     "h": 900,
+     "at": 3,
+     "jp": "琵琶",
+     "why": "the kind of lute used to recite the Heike",
+     "alt": "A pear-shaped wooden biwa lute",
+     "title": "Heike Biwa",
+     "artist": "Japan",
+     "date": "c. 1850",
+     "medium": "Wood, bone, silk",
+     "credit": "The Cleveland Museum of Art, The Charles G. King Jr. collection; Gift of Ralph King in memory of Charles G. King Jr.",
+     "license": "CC0 1.0",
+     "link": "https://clevelandart.org/art/1918.342"
+    },
+    {
+     "src": "art/more/2026-12-09-3.jpg",
+     "w": 800,
+     "h": 558,
+     "at": 6,
+     "jp": "琵琶法師",
+     "why": "a blind biwa player in the street, about 1351",
+     "alt": "Painted scroll of a blind lute player and passers-by beside a house",
+     "title": "Scene with a biwa player, from 慕帰絵詞 (Boki ekotoba)",
+     "artist": "Fujiwara no Takaaki, Takamasa and Hisanobu",
+     "date": "c. 1351",
+     "medium": "Handscroll, colour on paper",
+     "credit": "Image via Wikimedia Commons",
+     "license": "Public domain",
+     "link": "https://commons.wikimedia.org/wiki/File:Bokiekotoba_biwahousi.JPG"
+    }
+   ]
   },
   "2026-12-10": {
    "title": "Hōichi playing the biwa before the tomb of Emperor Antoku, from 臥遊奇談 vol. 2 (「琵琶秘曲泣幽霊」)",
@@ -71,7 +369,73 @@
    "link": "https://commons.wikimedia.org/wiki/File:Miminashi_houichi_gayuu_kidan_volume_2.jpg",
    "alt": "Black-and-white book illustration: a blind monk plays a biwa beside a fenced tomb by the sea; on the facing page men with a lantern come under a pine tree",
    "why": "耳無芳一（二）：墓地で安徳天皇の墓の前に坐り、琵琶を弾く芳一と、提灯を手に探しに来た寺の下男達。ハーンの話のもとになった江戸時代の本の挿絵",
-   "src": "art/2026-12-10.jpg"
+   "src": "art/2026-12-10.jpg",
+   "more": [
+    {
+     "src": "art/more/2026-12-10-1.jpg",
+     "w": 800,
+     "h": 586,
+     "at": 0,
+     "jp": "琵琶法師",
+     "why": "a reciter with his biwa, right",
+     "alt": "Scroll painting of a blind woman with a drum and a blind man playing the biwa",
+     "title": "Biwa-hōshi, from 七十一番職人歌合 (Poetry Contest of the Seventy-One Artisans)",
+     "artist": "Unknown",
+     "date": "c. 1501 (original)",
+     "medium": "Handscroll",
+     "credit": "Tokyo National Museum; image via Wikimedia Commons",
+     "license": "Public domain",
+     "link": "https://commons.wikimedia.org/wiki/File:Biwa-Hoshi-71-Shokunin-Uta-Awase-Picture-Scroll.png"
+    },
+    {
+     "src": "art/more/2026-12-10-2.jpg",
+     "w": 800,
+     "h": 518,
+     "at": 5,
+     "jp": "壇ノ浦の戦",
+     "why": "the scene the lady asks him to recite",
+     "alt": "Gold-ground painting of a sea full of warships",
+     "title": "The Battle of Dan-no-ura, from 安徳天皇縁起絵伝",
+     "artist": "Attributed to Tosa Mitsunobu",
+     "date": "before 1525",
+     "medium": "Panel painting, colour and gold",
+     "credit": "Akama Shrine; image via Wikimedia Commons",
+     "license": "Public domain",
+     "link": "https://commons.wikimedia.org/wiki/File:AntokuTennou_Engi.7%268_Dannoura_Kassen.jpg"
+    },
+    {
+     "src": "art/more/2026-12-10-3.jpg",
+     "w": 800,
+     "h": 539,
+     "at": 14,
+     "jp": "雨の晩",
+     "why": "a rainy night, very dark",
+     "alt": "Woodblock print of a great pine by a lake in heavy rain at night",
+     "title": "Night Rain at Karasaki, from Eight Views of Ōmi",
+     "artist": "Utagawa Hiroshige",
+     "date": "c. 1835",
+     "medium": "color woodblock print",
+     "credit": "The Cleveland Museum of Art, The Kelvin Smith Collection, given by Mrs. Kelvin Smith",
+     "license": "CC0 1.0",
+     "link": "https://clevelandart.org/art/1985.312"
+    },
+    {
+     "src": "art/more/2026-12-10-4.jpg",
+     "w": 499,
+     "h": 900,
+     "at": 17,
+     "jp": "安徳天皇",
+     "why": "the child emperor who drowned at Dan-no-ura",
+     "alt": "Painted portrait of a seated child emperor in green and red robes",
+     "title": "Portrait of Emperor Antoku",
+     "artist": "Unknown",
+     "date": "date not given",
+     "medium": "Painting",
+     "credit": "Akama Shrine; image via Wikimedia Commons",
+     "license": "Public domain",
+     "link": "https://commons.wikimedia.org/wiki/File:Emperor_Antoku,Akama.jpg"
+    }
+   ]
   },
   "2026-12-16": {
    "title": "View of Hilo, with Mauna Kea and Mauna Loa",
@@ -83,7 +447,73 @@
    "link": "https://commons.wikimedia.org/wiki/File:View_of_Hilo,_Mauna_Kea_and_Mauna_Loa_in_the_1820s.jpg",
    "alt": "Engraving of Hilo Bay with a sailing ship, palm trees on the shore and the broad slopes of Mauna Kea and Mauna Loa behind",
    "why": "ハワイの雪：ハワイ島ヒロの町と、奥にそびえるマウナ・ケアとマウナ・ロア",
-   "src": "art/2026-12-16.jpg"
+   "src": "art/2026-12-16.jpg",
+   "more": [
+    {
+     "src": "art/more/2026-12-16-1.jpg",
+     "w": 800,
+     "h": 531,
+     "at": 0,
+     "jp": "赤い土",
+     "why": "pineapple leaves against the red soil, Oahu",
+     "alt": "Pineapple plants beside ploughed deep-red earth",
+     "title": "Pineapple fields in Mililani Town",
+     "artist": "Charles O’Rear, for the U.S. Environmental Protection Agency",
+     "date": "October 1973",
+     "medium": "Photograph",
+     "credit": "U.S. National Archives (NARA 553697); image via Wikimedia Commons",
+     "license": "Public domain",
+     "link": "https://commons.wikimedia.org/wiki/File:PINEAPPLE_FIELDS_IN_MILILANI_TOWN._PINEAPPLE_GROWERS_HAVE_BEEN_DEVELOPING_%22SURPLUS_LAND%22_SINCE_1958._OF_A_PROPOSED..._-_NARA_-_553697.jpg"
+    },
+    {
+     "src": "art/more/2026-12-16-2.jpg",
+     "w": 800,
+     "h": 593,
+     "at": 4,
+     "jp": "花の色",
+     "why": "koki‘o ‘ula, a red hibiscus native to Hawaii",
+     "alt": "Botanical plate of a red-flowered hibiscus branch",
+     "title": "Kokio-ula, plate 9 of Indigenous Flowers of the Hawaiian Islands",
+     "artist": "Isabella Sinclair",
+     "date": "1885",
+     "medium": "Colour plate",
+     "credit": "Internet Archive; image via Wikimedia Commons",
+     "license": "Public domain",
+     "link": "https://commons.wikimedia.org/wiki/File:Indigenous_Flowers_of_the_Hawaiian_Islands,_Plate_9.jpg"
+    },
+    {
+     "src": "art/more/2026-12-16-3.jpg",
+     "w": 720,
+     "h": 480,
+     "at": 10,
+     "jp": "ハワイの雪",
+     "why": "snow on the summit of Mauna Loa, seen from a satellite",
+     "alt": "Satellite image of a white snow cap on brown volcanic slopes",
+     "title": "Mauna Loa summit in snow",
+     "artist": "NASA, Landsat 8",
+     "date": "25 December 2016",
+     "medium": "Satellite image",
+     "credit": "NASA Earth Observatory; image via Wikimedia Commons",
+     "license": "Public domain",
+     "link": "https://commons.wikimedia.org/wiki/File:Mauna_Loa_summit_in_snow_2016.jpg"
+    },
+    {
+     "src": "art/more/2026-12-16-4.jpg",
+     "w": 725,
+     "h": 550,
+     "at": 16,
+     "jp": "雪の結晶",
+     "why": "a snow crystal through a microscope, the kind of picture the last paragraph asks for",
+     "alt": "Microscope photograph of a six-petalled snow crystal",
+     "title": "Snow Crystal",
+     "artist": "Wilson A. Bentley",
+     "date": "1890s–1920s",
+     "medium": "Photomicrograph",
+     "credit": "The Metropolitan Museum of Art; image via Wikimedia Commons",
+     "license": "Public domain",
+     "link": "https://commons.wikimedia.org/wiki/File:-Snow_Crystal-_MET_DP351912.jpg"
+    }
+   ]
   },
   "2026-12-22": {
    "title": "Imperial police (kebiishi), from the Illustrated Biography of Hōnen (法然上人絵伝)",
@@ -95,7 +525,57 @@
    "link": "https://commons.wikimedia.org/wiki/File:Honen_shonin_eden_-_Police.jpg",
    "alt": "Police officers in tall black caps with bows and quivers, armoured guards and a saddled horse, from a medieval Japanese picture scroll",
    "why": "藪の中：証言を聞く検非違使とその部下。弓、箙、烏帽子は本文にも出てくる",
-   "src": "art/2026-12-22.jpg"
+   "src": "art/2026-12-22.jpg",
+   "more": [
+    {
+     "src": "art/more/2026-12-22-1.jpg",
+     "w": 564,
+     "h": 900,
+     "at": 0,
+     "jp": "竹の中",
+     "why": "a bamboo grove (the one in the story is mixed with cedar)",
+     "alt": "Woodblock print of a woman with an umbrella in front of snowy bamboo",
+     "title": "Passing the Bamboo Grove",
+     "artist": "Suzuki Harunobu",
+     "date": "later printing, 1868–1912",
+     "medium": "Colour woodblock print",
+     "credit": "The Cleveland Museum of Art; image via Wikimedia Commons",
+     "license": "CC0 1.0",
+     "link": "https://commons.wikimedia.org/wiki/File:Suzuki_Harunobu_-_Passing_the_Bamboo_Grove_-_1930.176_-_Cleveland_Museum_of_Art.tif"
+    },
+    {
+     "src": "art/more/2026-12-22-2.jpg",
+     "w": 640,
+     "h": 480,
+     "at": 4,
+     "jp": "旅法師",
+     "why": "a priest on the road, painted in 1299",
+     "alt": "Scroll painting of priests and travellers on a mountain path",
+     "title": "The Nakahechi road, from 一遍聖絵 (Illustrated Biography of Ippen)",
+     "artist": "En’i",
+     "date": "1299",
+     "medium": "Handscroll, colour on silk",
+     "credit": "Image via Wikimedia Commons",
+     "license": "Public domain",
+     "link": "https://commons.wikimedia.org/wiki/File:Ippen_shonin_eden_I_-_Nakaheji_Route.gif"
+    },
+    {
+     "src": "art/more/2026-12-22-3.jpg",
+     "w": 800,
+     "h": 359,
+     "at": 7,
+     "jp": "馬",
+     "why": "the stolen horse threw the robber Tajōmaru",
+     "alt": "Folding screen of horses tied in a stable with grooms in front",
+     "title": "Horse Stable",
+     "artist": "Japan, Muromachi period",
+     "date": "early 1500s",
+     "medium": "One of a pair of six-panel folding screens; ink, color, and gold on paper",
+     "credit": "The Cleveland Museum of Art, Edward L. Whittemore Fund",
+     "license": "CC0 1.0",
+     "link": "https://clevelandart.org/art/1934.373.1"
+    }
+   ]
   },
   "2026-12-23": {
    "title": "Aerial view of Waikiki, with Diamond Head in the background",
@@ -107,7 +587,73 @@
    "link": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Waikiki,_with_Diamond_Head_in_the_background,_circa_in_1956.jpg",
    "alt": "Aerial photograph of Waikiki: white hotels among palm trees along a curved beach, houses behind them and the crater of Diamond Head in the distance",
    "why": "ホノルル：立派なホテルが立ち並ぶワイキキの渚と、緑の立木の間に点在する家。随筆が書かれたころ（1956年頃）の眺め。奥の山はダイヤモンドヘッド",
-   "src": "art/2026-12-23.jpg"
+   "src": "art/2026-12-23.jpg",
+   "more": [
+    {
+     "src": "art/more/2026-12-23-1.jpg",
+     "w": 800,
+     "h": 723,
+     "at": 0,
+     "jp": "山が海の近くまで",
+     "why": "steep mountains close behind the coast of Oahu",
+     "alt": "Oil painting of a steep green and blue mountain above fields",
+     "title": "Pali Gap from Kaneohe Bay, Oahu",
+     "artist": "D. Howard Hitchcock",
+     "date": "1915",
+     "medium": "Oil painting",
+     "credit": "Image via Wikimedia Commons",
+     "license": "Public domain",
+     "link": "https://commons.wikimedia.org/wiki/File:D._Howard_Hitchcock_-_Pali_Gap_from_Kaneolu_Bay,_Oahu,_Hawaii,_1915.jpg"
+    },
+    {
+     "src": "art/more/2026-12-23-2.jpg",
+     "w": 800,
+     "h": 557,
+     "at": 4,
+     "jp": "昔の面影",
+     "why": "Waikiki in 1918, before the big hotels",
+     "alt": "Oil painting of an empty beach with Diamond Head behind",
+     "title": "Diamond Head and Waikiki Beach",
+     "artist": "Lionel Walden",
+     "date": "1918",
+     "medium": "Oil on canvas",
+     "credit": "Hawaii State Art Museum; image via Wikimedia Commons",
+     "license": "Public domain",
+     "link": "https://commons.wikimedia.org/wiki/File:%27Diamond_Head_and_Waikiki_Beach%27_by_Lionel_Walden,_1918,_Hawaii_State_Art_Museum.JPG"
+    },
+    {
+     "src": "art/more/2026-12-23-3.jpg",
+     "w": 800,
+     "h": 632,
+     "at": 6,
+     "jp": "真珠湾",
+     "why": "Pearl Harbor, 30 October 1941",
+     "alt": "Aerial photograph of Pearl Harbor with Ford Island in the middle",
+     "title": "Naval Operating Base, Pearl Harbor, looking southwest",
+     "artist": "U.S. Navy",
+     "date": "30 October 1941",
+     "medium": "Photograph",
+     "credit": "U.S. National Archives, 80-G-182874; image via Wikimedia Commons",
+     "license": "Public domain",
+     "link": "https://commons.wikimedia.org/wiki/File:Pearl_Harbor_looking_southwest-Oct41.jpg"
+    },
+    {
+     "src": "art/more/2026-12-23-4.jpg",
+     "w": 800,
+     "h": 623,
+     "at": 8,
+     "jp": "爆音",
+     "why": "that Sunday morning: USS Arizona burning",
+     "alt": "Photograph of a sunken battleship under thick black smoke",
+     "title": "USS Arizona sunk and burning, 7 December 1941",
+     "artist": "U.S. Navy",
+     "date": "7 December 1941",
+     "medium": "Photograph",
+     "credit": "U.S. Navy, 80-G-19942; image via Wikimedia Commons",
+     "license": "Public domain",
+     "link": "https://commons.wikimedia.org/wiki/File:Pearl_Harbor_Attack,_7_December_1941_-_80-G-19942.jpg"
+    }
+   ]
   },
   "2026-12-24": {
    "title": "Japanese Type A midget submarine HA-19 aground on Oahu",
@@ -119,7 +665,57 @@
    "link": "https://commons.wikimedia.org/wiki/File:HA-19_Japanese_midget_submarine_grounded_on_an_Oahu_Beach,_December_1941.jpg",
    "alt": "Black-and-white photograph of a small submarine with a short conning tower lying in the surf off a beach, with ropes attached and hills behind",
    "why": "「あなた方」が乗った特殊潜航艇の一隻。オアフ島の浜に乗り上げ、乗っていた酒巻和男少尉は捕虜になった。そのことは日本では伏せられた",
-   "src": "art/2026-12-24.jpg"
+   "src": "art/2026-12-24.jpg",
+   "more": [
+    {
+     "src": "art/more/2026-12-24-1.jpg",
+     "w": 800,
+     "h": 585,
+     "at": 0,
+     "jp": "小田原",
+     "why": "the old Tōkaidō town where he hears the news",
+     "alt": "Woodblock print of travellers under pines by the sea at Odawara",
+     "title": "Odawara, from Fifty-Three Stations of the Tōkaidō",
+     "artist": "Utagawa Hiroshige",
+     "date": "c. 1838",
+     "medium": "Colour woodblock print",
+     "credit": "The Metropolitan Museum of Art; image via Wikimedia Commons",
+     "license": "CC0 1.0",
+     "link": "https://commons.wikimedia.org/wiki/File:%E6%9D%B1%E6%B5%B7%E9%81%93%E4%BA%94%E5%8D%81%E4%B8%89%E6%AC%A1_%E5%B0%8F%E7%94%B0%E5%8E%9F-Odawara_MET_DP122833.jpg"
+    },
+    {
+     "src": "art/more/2026-12-24-2.jpg",
+     "w": 800,
+     "h": 562,
+     "at": 5,
+     "jp": "奇襲",
+     "why": "Battleship Row from a Japanese aircraft, that morning",
+     "alt": "Aerial photograph of warships in a row, with smoke and oil on the water",
+     "title": "Battleship Row under attack",
+     "artist": "Imperial Japanese Navy photographer",
+     "date": "7 December 1941",
+     "medium": "Photograph",
+     "credit": "U.S. Navy, NH 50932; image via Wikimedia Commons",
+     "license": "Public domain",
+     "link": "https://commons.wikimedia.org/wiki/File:Pearl_harbor_attack_Japanese_recon_photo_of_battleship_row_80G30552.jpg"
+    },
+    {
+     "src": "art/more/2026-12-24-3.jpg",
+     "w": 800,
+     "h": 865,
+     "at": 7,
+     "jp": "真珠湾の地図",
+     "why": "the chart found in a captured midget submarine",
+     "alt": "Worn Japanese chart of Pearl Harbor with handwritten marks",
+     "title": "Japanese chart of Pearl Harbor",
+     "artist": "Imperial Japanese Navy",
+     "date": "1941",
+     "medium": "Chart",
+     "credit": "U.S. National Museum of Naval Aviation, 1996.488.029.049; image via Wikimedia Commons",
+     "license": "Public domain",
+     "link": "https://commons.wikimedia.org/wiki/File:Japanese_map_of_Pearl_Harbor_1941.jpg"
+    }
+   ]
   }
  }
 }
