@@ -44,6 +44,12 @@ Public domain in Japan only; see [`CONTENT-LICENSE.md`](CONTENT-LICENSE.md).
 | --- | --- | --- | --- |
 | [1](https://kays3.github.io/kwaidan-benkyo/#hawaii-1) | ハワイの色・ハワイの雪 | ✓ | 2026-12-16 |
 
+### 芥川龍之介『藪の中』 · 4 of 7 testimonies read
+
+| Lesson | Part | Audio | Added |
+| --- | --- | --- | --- |
+| [1](https://kays3.github.io/kwaidan-benkyo/#yabu-1) | 四人の証言（木樵り・旅法師・放免・媼） | ✓ | 2026-12-22 |
+
 ## How it works
 
 The page is static: `index.html` reads `days/index.json`, then the chosen `days/<date>.json`. Narration is **one mp3 per voice per day** in `audio/<date>/<voice>.mp3`, served by GitHub Pages; the day file stores a `[start, end]` time for every sentence, vocabulary item and grammar example. The player plays the file continuously and highlights the sentence that matches the current playback time, so text and voice stay in step. Nothing is synthesised in the browser.

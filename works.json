@@ -61,24 +61,51 @@
       "context": "In the 1950s cloud physics was a young field: how a raindrop or a snowflake starts from a speck of dust or salt in the air (a condensation nucleus) was being measured for the first time, and Hawaii, far from any continent, was a natural place to measure clean air. In 1956, a year after these essays, the US Weather Bureau opened an observatory on Mauna Loa; from 1958 Charles Keeling's carbon dioxide record has been kept there.",
       "parts_label": "ハワイの三篇",
       "parts": ["ハワイの色", "ハワイの雪", "ホノルル"]
+    },
+    "yabu": {
+      "title": "藪の中",
+      "yomi": "やぶのなか",
+      "en": "In a Grove",
+      "author": "芥川龍之介",
+      "author_yomi": "あくたがわ りゅうのすけ",
+      "author_en": "Akutagawa Ryūnosuke (1892–1927)",
+      "facts": [
+        ["書いた人", "芥川龍之介 · short-story writer"],
+        ["発表", "『新潮』, January 1922 (大正11年)"],
+        ["形", "seven statements about one death, with no narrator"],
+        ["もとの話", "今昔物語集, vol. 29, tale 23 (12th century)"],
+        ["舞台", "Heian period; near Yamashina, just east of Kyoto"],
+        ["ここの本文", "青空文庫, modern spelling"]
+      ],
+      "about": "A samurai is found dead in a grove. Four witnesses, a robber, the dead man's wife and finally the dead man himself, through a medium, each give an account, and the accounts cannot all be true. Akutagawa adds no narrator and no solution. The title has become an ordinary Japanese expression: 「真相は藪の中」 means that nobody can tell what really happened. Kurosawa Akira's film 『羅生門』 (1950) takes its plot from this story and its title and gate setting from another Akutagawa story.",
+      "author_note": "Akutagawa was born in Tokyo in 1892 and studied English literature at Tokyo Imperial University. In 1916 Natsume Sōseki, whose 『夢十夜』 you have been reading, praised his story 「鼻」 in a letter, and this helped to start his career. Many of his early stories rework medieval tales. He died by suicide in Tokyo in July 1927, aged 35. The Akutagawa Prize, founded in 1935, is named after him.",
+      "context": "The 検非違使 were the police and judges of the Heian capital, and the first four parts are answers given to one of them. The witnesses speak in very humble language (〜でございます, 〜て居ります), and the official's questions are heard only when a witness repeats them. In the old tale a man is tied up in a grove and his wife is raped, but nobody is killed; the death and the conflicting accounts are Akutagawa's additions. The later parts also deal with rape and suicide.",
+      "parts_label": "七つの証言",
+      "parts": ["木樵り", "旅法師", "放免", "媼", "多襄丸の白状", "女の懺悔", "死霊の物語"]
     }
   },
   "timeline": [
+    {"y": 1120, "t": "Konjaku tales compiled (approx.)", "jp": "今昔物語集 成立（頃）", "w": "yabu"},
     {"y": 1185, "t": "Battle of Dan-no-ura", "jp": "壇ノ浦の戦い", "w": "kwaidan"},
     {"y": 1223, "t": "Unkei, sculptor, dies", "jp": "運慶 没", "w": "yume"},
     {"y": 1850, "t": "Hearn born, Lefkada", "jp": "ハーン 誕生", "w": "kwaidan"},
     {"y": 1867, "t": "Sōseki born, Edo", "jp": "漱石 誕生", "w": "yume"},
     {"y": 1868, "t": "Meiji era begins", "jp": "明治元年", "w": ""},
     {"y": 1890, "t": "Hearn arrives in Japan", "jp": "ハーン 来日", "w": "kwaidan"},
+    {"y": 1892, "t": "Akutagawa born, Tokyo", "jp": "芥川 誕生", "w": "yabu"},
     {"y": 1900, "t": "Sōseki to London", "jp": "漱石 ロンドンへ", "w": "yume"},
     {"y": 1900, "t": "Nakaya born, Ishikawa", "jp": "中谷宇吉郎 誕生", "w": "hawaii"},
     {"y": 1903, "t": "Sōseki takes over Hearn's lectures", "jp": "東大で八雲の後任に", "w": "both"},
     {"y": 1904, "t": "Kwaidan published; Hearn dies", "jp": "『怪談』刊行・八雲 没", "w": "kwaidan"},
     {"y": 1908, "t": "Ten Nights of Dreams serialised", "jp": "『夢十夜』連載", "w": "yume"},
     {"y": 1916, "t": "Sōseki dies, 9 December", "jp": "漱石 没", "w": "yume"},
+    {"y": 1916, "t": "Sōseki praises 「鼻」", "jp": "漱石が「鼻」をほめる", "w": "yabu"},
+    {"y": 1922, "t": "In a Grove published", "jp": "「藪の中」発表", "w": "yabu"},
+    {"y": 1927, "t": "Akutagawa dies", "jp": "芥川 没", "w": "yabu"},
     {"y": 1936, "t": "First artificial snow crystal, Sapporo", "jp": "人工雪 成功", "w": "hawaii"},
     {"y": 1937, "t": "Togawa translation, edition used here", "jp": "戸川訳 全集版", "w": "kwaidan"},
     {"y": 1941, "t": "Attack on Pearl Harbor", "jp": "真珠湾攻撃", "w": "hawaii"},
+    {"y": 1950, "t": "Kurosawa's film Rashōmon", "jp": "映画『羅生門』", "w": "yabu"},
     {"y": 1955, "t": "Hawaii essays in the Nishinippon Shimbun", "jp": "ハワイの随筆 連載", "w": "hawaii"},
     {"y": 1956, "t": "Mauna Loa Observatory opens", "jp": "マウナ・ロア観測所", "w": "hawaii"},
     {"y": 1962, "t": "Nakaya dies", "jp": "中谷宇吉郎 没", "w": "hawaii"}
@@ -90,6 +117,7 @@
     "2026-12-08": {"work": "yume", "parts": [5, 6], "cue": "Unkei carves guardian kings; a ship with no harbour", "today": "Sixth Night: Unkei carves guardian kings at a temple gate in Meiji Tokyo while onlookers chatter, and the dreamer learns what carving is. Seventh Night: a steamship heads west with no known destination, and the bored dreamer jumps."},
     "2026-12-09": {"work": "kwaidan", "parts": [0], "cue": "A blind biwa player is summoned at night", "today": "The opening of 'Mimi-nashi-Hōichi'. Hearn sets the scene at Dan-no-ura and introduces Hōichi, a blind biwa player famed for reciting the Heike war. One summer night, alone at the temple, he is summoned by a samurai voice to perform for a lord of high rank."},
     "2026-12-10": {"work": "kwaidan", "parts": [0], "cue": "The unseen court weeps; Hōichi is followed in the rain", "today": "Hōichi recites the battle of Dan-no-ura for the unseen court, which weeps aloud, and is asked to come back every night for six nights and tell no one. The priest notices his absences and has the servants follow him. On a rainy night they find him alone in the Amidaji cemetery, playing before Emperor Antoku's tomb among ghost fires, and carry him home."},
-    "2026-12-16": {"work": "hawaii", "parts": [0, 1], "cue": "Red soil, crimson flowers, snow without steam", "today": "Two short essays from 1955. In the first, Nakaya is struck by the red soil of the pineapple fields and the glowing crimson flowers, and wonders whether Hawaii's very clean air has something to do with their colour. In the second, he explains why it snows on the summits of Mauna Kea and Mauna Loa, why boiling water there gives no visible steam until someone strikes a match, and what the snow that falls in such clean air might look like."}
+    "2026-12-16": {"work": "hawaii", "parts": [0, 1], "cue": "Red soil, crimson flowers, snow without steam", "today": "Two short essays from 1955. In the first, Nakaya is struck by the red soil of the pineapple fields and the glowing crimson flowers, and wonders whether Hawaii's very clean air has something to do with their colour. In the second, he explains why it snows on the summits of Mauna Kea and Mauna Loa, why boiling water there gives no visible steam until someone strikes a match, and what the snow that falls in such clean air might look like."},
+    "2026-12-22": {"work": "yabu", "parts": [0, 1, 2, 3], "cue": "A body in the grove; a rope, a comb, a missing wife", "today": "Four people answer the police commissioner. A woodcutter found the body in the grove, a priest saw the couple on the road the day before, a constable has caught the robber Tajōmaru with the dead man's bow and horse, and the wife's mother asks where her daughter is. Watch what each person saw and what each only supposes: 〜に違いございません comes back again and again."}
   }
 }

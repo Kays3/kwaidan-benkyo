@@ -1,0 +1,1118 @@
+{
+ "date": "2026-12-22",
+ "day": 1,
+ "work": "芥川龍之介『藪の中』(1922)",
+ "part": "四人の証言（木樵り・旅法師・放免・媼）",
+ "title": "さようでございます。あの死骸を見つけたのは、わたしに違いございません…",
+ "source": "https://www.aozora.gr.jp/cards/000879/files/179_15255.html",
+ "chars": 1998,
+ "next": "多襄丸の白状「あの男を殺したのはわたしです。しかし女は殺しはしません…」",
+ "paras": [
+  {
+   "s": [
+    {
+     "h": "<ruby>検非違使<rt>けびいし</rt></ruby>に問われたる<ruby>木樵<rt>きこ</rt></ruby>りの物語",
+     "say": "けびいしに問われたるきこりの物語"
+    }
+   ],
+   "en": "The Story of a Woodcutter Questioned by the Police Commissioner"
+  },
+  {
+   "s": [
+    {
+     "h": "さようでございます。",
+     "say": "さようでございます。"
+    },
+    {
+     "h": "あの<ruby>死骸<rt>しがい</rt></ruby>を見つけたのは、わたしに違いございません。",
+     "say": "あのしがいを見つけたのは、わたしに違いございません。"
+    },
+    {
+     "h": "わたしは<ruby>今朝<rt>けさ</rt></ruby>いつもの通り、裏山の杉を<ruby>伐<rt>き</rt></ruby>りに参りました。",
+     "say": "わたしはけさいつもの通り、裏山の杉をきりに参りました。"
+    },
+    {
+     "h": "すると<ruby>山陰<rt>やまかげ</rt></ruby>の<ruby>藪<rt>やぶ</rt></ruby>の中に、あの死骸があったのでございます。",
+     "say": "するとやまかげのやぶの中に、あのしがいがあったのでございます。"
+    },
+    {
+     "h": "あった処でございますか？　それは<ruby>山科<rt>やましな</rt></ruby>の駅路からは、四五町ほど<ruby>隔<rt>へだ</rt></ruby>たって居りましょう。",
+     "say": "あったところでございますか？　それは山科の駅路からは、しごちょうほどへだたっておりましょう。"
+    },
+    {
+     "h": "竹の中に<ruby>痩<rt>や</rt></ruby>せ杉の<ruby>交<rt>まじ</rt></ruby>った、<ruby>人気<rt>ひとけ</rt></ruby>のない所でございます。",
+     "say": "竹の中にやせ杉のまじった、ひとけのない所でございます。"
+    }
+   ],
+   "en": "That is so, sir. It was certainly I who found the body. This morning I went as usual to cut cedars on the hill behind, and there in a grove in the shadow of the mountain lay that body. Where was it, you ask? About four or five chō, I should say, from the Yamashina post road. It is a lonely spot where thin cedars grow among the bamboo."
+  },
+  {
+   "s": [
+    {
+     "h": "死骸は<ruby>縹<rt>はなだ</rt></ruby>の<ruby>水干<rt>すいかん</rt></ruby>に、<ruby>都風<rt>みやこふう</rt></ruby>のさび<ruby>烏帽子<rt>えぼし</rt></ruby>をかぶったまま、<ruby>仰向<rt>あおむ</rt></ruby>けに倒れて居りました。",
+     "say": "しがいははなだのすいかんに、みやこふうのさびえぼしをかぶったまま、あおむけに倒れておりました。"
+    },
+    {
+     "h": "何しろ<ruby>一刀<rt>ひとかたな</rt></ruby>とは申すものの、胸もとの突き傷でございますから、死骸のまわりの竹の落葉は、<ruby>蘇芳<rt>すほう</rt></ruby>に<ruby>滲<rt>し</rt></ruby>みたようでございます。",
+     "say": "何しろひとかたなとは申すものの、胸もとの突き傷でございますから、しがいのまわりの竹の落ち葉は、すほうにしみたようでございます。"
+    },
+    {
+     "h": "いえ、血はもう流れては居りません。",
+     "say": "いえ、血はもう流れては、おりません。"
+    },
+    {
+     "h": "傷口も<ruby>乾<rt>かわ</rt></ruby>いて居ったようでございます。",
+     "say": "傷口もかわいておったようでございます。"
+    },
+    {
+     "h": "おまけにそこには、<ruby>馬蠅<rt>うまばえ</rt></ruby>が一匹、わたしの足音も聞えないように、べったり食いついて居りましたっけ。",
+     "say": "おまけにそこには、うまばえがいっぴき、わたしの足音も聞えないように、べったり食いついておりましたっけ。"
+    }
+   ],
+   "en": "The body lay on its back, dressed in a pale blue hunting robe and still wearing a creased cap in the style of the capital. It was a single sword stroke, but the wound was a thrust to the chest, and so the fallen bamboo leaves around the body looked as if they had been soaked in dark red dye. No, the blood was no longer flowing. The wound seemed to have dried too. What is more, a horsefly was stuck fast to it, as though it could not even hear my footsteps."
+  },
+  {
+   "s": [
+    {
+     "h": "<ruby>太刀<rt>たち</rt></ruby>か何かは見えなかったか？　いえ、何もございません。",
+     "say": "たちかなにかは見えなかったか？　いえ、なにもございません。"
+    },
+    {
+     "h": "ただその側の杉の根がたに、<ruby>縄<rt>なわ</rt></ruby>が一筋落ちて居りました。",
+     "say": "ただそのそばの杉の根がたに、なわがひとすじ落ちておりました。"
+    },
+    {
+     "h": "それから、――そうそう、縄のほかにも<ruby>櫛<rt>くし</rt></ruby>が一つございました。",
+     "say": "それから、そうそう、縄のほかにも、櫛が一つございました。"
+    },
+    {
+     "h": "死骸のまわりにあったものは、この二つぎりでございます。",
+     "say": "しがいのまわりにあったものは、この二つぎりでございます。"
+    },
+    {
+     "h": "が、草や竹の落葉は、一面に踏み荒されて居りましたから、きっとあの男は殺される前に、よほど手痛い働きでも致したのに違いございません。",
+     "say": "が、草や、竹の落ち葉は、一面に踏み荒されておりましたから、きっとあの男は殺される前に、よほど手痛い働きでも致したのに違いございません。"
+    },
+    {
+     "h": "何、馬はいなかったか？　あそこは一体馬なぞには、はいれない所でございます。",
+     "say": "なに、馬はいなかったか？　あそこは一体うまなぞには、這入れない所でございます。"
+    },
+    {
+     "h": "何しろ馬の<ruby>通<rt>かよ</rt></ruby>う路とは、藪一つ<ruby>隔<rt>へだ</rt></ruby>たって居りますから。",
+     "say": "何しろ馬のかよう道とは、藪一つへだたっておりますから。"
+    }
+   ],
+   "en": "Did I see a sword or anything of the kind? No, sir, nothing. There was only a length of rope lying at the foot of the cedar beside him. And then, yes, that's right, besides the rope there was a comb. Those two things were all there was around the body. But the grass and the fallen bamboo leaves were trampled all over, so the man must surely have put up a hard fight before he was killed. What, was there no horse? That is not a place a horse could enter at all, sir. It is separated by a thicket from the path that horses use."
+  },
+  {
+   "s": [
+    {
+     "h": "検非違使に問われたる<ruby>旅法師<rt>たびほうし</rt></ruby>の物語",
+     "say": "けびいしに問われたるたびほうしの物語"
+    }
+   ],
+   "en": "The Story of a Travelling Priest Questioned by the Police Commissioner"
+  },
+  {
+   "s": [
+    {
+     "h": "あの死骸の男には、確かに<ruby>昨日<rt>きのう</rt></ruby><ruby>遇<rt>あ</rt></ruby>って居ります。",
+     "say": "あのしがいの男には、確かにきのうあっております。"
+    },
+    {
+     "h": "昨日の、――さあ、<ruby>午頃<rt>ひるごろ</rt></ruby>でございましょう。",
+     "say": "きのうの、さあ、ひるごろでございましょう。"
+    },
+    {
+     "h": "場所は<ruby>関山<rt>せきやま</rt></ruby>から<ruby>山科<rt>やましな</rt></ruby>へ、参ろうと云う途中でございます。",
+     "say": "場所はせきやまから山科へ、参ろうという途中でございます。"
+    },
+    {
+     "h": "あの男は馬に乗った女と一しょに、関山の方へ歩いて参りました。",
+     "say": "あの男は馬に乗ったおんなといっしょに、せきやまの方へ歩いて参りました。"
+    },
+    {
+     "h": "女は<ruby>牟子<rt>むし</rt></ruby>を垂れて居りましたから、顔はわたしにはわかりません。",
+     "say": "おんなはむしをたれておりましたから、顔はわたしにはわかりません。"
+    },
+    {
+     "h": "見えたのはただ<ruby>萩重<rt>はぎがさ</rt></ruby>ねらしい、<ruby>衣<rt>きぬ</rt></ruby>の色ばかりでございます。",
+     "say": "見えたのはただ萩がさねらしい、きぬの色ばかりでございます。"
+    },
+    {
+     "h": "馬は<ruby>月毛<rt>つきげ</rt></ruby>の、――確か<ruby>法師髪<rt>ほうしがみ</rt></ruby>の馬のようでございました。",
+     "say": "馬はつきげの、確か法師ガミの馬のようでございました。"
+    },
+    {
+     "h": "<ruby>丈<rt>たけ</rt></ruby>でございますか？　丈は<ruby>四寸<rt>よき</rt></ruby>もございましたか？　――何しろ<ruby>沙門<rt>しゃもん</rt></ruby>の事でございますから、その辺ははっきり存じません。",
+     "say": "たけでございますか？　丈はよきもございましたか？　なにしろ、しゃもんの事でございますから、その辺ははっきり存じません。"
+    },
+    {
+     "h": "男は、――いえ、<ruby>太刀<rt>たち</rt></ruby>も帯びて<ruby>居<rt>お</rt></ruby>れば、弓矢も<ruby>携<rt>たずさ</rt></ruby>えて居りました。",
+     "say": "男は、いえ、たちも帯びておれば、弓矢もたずさえておりました。"
+    },
+    {
+     "h": "殊に黒い<ruby>塗<rt>ぬ</rt></ruby>り<ruby>箙<rt>えびら</rt></ruby>へ、二十あまり<ruby>征矢<rt>そや</rt></ruby>をさしたのは、ただ今でもはっきり覚えて居ります。",
+     "say": "殊に黒い塗り、えびらへ、二十あまりそやをさしたのは、ただ今でもはっきり覚えております。"
+    }
+   ],
+   "en": "I certainly met the man who is now dead yesterday. Yesterday, let me see, about noon, I believe. The place was on the way from Sekiyama to Yamashina. The man was walking towards Sekiyama together with a woman on horseback. The woman had her veil lowered, so I do not know her face. All I could see was the colour of her robes, which seemed to be in the bush-clover combination. The horse was a cream-coloured one, with, I am fairly sure, a cropped mane. Its height? Perhaps four inches over the usual four feet? I am a priest, after all, and am not clear about such things. The man, no, he wore a sword and also carried a bow and arrows. I remember clearly even now that he had some twenty war arrows in his black-lacquered quiver."
+  },
+  {
+   "s": [
+    {
+     "h": "あの男がかようになろうとは、夢にも思わずに居りましたが、<ruby>真<rt>まこと</rt></ruby>に人間の命なぞは、<ruby>如露亦如電<rt>にょろやくにょでん</rt></ruby>に違いございません。",
+     "say": "あの男がかようになろうとは、夢にも思わずにおりましたが、まことに人間の命なぞは、にょろやくにょでんに違いございません。"
+    },
+    {
+     "h": "やれやれ、何とも申しようのない、気の毒な事を致しました。",
+     "say": "やれやれ、なんとも申しようのない、気の毒な事を致しました。"
+    }
+   ],
+   "en": "I never dreamed that the man would come to such an end. Truly, human life is as fleeting as the dew or a flash of lightning. Dear, dear, what a pitiful thing; I have no words for it."
+  },
+  {
+   "s": [
+    {
+     "h": "検非違使に問われたる<ruby>放免<rt>ほうめん</rt></ruby>の物語",
+     "say": "けびいしに問われたる放免の物語"
+    }
+   ],
+   "en": "The Story of a Constable Questioned by the Police Commissioner"
+  },
+  {
+   "s": [
+    {
+     "h": "わたしが<ruby>搦<rt>から</rt></ruby>め取った男でございますか？　これは確かに<ruby>多襄丸<rt>たじょうまる</rt></ruby>と云う、名高い<ruby>盗人<rt>ぬすびと</rt></ruby>でございます。",
+     "say": "わたしがからめ取った男でございますか？　これは確かにタジョーマルという、名高いぬすびとでございます。"
+    },
+    {
+     "h": "もっともわたしが<ruby>搦<rt>から</rt></ruby>め取った時には、馬から落ちたのでございましょう、<ruby>粟田口<rt>あわだぐち</rt></ruby>の<ruby>石橋<rt>いしばし</rt></ruby>の上に、うんうん<ruby>呻<rt>うな</rt></ruby>って居りました。",
+     "say": "もっともわたしがからめ取った時には、馬から落ちたのでございましょう、あわだぐちのいしばしの上に、うんうんうなっておりました。"
+    },
+    {
+     "h": "時刻でございますか？　時刻は<ruby>昨夜<rt>さくや</rt></ruby>の<ruby>初更<rt>しょこう</rt></ruby>頃でございます。",
+     "say": "時刻でございますか？　時刻はさくやのしょこうごろでございます。"
+    },
+    {
+     "h": "いつぞやわたしが<ruby>捉<rt>とら</rt></ruby>え損じた時にも、やはりこの<ruby>紺<rt>こん</rt></ruby>の<ruby>水干<rt>すいかん</rt></ruby>に、<ruby>打出<rt>うちだ</rt></ruby>しの<ruby>太刀<rt>たち</rt></ruby>を<ruby>佩<rt>は</rt></ruby>いて居りました。",
+     "say": "いつぞやわたしがとらえ損じた時にも、やはりこのこんのすいかんに、うちだしのたちをはいておりました。"
+    },
+    {
+     "h": "ただ今はそのほかにも御覧の通り、弓矢の類さえ<ruby>携<rt>たずさ</rt></ruby>えて居ります。",
+     "say": "ただ今はそのほかにも御覧の通り、弓矢のたぐいさえたずさえております。"
+    },
+    {
+     "h": "さようでございますか？　あの死骸の男が持っていたのも、――では人殺しを働いたのは、この多襄丸に違いございません。",
+     "say": "さようでございますか？　あのしがいの男が持っていたのも、では人殺しを働いたのは、このタジョーマルに違いございません。"
+    },
+    {
+     "h": "<ruby>革<rt>かわ</rt></ruby>を巻いた弓、黒塗りの<ruby>箙<rt>えびら</rt></ruby>、<ruby>鷹<rt>たか</rt></ruby>の羽の<ruby>征矢<rt>そや</rt></ruby>が十七本、――これは皆、あの男が持っていたものでございましょう。",
+     "say": "かわを巻いた弓、黒塗りのえびら、たかのはねのそやがじゅうななほん、これは皆、あの男が持っていたものでございましょう。"
+    },
+    {
+     "h": "はい。",
+     "say": "はい。"
+    },
+    {
+     "h": "馬もおっしゃる通り、<ruby>法師髪<rt>ほうしがみ</rt></ruby>の<ruby>月毛<rt>つきげ</rt></ruby>でございます。",
+     "say": "馬もおっしゃる通り、法師ガミのつきげでございます。"
+    },
+    {
+     "h": "その<ruby>畜生<rt>ちくしょう</rt></ruby>に落されるとは、何かの<ruby>因縁<rt>いんねん</rt></ruby>に違いございません。",
+     "say": "そのちくしょうに落されるとは、なにかのいんねんに違いございません。"
+    },
+    {
+     "h": "それは石橋の少し先に、長い<ruby>端綱<rt>はづな</rt></ruby>を引いたまま、路ばたの<ruby>青芒<rt>あおすすき</rt></ruby>を食って居りました。",
+     "say": "それはいしばしの少し先に、長い端綱を引いたまま、路ばたの青すすきを食っておりました。"
+    }
+   ],
+   "en": "The man I arrested, sir? He is without doubt the notorious robber called Tajōmaru. When I arrested him, though, he had probably fallen from his horse, for he was groaning on the stone bridge at Awadaguchi. The time? It was about the first watch last night. When I failed to catch him some time ago, he was wearing this same dark blue hunting robe and the same sword with embossed fittings. This time, as you see, he is carrying a bow and arrows as well. Is that so? The dead man had them too? Then it must be this Tajōmaru who did the killing. The bow wound with leather, the black-lacquered quiver, the seventeen war arrows with hawk feathers: all of these must have belonged to that man. Yes, and the horse, as you say, is a cream-coloured one with a cropped mane. To be thrown by that beast must surely be some kind of fate. It was a little beyond the stone bridge, trailing its long rein and eating the green pampas grass by the roadside."
+  },
+  {
+   "s": [
+    {
+     "h": "この<ruby>多襄丸<rt>たじょうまる</rt></ruby>と云うやつは、<ruby>洛中<rt>らくちゅう</rt></ruby>に<ruby>徘徊<rt>はいかい</rt></ruby>する盗人の中でも、女好きのやつでございます。",
+     "say": "このタジョーマルというやつは、らくちゅうにはいかいするぬすびとの中でも、おんな好きのやつでございます。"
+    },
+    {
+     "h": "昨年の秋<ruby>鳥部寺<rt>とりべでら</rt></ruby>の<ruby>賓頭盧<rt>びんずる</rt></ruby>の<ruby>後<rt>うしろ</rt></ruby>の山に、<ruby>物詣<rt>ものもう</rt></ruby>でに来たらしい<ruby>女房<rt>にょうぼう</rt></ruby>が一人、<ruby>女<rt>め</rt></ruby>の<ruby>童<rt>わらわ</rt></ruby>と一しょに殺されていたのは、こいつの<ruby>仕業<rt>しわざ</rt></ruby>だとか申して居りました。",
+     "say": "昨年の秋とりべでらのびんずるのうしろの山に、もの詣でに来たらしいにょうぼうが一人、めのわらわといっしょに殺されていたのは、こいつのしわざだとか申しておりました。"
+    },
+    {
+     "h": "その月毛に乗っていた女も、こいつがあの男を殺したとなれば、どこへどうしたかわかりません。",
+     "say": "そのつきげに乗っていたおんなも、こいつがあの男を殺したとなれば、どこへどうしたかわかりません。"
+    },
+    {
+     "h": "<ruby>差出<rt>さしで</rt></ruby>がましゅうございますが、それも<ruby>御詮議<rt>ごせんぎ</rt></ruby>下さいまし。",
+     "say": "さしでがましゅうございますが、それもごせんぎ下さいまし。"
+    }
+   ],
+   "en": "Among the robbers who prowl the capital, this fellow Tajōmaru is known for his liking for women. Last autumn a lady who seemed to have come on a pilgrimage was found killed, together with a young girl, on the hill behind the Binzuru of Toribe Temple, and that was said to be his doing. If he killed that man, there is no knowing where he took the woman who was riding the cream-coloured horse, or what he did with her. It may be forward of me to say so, but please look into that as well."
+  },
+  {
+   "s": [
+    {
+     "h": "検非違使に問われたる<ruby>媼<rt>おうな</rt></ruby>の物語",
+     "say": "けびいしに問われたるおうなの物語"
+    }
+   ],
+   "en": "The Story of an Old Woman Questioned by the Police Commissioner"
+  },
+  {
+   "s": [
+    {
+     "h": "はい、あの死骸は手前の娘が、<ruby>片附<rt>かたづ</rt></ruby>いた男でございます。",
+     "say": "はい、あのしがいは手前の娘が、かたづいた男でございます。"
+    },
+    {
+     "h": "が、都のものではございません。",
+     "say": "が、みやこのものではございません。"
+    },
+    {
+     "h": "<ruby>若狭<rt>わかさ</rt></ruby>の<ruby>国府<rt>こくふ</rt></ruby>の侍でございます。",
+     "say": "わかさのこくふの侍でございます。"
+    },
+    {
+     "h": "名は<ruby>金沢<rt>かなざわ</rt></ruby>の<ruby>武弘<rt>たけひろ</rt></ruby>、年は二十六歳でございました。",
+     "say": "名は、金沢のタケヒロ、年は二十六歳でございました。"
+    },
+    {
+     "h": "いえ、優しい<ruby>気立<rt>きだて</rt></ruby>でございますから、<ruby>遺恨<rt>いこん</rt></ruby>なぞ受ける筈はございません。",
+     "say": "いえ、優しいきだてでございますから、遺恨なぞ受ける筈はございません。"
+    }
+   ],
+   "en": "Yes, sir, that body is the man my daughter married. But he was not from the capital. He was a samurai of the provincial office of Wakasa. His name was Kanazawa no Takehiro, and he was twenty-six years old. No, sir, he had a gentle nature, so he cannot have been the object of anyone's grudge."
+  },
+  {
+   "s": [
+    {
+     "h": "娘でございますか？　娘の名は<ruby>真砂<rt>まさご</rt></ruby>、年は十九歳でございます。",
+     "say": "娘でございますか？　娘の名はまさご、年は十九歳でございます。"
+    },
+    {
+     "h": "これは男にも劣らぬくらい、<ruby>勝気<rt>かちき</rt></ruby>の女でございますが、まだ一度も<ruby>武弘<rt>たけひろ</rt></ruby>のほかには、男を持った事はございません。",
+     "say": "これは男にも劣らぬくらい、かちきのおんなでございますが、まだ一度もタケヒロのほかには、男を持った事はございません。"
+    },
+    {
+     "h": "顔は色の浅黒い、左の<ruby>眼尻<rt>めじり</rt></ruby>に<ruby>黒子<rt>ほくろ</rt></ruby>のある、小さい<ruby>瓜実顔<rt>うりざねがお</rt></ruby>でございます。",
+     "say": "顔は色の浅黒い、左のめじりにほくろのある、小さいうりざね顔でございます。"
+    }
+   ],
+   "en": "My daughter, sir? Her name is Masago, and she is nineteen. She is a spirited woman, no less so than a man, but she has never known any man other than Takehiro. She has a small, oval face, rather dark in complexion, with a mole at the corner of her left eye."
+  },
+  {
+   "s": [
+    {
+     "h": "<ruby>武弘<rt>たけひろ</rt></ruby>は<ruby>昨日<rt>きのう</rt></ruby>娘と一しょに、若狭へ立ったのでございますが、こんな事になりますとは、何と云う<ruby>因果<rt>いんが</rt></ruby>でございましょう。",
+     "say": "タケヒロはきのう娘といっしょに、わかさへ立ったのでございますが、こんな事になりますとは、何という因果でございましょう。"
+    },
+    {
+     "h": "しかし娘はどうなりましたやら、<ruby>壻<rt>むこ</rt></ruby>の事はあきらめましても、これだけは心配でなりません。",
+     "say": "しかし娘はどうなりましたやら、むこの事はあきらめましても、これだけは心配でなりません。"
+    },
+    {
+     "h": "どうかこの<ruby>姥<rt>うば</rt></ruby>が一生のお願いでございますから、たとい<ruby>草木<rt>くさき</rt></ruby>を分けましても、娘の<ruby>行方<rt>ゆくえ</rt></ruby>をお尋ね下さいまし。",
+     "say": "どうかこのうばが一生のお願いでございますから、たとい、草木を分けましても、娘のゆくえをお尋ね下さいまし。"
+    },
+    {
+     "h": "何に致せ憎いのは、その<ruby>多襄丸<rt>たじょうまる</rt></ruby>とか何とか申す、<ruby>盗人<rt>ぬすびと</rt></ruby>のやつでございます。",
+     "say": "なににいたせ憎いのは、そのタジョーマルとかなんとか申す、ぬすびとのやつでございます。"
+    },
+    {
+     "h": "壻ばかりか、娘までも………（跡は泣き入りて言葉なし）",
+     "say": "壻ばかりか、娘までも。あとは泣き入りて、言葉なし。"
+    }
+   ],
+   "en": "Takehiro set out for Wakasa yesterday with my daughter. What fate can have brought things to this? I can resign myself to what has happened to my son-in-law, but what has become of my daughter? That alone worries me beyond bearing. It is the one great wish of this old woman's life: please, even if you must part every blade of grass and every tree, find out where my daughter has gone. Whatever else may be said, the one I hate is that robber, Tajōmaru or whatever he is called. Not only my son-in-law, but my daughter too... (Here she breaks down in tears and can say no more.)"
+  }
+ ],
+ "notes": [
+  "検非違使（けびいし）は平安時代の都の警察と裁判を受け持った役人。話はすべてその取り調べへの答えで、質問は「あった処でございますか？」のように、答える人がくり返す形でだけ聞こえる。",
+  "放免（ほうめん）は、罪をゆるされて検非違使の下で働いた元罪人。今の「放免する」（自由にする）と同じ字。",
+  "服と色：縹（はなだ）＝うすい藍色。水干（すいかん）＝男の普段着。蘇芳（すほう）＝黒みのある赤。牟子（むし）＝女の笠から垂らす薄い布。萩重（はぎがさ）ね＝秋の衣の色の組み合わせ。",
+  "馬と武器：月毛（つきげ）＝クリーム色の馬。法師髪（ほうしがみ）＝短く刈ったたてがみ。箙（えびら）＝矢を入れて背負う道具。征矢（そや）＝戦に使う矢。四寸（よき）は馬の高さで、四尺を略して言う（四尺四寸、約133 cm）。",
+  "四五町（しごちょう）は約440〜550 m。初更（しょこう）は夜の最初の時間で、だいたい午後7〜9時。",
+  "如露亦如電（にょろやくにょでん）は『金剛経』の言葉で「露のようで、また稲妻のようだ」。命の短さをいう。",
+  "居（お）る・申す・致す・参るは、役人の前でへりくだる言い方。壻＝婿。片附（かたづ）く＝ここでは「嫁に行く」。たとい＝たとえ。何に致せ＝何にせよ。"
+ ],
+ "vocab": [
+  [
+   "死骸",
+   "しがい",
+   "dead body, corpse",
+   "死体"
+  ],
+  [
+   "隔たる",
+   "へだたる",
+   "to be distant, to be separated",
+   "離れる"
+  ],
+  [
+   "人気",
+   "ひとけ",
+   "sign of people about (not にんき 'popularity')",
+   "人のいる気配"
+  ],
+  [
+   "携える",
+   "たずさえる",
+   "to carry with one",
+   "持つ・持って行く"
+  ],
+  [
+   "盗人",
+   "ぬすびと",
+   "thief, robber",
+   "泥棒"
+  ],
+  [
+   "因縁",
+   "いんねん",
+   "fate, karmic connection",
+   "運命・つながり"
+  ],
+  [
+   "徘徊する",
+   "はいかいする",
+   "to prowl, to wander about",
+   "うろつく"
+  ],
+  [
+   "仕業",
+   "しわざ",
+   "(someone's) doing, usually something bad",
+   "したこと"
+  ],
+  [
+   "差出がましい",
+   "さしでがましい",
+   "forward, presumptuous",
+   "出しゃばった・余計な"
+  ],
+  [
+   "遺恨",
+   "いこん",
+   "grudge, lasting resentment",
+   "恨み",
+   "遺恨"
+  ],
+  [
+   "勝気",
+   "かちき",
+   "strong-minded, unyielding",
+   "気が強い"
+  ],
+  [
+   "行方",
+   "ゆくえ",
+   "whereabouts",
+   "行った先・居場所"
+  ]
+ ],
+ "grammar": [
+  {
+   "t": "〜に違いない（〜に違いございません）",
+   "f": "普通形（名詞・ナ形容詞は「だ」なし）＋に違いない",
+   "n": "本文「人殺しを働いたのは、この多襄丸に違いございません」— 'must be, no doubt'. 証拠や経験から強く信じていることを言う。見て確かめた事実ではないので、証言の中でくり返されると、どこまでが事実でどこからが推測かが問題になる。「〜に相違ない」はもっと硬い言い方。",
+   "ex": [
+    "電気がついているから、彼は家にいるに違いない。",
+    "The light is on, so he must be at home."
+   ]
+  },
+  {
+   "t": "〜ばかりか（〜まで／も）",
+   "f": "名詞／普通形（ナ形容詞は「な」）＋ばかりか、〜まで・も",
+   "n": "本文「壻ばかりか、娘までも………」— 'not only X but even Y'. X だけでも大変なのに、もっと程度の強い Y が加わる、という気持ちを表す。「〜ばかりでなく」より驚きが強い。後ろに命令や依頼は来にくい。",
+   "ex": [
+    "財布ばかりか、パスポートまで盗まれた。",
+    "Not only my wallet but even my passport was stolen."
+   ]
+  }
+ ],
+ "n1": "N1 では、驚きを表す「〜とは」がよく問われる。本文の「あの男がかようになろうとは、夢にも思わずに居りました」「その畜生に落されるとは」がその例。「何に致せ」は「何にせよ／何にしろ」と同じ形。",
+ "quiz": [
+  {
+   "q": "木樵りが死骸のそばで見つけたと言っている物は何か。",
+   "o": [
+    "縄と櫛",
+    "太刀と弓矢",
+    "縄と太刀",
+    "櫛と烏帽子の箱"
+   ],
+   "x": "「縄が一筋落ちて居りました」「縄のほかにも櫛が一つございました」。太刀については「何もございません」と答えている。"
+  },
+  {
+   "q": "放免が、多襄丸が男を殺したと考えた理由は何か。",
+   "o": [
+    "死骸の男が持っていた弓矢や馬が、多襄丸のところにあったから",
+    "多襄丸が自分で殺したと言ったから",
+    "旅法師が殺すところを見ていたから",
+    "多襄丸の太刀に血がついていたから"
+   ],
+   "x": "「これは皆、あの男が持っていたものでございましょう」。放免は殺すところを見たわけではなく、持ち物から推測している。"
+  },
+  {
+   "q": "媼が一番心配していることは何か。",
+   "o": [
+    "娘の真砂がどこへ行ったか",
+    "武弘の葬式をどうするか",
+    "若狭へどうやって帰るか",
+    "盗まれた馬が戻るか"
+   ],
+   "x": "「壻の事はあきらめましても、これだけは心配でなりません」「娘の行方をお尋ね下さいまし」。"
+  },
+  {
+   "q": "（復習）「説き明かす」の意味に近いのは。",
+   "o": [
+    "わかるように説明する",
+    "夜が明けるまで話す",
+    "うそをついて隠す",
+    "強く反対する"
+   ],
+   "x": "耳無芳一の話（二）「十分に説き明かす事を迫った」。"
+  },
+  {
+   "q": "（復習）「汚染」の読みと意味は。",
+   "o": [
+    "おせん・よごれること",
+    "おそめ・色をつけること",
+    "よごせん・洗うこと",
+    "おぜん・食事の台"
+   ],
+   "x": "ハワイの色「大気は著しく汚染されている」。"
+  },
+  {
+   "q": "（復習）「いくら高くても買う」の意味は。",
+   "o": [
+    "値段がどんなに高くても、買う",
+    "値段が高いので、買わない",
+    "値段を聞いてから、買う",
+    "少し高ければ、買う"
+   ],
+   "x": "「いくら〜ても」＝どんなに〜ても（ハワイの雪の文法）。"
+  }
+ ],
+ "voices": [
+  "gongitsune",
+  "ryusei"
+ ],
+ "audio": {
+  "v": 2,
+  "t": {
+   "gongitsune": [
+    [
+     0.0,
+     4.481
+    ],
+    [
+     4.481,
+     6.872
+    ],
+    [
+     6.872,
+     12.505
+    ],
+    [
+     12.505,
+     19.525
+    ],
+    [
+     19.525,
+     26.524
+    ],
+    [
+     26.524,
+     36.445
+    ],
+    [
+     36.445,
+     43.145
+    ],
+    [
+     43.145,
+     52.683
+    ],
+    [
+     52.683,
+     65.889
+    ],
+    [
+     65.889,
+     69.987
+    ],
+    [
+     69.987,
+     74.724
+    ],
+    [
+     74.724,
+     85.285
+    ],
+    [
+     85.285,
+     91.495
+    ],
+    [
+     91.495,
+     98.365
+    ],
+    [
+     98.365,
+     104.98
+    ],
+    [
+     104.98,
+     111.019
+    ],
+    [
+     111.019,
+     126.06
+    ],
+    [
+     126.06,
+     135.0
+    ],
+    [
+     135.0,
+     141.529
+    ],
+    [
+     141.529,
+     146.907
+    ],
+    [
+     146.907,
+     152.412
+    ],
+    [
+     152.412,
+     156.872
+    ],
+    [
+     156.872,
+     163.743
+    ],
+    [
+     163.743,
+     171.872
+    ],
+    [
+     171.872,
+     178.977
+    ],
+    [
+     178.977,
+     185.571
+    ],
+    [
+     185.571,
+     192.057
+    ],
+    [
+     192.057,
+     204.709
+    ],
+    [
+     204.709,
+     211.452
+    ],
+    [
+     211.452,
+     220.861
+    ],
+    [
+     220.861,
+     234.239
+    ],
+    [
+     234.239,
+     240.811
+    ],
+    [
+     240.811,
+     245.249
+    ],
+    [
+     245.249,
+     256.451
+    ],
+    [
+     256.451,
+     269.359
+    ],
+    [
+     269.359,
+     276.571
+    ],
+    [
+     276.571,
+     287.367
+    ],
+    [
+     287.367,
+     295.176
+    ],
+    [
+     295.176,
+     308.319
+    ],
+    [
+     308.319,
+     320.608
+    ],
+    [
+     320.608,
+     321.74
+    ],
+    [
+     321.74,
+     327.523
+    ],
+    [
+     327.523,
+     334.265
+    ],
+    [
+     334.265,
+     344.144
+    ],
+    [
+     344.144,
+     353.809
+    ],
+    [
+     353.809,
+     370.877
+    ],
+    [
+     370.877,
+     380.948
+    ],
+    [
+     380.948,
+     387.221
+    ],
+    [
+     387.221,
+     391.639
+    ],
+    [
+     391.639,
+     398.616
+    ],
+    [
+     398.616,
+     402.713
+    ],
+    [
+     402.713,
+     406.981
+    ],
+    [
+     406.981,
+     413.809
+    ],
+    [
+     413.809,
+     421.469
+    ],
+    [
+     421.469,
+     430.025
+    ],
+    [
+     430.025,
+     443.019
+    ],
+    [
+     443.019,
+     451.553
+    ],
+    [
+     451.553,
+     464.056
+    ],
+    [
+     464.056,
+     473.871
+    ],
+    [
+     473.871,
+     486.16
+    ],
+    [
+     486.16,
+     494.801
+    ],
+    [
+     494.801,
+     501.416
+    ],
+    [
+     501.416,
+     502.647
+    ],
+    [
+     502.947,
+     504.391
+    ],
+    [
+     504.691,
+     506.007
+    ],
+    [
+     506.307,
+     507.665
+    ],
+    [
+     507.965,
+     509.431
+    ],
+    [
+     509.731,
+     510.833
+    ],
+    [
+     511.133,
+     512.769
+    ],
+    [
+     513.069,
+     514.407
+    ],
+    [
+     514.707,
+     516.62
+    ],
+    [
+     516.92,
+     518.001
+    ],
+    [
+     518.301,
+     519.639
+    ],
+    [
+     519.939,
+     521.212
+    ],
+    [
+     521.512,
+     526.369
+    ],
+    [
+     526.669,
+     531.057
+    ]
+   ],
+   "ryusei": [
+    [
+     0.0,
+     2.679
+    ],
+    [
+     2.679,
+     4.365
+    ],
+    [
+     4.365,
+     8.239
+    ],
+    [
+     8.239,
+     12.741
+    ],
+    [
+     12.741,
+     17.233
+    ],
+    [
+     17.233,
+     23.944
+    ],
+    [
+     23.944,
+     28.415
+    ],
+    [
+     28.415,
+     35.307
+    ],
+    [
+     35.307,
+     44.46
+    ],
+    [
+     44.46,
+     48.099
+    ],
+    [
+     48.099,
+     50.895
+    ],
+    [
+     50.895,
+     58.683
+    ],
+    [
+     58.683,
+     63.868
+    ],
+    [
+     63.868,
+     68.349
+    ],
+    [
+     68.349,
+     73.545
+    ],
+    [
+     73.545,
+     77.675
+    ],
+    [
+     77.675,
+     89.26
+    ],
+    [
+     89.26,
+     95.981
+    ],
+    [
+     95.981,
+     100.612
+    ],
+    [
+     100.612,
+     103.547
+    ],
+    [
+     103.547,
+     107.313
+    ],
+    [
+     107.313,
+     111.027
+    ],
+    [
+     111.027,
+     115.625
+    ],
+    [
+     115.625,
+     120.811
+    ],
+    [
+     120.811,
+     125.356
+    ],
+    [
+     125.356,
+     129.699
+    ],
+    [
+     129.699,
+     133.935
+    ],
+    [
+     133.935,
+     143.419
+    ],
+    [
+     143.419,
+     149.383
+    ],
+    [
+     149.383,
+     156.68
+    ],
+    [
+     156.68,
+     165.769
+    ],
+    [
+     165.769,
+     170.517
+    ],
+    [
+     170.517,
+     173.356
+    ],
+    [
+     173.356,
+     180.835
+    ],
+    [
+     180.835,
+     189.732
+    ],
+    [
+     189.732,
+     194.363
+    ],
+    [
+     194.363,
+     201.479
+    ],
+    [
+     201.479,
+     206.696
+    ],
+    [
+     206.696,
+     215.743
+    ],
+    [
+     215.743,
+     224.704
+    ],
+    [
+     224.704,
+     225.623
+    ],
+    [
+     225.623,
+     229.464
+    ],
+    [
+     229.464,
+     234.137
+    ],
+    [
+     234.137,
+     240.837
+    ],
+    [
+     240.837,
+     247.697
+    ],
+    [
+     247.697,
+     258.984
+    ],
+    [
+     258.984,
+     265.833
+    ],
+    [
+     265.833,
+     270.059
+    ],
+    [
+     270.059,
+     272.727
+    ],
+    [
+     272.727,
+     277.912
+    ],
+    [
+     277.912,
+     280.847
+    ],
+    [
+     280.847,
+     283.493
+    ],
+    [
+     283.493,
+     288.305
+    ],
+    [
+     288.305,
+     294.045
+    ],
+    [
+     294.045,
+     299.689
+    ],
+    [
+     299.689,
+     308.448
+    ],
+    [
+     308.448,
+     314.625
+    ],
+    [
+     314.625,
+     323.203
+    ],
+    [
+     323.203,
+     329.807
+    ],
+    [
+     329.807,
+     338.149
+    ],
+    [
+     338.149,
+     344.252
+    ],
+    [
+     344.252,
+     349.128
+    ],
+    [
+     349.128,
+     349.921
+    ],
+    [
+     350.221,
+     351.004
+    ],
+    [
+     351.304,
+     352.065
+    ],
+    [
+     352.365,
+     353.265
+    ],
+    [
+     353.565,
+     354.412
+    ],
+    [
+     354.712,
+     355.505
+    ],
+    [
+     355.805,
+     356.801
+    ],
+    [
+     357.101,
+     357.937
+    ],
+    [
+     358.237,
+     359.5
+    ],
+    [
+     359.8,
+     360.529
+    ],
+    [
+     360.829,
+     361.559
+    ],
+    [
+     361.859,
+     362.663
+    ],
+    [
+     362.963,
+     366.54
+    ],
+    [
+     366.84,
+     369.863
+    ]
+   ]
+  }
+ }
+}

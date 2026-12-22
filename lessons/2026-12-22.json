@@ -1,0 +1,417 @@
+{
+ "meta": {
+  "date": "2026-12-22",
+  "day": 1,
+  "work": "芥川龍之介『藪の中』(1922)",
+  "part": "四人の証言（木樵り・旅法師・放免・媼）",
+  "title": "さようでございます。あの死骸を見つけたのは、わたしに違いございません…",
+  "source": "https://www.aozora.gr.jp/cards/000879/files/179_15255.html",
+  "next": "多襄丸の白状「あの男を殺したのはわたしです。しかし女は殺しはしません…」"
+ },
+ "text": "sources/2026-12-22.txt",
+ "fix_base": [
+  [
+   "秋鳥部寺（とりべでら）",
+   "秋｜鳥部寺（とりべでら）"
+  ]
+ ],
+ "study": [
+  [
+   "烏帽子",
+   "｜烏帽子（えぼし）"
+  ],
+  [
+   "隔た",
+   "｜隔（へだ）た"
+  ],
+  [
+   "徘徊",
+   "｜徘徊（はいかい）"
+  ],
+  [
+   "女房",
+   "｜女房（にょうぼう）"
+  ],
+  [
+   "武弘",
+   "｜武弘（たけひろ）"
+  ],
+  [
+   "勝気",
+   "｜勝気（かちき）"
+  ],
+  [
+   "因果",
+   "｜因果（いんが）"
+  ]
+ ],
+ "keep": [
+  "山科",
+  "放免",
+  "遺恨",
+  "因果",
+  "草木"
+ ],
+ "say_fix": [
+  [
+   "………（跡は泣き入りて言葉なし）",
+   "。あとは泣き入りて、言葉なし。"
+  ],
+  [
+   "さび烏帽子",
+   "さびえぼし"
+  ],
+  [
+   "居り",
+   "おり"
+  ],
+  [
+   "居った",
+   "おった"
+  ],
+  [
+   "居れ",
+   "おれ"
+  ],
+  [
+   "あった処",
+   "あったところ"
+  ],
+  [
+   "四五町",
+   "しごちょう"
+  ],
+  [
+   "その側の",
+   "そのそばの"
+  ],
+  [
+   "一筋",
+   "ひとすじ"
+  ],
+  [
+   "一しょ",
+   "いっしょ"
+  ],
+  [
+   "何に致せ",
+   "なににいたせ"
+  ],
+  [
+   "たちか何か",
+   "たちかなにか"
+  ],
+  [
+   "何かのいんねん",
+   "なにかのいんねん"
+  ],
+  [
+   "何も",
+   "なにも"
+  ],
+  [
+   "何、馬",
+   "なに、馬"
+  ],
+  [
+   "何とも申し",
+   "なんとも申し"
+  ],
+  [
+   "落葉",
+   "落ち葉"
+  ],
+  [
+   "一匹",
+   "いっぴき"
+  ],
+  [
+   "馬なぞ",
+   "うまなぞ"
+  ],
+  [
+   "はいれない所",
+   "這入れない所"
+  ],
+  [
+   "かよう路",
+   "かよう道"
+  ],
+  [
+   "もくしが一つ",
+   "も、櫛が一つ"
+  ],
+  [
+   "はぎがさね",
+   "萩がさね"
+  ],
+  [
+   "？　――何しろしゃもん",
+   "？　なにしろ、しゃもん"
+  ],
+  [
+   "ぬりえびら",
+   "塗り、えびら"
+  ],
+  [
+   "しょこう頃",
+   "しょこうごろ"
+  ],
+  [
+   "十七本",
+   "じゅうななほん"
+  ],
+  [
+   "はづな",
+   "端綱"
+  ],
+  [
+   "あおすすき",
+   "青すすき"
+  ],
+  [
+   "ものもうで",
+   "もの詣で"
+  ],
+  [
+   "都のもの",
+   "みやこのもの"
+  ],
+  [
+   "たとい草木",
+   "たとい、草木"
+  ],
+  [
+   "たじょうまる",
+   "タジョーマル"
+  ],
+  [
+   "ほうしがみ",
+   "法師ガミ"
+  ],
+  [
+   "垂れて",
+   "たれて"
+  ],
+  [
+   "草や竹の",
+   "草や、竹の"
+  ],
+  [
+   "たかの羽の",
+   "たかのはねの"
+  ],
+  [
+   "弓矢の類",
+   "弓矢のたぐい"
+  ],
+  [
+   "何とか申す",
+   "なんとか申す"
+  ],
+  [
+   "流れてはおり",
+   "流れては、おり"
+  ],
+  [
+   "名はかなざわの",
+   "名は、金沢の"
+  ],
+  [
+   "たけひろ",
+   "タケヒロ"
+  ],
+  [
+   "うりざねがお",
+   "うりざね顔"
+  ]
+ ],
+ "say_after": [],
+ "en": [
+  "The Story of a Woodcutter Questioned by the Police Commissioner",
+  "That is so, sir. It was certainly I who found the body. This morning I went as usual to cut cedars on the hill behind, and there in a grove in the shadow of the mountain lay that body. Where was it, you ask? About four or five chō, I should say, from the Yamashina post road. It is a lonely spot where thin cedars grow among the bamboo.",
+  "The body lay on its back, dressed in a pale blue hunting robe and still wearing a creased cap in the style of the capital. It was a single sword stroke, but the wound was a thrust to the chest, and so the fallen bamboo leaves around the body looked as if they had been soaked in dark red dye. No, the blood was no longer flowing. The wound seemed to have dried too. What is more, a horsefly was stuck fast to it, as though it could not even hear my footsteps.",
+  "Did I see a sword or anything of the kind? No, sir, nothing. There was only a length of rope lying at the foot of the cedar beside him. And then, yes, that's right, besides the rope there was a comb. Those two things were all there was around the body. But the grass and the fallen bamboo leaves were trampled all over, so the man must surely have put up a hard fight before he was killed. What, was there no horse? That is not a place a horse could enter at all, sir. It is separated by a thicket from the path that horses use.",
+  "The Story of a Travelling Priest Questioned by the Police Commissioner",
+  "I certainly met the man who is now dead yesterday. Yesterday, let me see, about noon, I believe. The place was on the way from Sekiyama to Yamashina. The man was walking towards Sekiyama together with a woman on horseback. The woman had her veil lowered, so I do not know her face. All I could see was the colour of her robes, which seemed to be in the bush-clover combination. The horse was a cream-coloured one, with, I am fairly sure, a cropped mane. Its height? Perhaps four inches over the usual four feet? I am a priest, after all, and am not clear about such things. The man, no, he wore a sword and also carried a bow and arrows. I remember clearly even now that he had some twenty war arrows in his black-lacquered quiver.",
+  "I never dreamed that the man would come to such an end. Truly, human life is as fleeting as the dew or a flash of lightning. Dear, dear, what a pitiful thing; I have no words for it.",
+  "The Story of a Constable Questioned by the Police Commissioner",
+  "The man I arrested, sir? He is without doubt the notorious robber called Tajōmaru. When I arrested him, though, he had probably fallen from his horse, for he was groaning on the stone bridge at Awadaguchi. The time? It was about the first watch last night. When I failed to catch him some time ago, he was wearing this same dark blue hunting robe and the same sword with embossed fittings. This time, as you see, he is carrying a bow and arrows as well. Is that so? The dead man had them too? Then it must be this Tajōmaru who did the killing. The bow wound with leather, the black-lacquered quiver, the seventeen war arrows with hawk feathers: all of these must have belonged to that man. Yes, and the horse, as you say, is a cream-coloured one with a cropped mane. To be thrown by that beast must surely be some kind of fate. It was a little beyond the stone bridge, trailing its long rein and eating the green pampas grass by the roadside.",
+  "Among the robbers who prowl the capital, this fellow Tajōmaru is known for his liking for women. Last autumn a lady who seemed to have come on a pilgrimage was found killed, together with a young girl, on the hill behind the Binzuru of Toribe Temple, and that was said to be his doing. If he killed that man, there is no knowing where he took the woman who was riding the cream-coloured horse, or what he did with her. It may be forward of me to say so, but please look into that as well.",
+  "The Story of an Old Woman Questioned by the Police Commissioner",
+  "Yes, sir, that body is the man my daughter married. But he was not from the capital. He was a samurai of the provincial office of Wakasa. His name was Kanazawa no Takehiro, and he was twenty-six years old. No, sir, he had a gentle nature, so he cannot have been the object of anyone's grudge.",
+  "My daughter, sir? Her name is Masago, and she is nineteen. She is a spirited woman, no less so than a man, but she has never known any man other than Takehiro. She has a small, oval face, rather dark in complexion, with a mole at the corner of her left eye.",
+  "Takehiro set out for Wakasa yesterday with my daughter. What fate can have brought things to this? I can resign myself to what has happened to my son-in-law, but what has become of my daughter? That alone worries me beyond bearing. It is the one great wish of this old woman's life: please, even if you must part every blade of grass and every tree, find out where my daughter has gone. Whatever else may be said, the one I hate is that robber, Tajōmaru or whatever he is called. Not only my son-in-law, but my daughter too... (Here she breaks down in tears and can say no more.)"
+ ],
+ "notes": [
+  "検非違使（けびいし）は平安時代の都の警察と裁判を受け持った役人。話はすべてその取り調べへの答えで、質問は「あった処でございますか？」のように、答える人がくり返す形でだけ聞こえる。",
+  "放免（ほうめん）は、罪をゆるされて検非違使の下で働いた元罪人。今の「放免する」（自由にする）と同じ字。",
+  "服と色：縹（はなだ）＝うすい藍色。水干（すいかん）＝男の普段着。蘇芳（すほう）＝黒みのある赤。牟子（むし）＝女の笠から垂らす薄い布。萩重（はぎがさ）ね＝秋の衣の色の組み合わせ。",
+  "馬と武器：月毛（つきげ）＝クリーム色の馬。法師髪（ほうしがみ）＝短く刈ったたてがみ。箙（えびら）＝矢を入れて背負う道具。征矢（そや）＝戦に使う矢。四寸（よき）は馬の高さで、四尺を略して言う（四尺四寸、約133 cm）。",
+  "四五町（しごちょう）は約440〜550 m。初更（しょこう）は夜の最初の時間で、だいたい午後7〜9時。",
+  "如露亦如電（にょろやくにょでん）は『金剛経』の言葉で「露のようで、また稲妻のようだ」。命の短さをいう。",
+  "居（お）る・申す・致す・参るは、役人の前でへりくだる言い方。壻＝婿。片附（かたづ）く＝ここでは「嫁に行く」。たとい＝たとえ。何に致せ＝何にせよ。"
+ ],
+ "vocab": [
+  [
+   "死骸",
+   "しがい",
+   "dead body, corpse",
+   "死体"
+  ],
+  [
+   "隔たる",
+   "へだたる",
+   "to be distant, to be separated",
+   "離れる"
+  ],
+  [
+   "人気",
+   "ひとけ",
+   "sign of people about (not にんき 'popularity')",
+   "人のいる気配"
+  ],
+  [
+   "携える",
+   "たずさえる",
+   "to carry with one",
+   "持つ・持って行く"
+  ],
+  [
+   "盗人",
+   "ぬすびと",
+   "thief, robber",
+   "泥棒"
+  ],
+  [
+   "因縁",
+   "いんねん",
+   "fate, karmic connection",
+   "運命・つながり"
+  ],
+  [
+   "徘徊する",
+   "はいかいする",
+   "to prowl, to wander about",
+   "うろつく"
+  ],
+  [
+   "仕業",
+   "しわざ",
+   "(someone's) doing, usually something bad",
+   "したこと"
+  ],
+  [
+   "差出がましい",
+   "さしでがましい",
+   "forward, presumptuous",
+   "出しゃばった・余計な"
+  ],
+  [
+   "遺恨",
+   "いこん",
+   "grudge, lasting resentment",
+   "恨み",
+   "遺恨"
+  ],
+  [
+   "勝気",
+   "かちき",
+   "strong-minded, unyielding",
+   "気が強い"
+  ],
+  [
+   "行方",
+   "ゆくえ",
+   "whereabouts",
+   "行った先・居場所"
+  ]
+ ],
+ "grammar": [
+  {
+   "t": "〜に違いない（〜に違いございません）",
+   "f": "普通形（名詞・ナ形容詞は「だ」なし）＋に違いない",
+   "n": "本文「人殺しを働いたのは、この多襄丸に違いございません」— 'must be, no doubt'. 証拠や経験から強く信じていることを言う。見て確かめた事実ではないので、証言の中でくり返されると、どこまでが事実でどこからが推測かが問題になる。「〜に相違ない」はもっと硬い言い方。",
+   "ex": [
+    "電気がついているから、彼は家にいるに違いない。",
+    "The light is on, so he must be at home."
+   ]
+  },
+  {
+   "t": "〜ばかりか（〜まで／も）",
+   "f": "名詞／普通形（ナ形容詞は「な」）＋ばかりか、〜まで・も",
+   "n": "本文「壻ばかりか、娘までも………」— 'not only X but even Y'. X だけでも大変なのに、もっと程度の強い Y が加わる、という気持ちを表す。「〜ばかりでなく」より驚きが強い。後ろに命令や依頼は来にくい。",
+   "ex": [
+    "財布ばかりか、パスポートまで盗まれた。",
+    "Not only my wallet but even my passport was stolen."
+   ]
+  }
+ ],
+ "n1": "N1 では、驚きを表す「〜とは」がよく問われる。本文の「あの男がかようになろうとは、夢にも思わずに居りました」「その畜生に落されるとは」がその例。「何に致せ」は「何にせよ／何にしろ」と同じ形。",
+ "quiz": [
+  {
+   "q": "木樵りが死骸のそばで見つけたと言っている物は何か。",
+   "o": [
+    "縄と櫛",
+    "太刀と弓矢",
+    "縄と太刀",
+    "櫛と烏帽子の箱"
+   ],
+   "x": "「縄が一筋落ちて居りました」「縄のほかにも櫛が一つございました」。太刀については「何もございません」と答えている。"
+  },
+  {
+   "q": "放免が、多襄丸が男を殺したと考えた理由は何か。",
+   "o": [
+    "死骸の男が持っていた弓矢や馬が、多襄丸のところにあったから",
+    "多襄丸が自分で殺したと言ったから",
+    "旅法師が殺すところを見ていたから",
+    "多襄丸の太刀に血がついていたから"
+   ],
+   "x": "「これは皆、あの男が持っていたものでございましょう」。放免は殺すところを見たわけではなく、持ち物から推測している。"
+  },
+  {
+   "q": "媼が一番心配していることは何か。",
+   "o": [
+    "娘の真砂がどこへ行ったか",
+    "武弘の葬式をどうするか",
+    "若狭へどうやって帰るか",
+    "盗まれた馬が戻るか"
+   ],
+   "x": "「壻の事はあきらめましても、これだけは心配でなりません」「娘の行方をお尋ね下さいまし」。"
+  },
+  {
+   "q": "（復習）「説き明かす」の意味に近いのは。",
+   "o": [
+    "わかるように説明する",
+    "夜が明けるまで話す",
+    "うそをついて隠す",
+    "強く反対する"
+   ],
+   "x": "耳無芳一の話（二）「十分に説き明かす事を迫った」。"
+  },
+  {
+   "q": "（復習）「汚染」の読みと意味は。",
+   "o": [
+    "おせん・よごれること",
+    "おそめ・色をつけること",
+    "よごせん・洗うこと",
+    "おぜん・食事の台"
+   ],
+   "x": "ハワイの色「大気は著しく汚染されている」。"
+  },
+  {
+   "q": "（復習）「いくら高くても買う」の意味は。",
+   "o": [
+    "値段がどんなに高くても、買う",
+    "値段が高いので、買わない",
+    "値段を聞いてから、買う",
+    "少し高ければ、買う"
+   ],
+   "x": "「いくら〜ても」＝どんなに〜ても（ハワイの雪の文法）。"
+  }
+ ],
+ "voices": [
+  "gongitsune",
+  "ryusei"
+ ]
+}
